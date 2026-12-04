@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+venv/
+.venv/
+env/
+
+# Jupyter & IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Runtime logs & OS artifacts
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Large model weights & cached embeddings
+models/llm/*
+models/xlm_roberta/checkpoints/*
+embeddings/e5/*
+embeddings/similarity/*
+!models/**/.gitkeep
+!embeddings/**/.gitkeep
+
+# Secrets / Environment
+.env
+.env.*
