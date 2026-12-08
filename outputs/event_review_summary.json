@@ -26,6 +26,8 @@
     "English only": 18,
     "Urdu only": 27
   },
+  "merge_suggestions": 10,
+  "merge_suggestions_that_would_meet_balance_rule": 8,
   "articles_in_proposed_events": 334,
   "cluster_members_not_placed": 181,
   "review_sheet_rows": 515,

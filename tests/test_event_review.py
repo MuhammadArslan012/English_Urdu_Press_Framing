@@ -88,3 +88,16 @@ def test_top_breaks_ties_by_name():
     from collections import Counter
     assert ER._top(Counter({"b": 2, "a": 2, "c": 3})) == [("c", 3), ("a", 2), ("b", 2)]
     assert ER._top(Counter({"b": 1, "a": 1}), 1) == [("a", 1)]
+
+
+def test_merge_suggestions_need_language_complement_and_entity_evidence():
+    df = pd.DataFrame(dict(language=["English", "English", "Urdu", "Urdu", "Urdu", "Urdu"]))
+    ev = pd.DataFrame(dict(proposed_event_id=["PE_001", "PE_002", "PE_003"], english=[2, 0, 0], urdu=[0, 2, 2],
+                           date_min="2026-11-28", date_max="2026-11-28", proposed_event_description=["a | x", "b | x", "c | x"]))
+    members = {"PE_001": [0, 1], "PE_002": [2, 3], "PE_003": [4, 5]}
+    M = {"cos": np.full((6, 6), 0.86)}
+    keys = {"PE_001": {"baloch_colony", "#10"}, "PE_002": {"baloch_colony"}, "PE_003": {"#10"}}
+    out = ER.merge_suggestions(df, M, ev, members, keys)
+    # PE_002 shares an entity -> suggested; PE_003 shares only one number -> not; PE_002/PE_003 both Urdu -> not
+    assert out[["proposed_event_id", "merge_into"]].values.tolist() == [["PE_002", "PE_001"]]
+    assert bool(out["merged_meets_balance_rule"].iloc[0])

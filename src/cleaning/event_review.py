@@ -209,10 +209,11 @@ def main():
             orig_of.setdefault(a, []).append(c.event_id)
 
     sheet, events = [], []
-    member_event = {}
+    member_event, keys = {}, {}
     for k, g in enumerate(groups, 1):
         pe = f"PE_{k:03d}"
         desc, rep_i, key = describe(df, M, g)
+        keys[pe] = set(key)
         core = set(g)
         sub = df.iloc[g]
         dmin, dmax, span = _span(sub["publication_date"])
@@ -256,6 +257,8 @@ def main():
     pairs = pair_sample(df, M, member_event, cand, rng)
     save_csv(pairs, C.CLEAN_DIR / "event_pair_sample.csv")
     save_csv(blind_pairs(pairs), C.CLEAN_DIR / "event_pair_sample_blind.csv")
+    merges = merge_suggestions(df, M, ev_df, {e: [i for i, x in member_event.items() if x == e] for e in ev_df["proposed_event_id"]}, keys)
+    save_csv(merges, C.CLEAN_DIR / "proposed_event_merges.csv")
     balance = balance_report(ev_df)
     (C.OUTPUTS_DIR / "event_balance_report.md").write_text(balance["markdown"], encoding="utf-8")
 
@@ -278,6 +281,8 @@ def main():
         "proposed_events_cross_lingual": int(ev_df["cross_lingual"].sum()) if len(ev_df) else 0,
         "proposed_events_meeting_balance_rule": int(ev_df["meets_balance_rule"].sum()) if len(ev_df) else 0,
         "balance_breakdown": balance["counts"],
+        "merge_suggestions": len(merges),
+        "merge_suggestions_that_would_meet_balance_rule": int(merges["merged_meets_balance_rule"].sum()) if len(merges) else 0,
         "articles_in_proposed_events": len(member_event),
         "cluster_members_not_placed": len(cand) - len(member_event),
         "review_sheet_rows": len(sheet_df),
@@ -299,7 +304,7 @@ def _sheet_row(r, pe, desc, mean_cos, shared, max_shared, status, orig):
                 key_evidence=f"shared anchors: {', '.join(a for a in shared) or 'none'}; "
                              f"mean e5 cosine to event members (cross-lingual calibrated): {mean_cos:.3f}; max shared anchors with one member: {max_shared}; "
                              f"original clusters: {';'.join(orig) or '-'}",
-                mean_cosine_to_event=round(mean_cos, 4), proposed_status=status, proposed_by="llm_assisted",
+                mean_cosine_to_event=round(mean_cos, 4), proposed_status=status, proposed_by="auto_e5_anchors",
                 human_status="", annotator="", notes="")
 
 
@@ -313,6 +318,49 @@ def cosine_distribution(df, M, member_event):
     q = [0.05, 0.25, 0.5, 0.75, 0.95, 0.99]
     return {"all_en_ur_pairs": {str(k): round(float(v), 4) for k, v in zip(q, np.quantile(C_, q))},
             "same_proposed_event_en_ur": {str(k): round(float(v), 4) for k, v in zip(q, np.quantile(same, q))} if same else {}}
+
+
+MERGE_COLUMNS = ["proposed_event_id", "merge_into", "english_a", "urdu_a", "english_b", "urdu_b", "merged_meets_balance_rule",
+                 "mean_cosine_between", "shared_key_anchors", "date_range_a", "date_range_b", "description_a", "description_b",
+                 "decision", "notes"]
+
+
+def merge_suggestions(df, M, ev, members, keys):
+    """Pairs of proposed events that may be one occurrence split by language (e.g. an English-only and an
+    Urdu-only proposal of the same story). Evidence only: the team decides (`decision` = merge | keep_separate)
+    and compute_agreement.py --merges applies agreed merges before the balance rule.
+    Suggested when: the union has both languages and at least one side is single-language; date ranges are
+    within SUBEVENT_MAX_DAY_GAP days; mean calibrated cosine between the two groups >= SUBEVENT_MIN_COSINE;
+    and their key anchors share a named entity or >= 2 anchors (one shared number alone is not enough)."""
+    meta = ev.set_index("proposed_event_id")
+    rows = []
+    for a, b in itertools.combinations(sorted(members), 2):
+        ea, eb = meta.loc[a], meta.loc[b]
+        langs = lambda e: {l for l, n in (("English", e.english), ("Urdu", e.urdu)) if n > 0}
+        langs_a, langs_b = langs(ea), langs(eb)
+        if (langs_a | langs_b) != {"English", "Urdu"} or (len(langs_a) == 2 and len(langs_b) == 2):
+            continue
+        if not all(isinstance(x, str) for x in (ea.date_min, ea.date_max, eb.date_min, eb.date_max)):
+            continue
+        gap = max(0, (max(pd.Timestamp(ea.date_min), pd.Timestamp(eb.date_min)) -
+                      min(pd.Timestamp(ea.date_max), pd.Timestamp(eb.date_max))).days)
+        if gap > C.SUBEVENT_MAX_DAY_GAP:
+            continue
+        cos = float(M["cos"][np.ix_(members[a], members[b])].mean())
+        shared = sorted(keys[a] & keys[b])
+        # a single shared number (e.g. "#10") is weak evidence: need a named entity or >= 2 anchors
+        if cos < C.SUBEVENT_MIN_COSINE or not (len(shared) >= 2 or any(not x.startswith("#") for x in shared)):
+            continue
+        en, ur = int(ea.english + eb.english), int(ea.urdu + eb.urdu)
+        rows.append(dict(proposed_event_id=b, merge_into=a, english_a=int(ea.english), urdu_a=int(ea.urdu),
+                         english_b=int(eb.english), urdu_b=int(eb.urdu),
+                         merged_meets_balance_rule=en >= C.BALANCE_MIN_ENGLISH and ur >= C.BALANCE_MIN_URDU,
+                         mean_cosine_between=round(cos, 4), shared_key_anchors=", ".join(shared),
+                         date_range_a=f"{ea.date_min} to {ea.date_max}", date_range_b=f"{eb.date_min} to {eb.date_max}",
+                         description_a=ea.proposed_event_description.split(" | ")[0],
+                         description_b=eb.proposed_event_description.split(" | ")[0], decision="", notes=""))
+    out = pd.DataFrame(rows, columns=MERGE_COLUMNS)
+    return out.sort_values(["mean_cosine_between", "merge_into"], ascending=[False, True]).reset_index(drop=True)
 
 
 BLIND_COLUMNS = ["pair_id", "article_id_en", "outlet_en", "date_en", "title_en",

@@ -62,3 +62,12 @@ below follows the existing code, EVALUATION_GUIDE.md and the four decisions reco
   runs, and the top-5 anchors feed the proposed `confirmed_same_event` status. Ties now broken by name (`_top`); same for
   keyword plot. Verified byte-identical outputs under PYTHONHASHSEED=1 and 2. Headline numbers unchanged.
 - pytest: 48 passed. Next: Phase 6 docs.
+
+### 2026-12-09: Phase 3 follow-up (found while writing the annotation guidelines)
+- Review sheet said `proposed_by = llm_assisted`, but no LLM is used; relabelled `auto_e5_anchors`.
+- Split events: some stories were proposed as separate EN-only and UR-only events (e.g. Karachi collapse PE_010 6 EN/1 UR
+  and PE_044 0 EN/3 UR), which row-level review cannot join. Added `data/cleaned/proposed_event_merges.csv`
+  (10 suggestions, 8 would meet the balance rule; evidence only, team fills `decision`) and
+  `compute_agreement.py --merges` (applies agreed merges before the balance rule; follows chains).
+- pytest: 51 passed. Notebook re-executed. Next: Phase 6 docs.
+- Note: `docs/collection_and_eda_guide.md` appeared at 00:42, not written by this session; left untouched, not committed.

@@ -55,3 +55,29 @@ def test_pair_agreement_rejects_unknown_labels():
         assert False, "should raise"
     except ValueError:
         pass
+
+
+def test_agreed_merge_combines_split_events_before_balance_rule(tmp_path):
+    # PE_001: 2 English; PE_002: 2 Urdu -> neither meets the rule alone; merged they do
+    rows = []
+    for k, (pe, lang) in enumerate([("PE_001", "English"), ("PE_001", "English"), ("PE_002", "Urdu"), ("PE_002", "Urdu")]):
+        rows.append(dict(proposed_event_id=pe, proposed_event_description=pe, article_id=f"M{k:04d}", outlet="x",
+                         language=lang, title="t", publication_date="2026-11-28", human_status="confirmed_same_event",
+                         annotator="A", notes=""))
+    a = pd.DataFrame(rows)
+    b = a.assign(annotator="B")
+    pa, pb, pm = tmp_path / "a.csv", tmp_path / "b.csv", tmp_path / "m.csv"
+    a.to_csv(pa, index=False)
+    b.to_csv(pb, index=False)
+    rep, ver = CA.main(pa, pb, write=False)
+    assert rep["verified_events"] == 0
+    pd.DataFrame(dict(proposed_event_id=["PE_002"], merge_into=["PE_001"], decision=["merge"])).to_csv(pm, index=False)
+    rep, ver = CA.main(pa, pb, write=False, merges_path=pm)
+    assert rep["merges_applied"] == 1 and rep["verified_events"] == 1 and len(ver) == 4
+    assert set(ver["merged_into"]) == {"PE_001"} and set(ver["proposed_event_id"]) == {"PE_001", "PE_002"}
+
+
+def test_merge_map_follows_chains_and_ignores_keep_separate():
+    m = pd.DataFrame(dict(proposed_event_id=["PE_003", "PE_002", "PE_009"], merge_into=["PE_002", "PE_001", "PE_001"],
+                          decision=["merge", "merge", "keep_separate"]))
+    assert CA.merge_map(m) == {"PE_003": "PE_001", "PE_002": "PE_001"}

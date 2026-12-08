@@ -27,6 +27,7 @@ include >= BALANCE_MIN_ENGLISH English and >= BALANCE_MIN_URDU Urdu articles.
 Usage:
   python -m src.cleaning.compute_agreement --sheet-a A.csv --sheet-b B.csv \
       [--pairs-blind-1 pairs_A.csv --pairs-blind-2 pairs_B.csv]   # filled copies of event_pair_sample_blind.csv
+      [--merges proposed_event_merges.csv]                         # with the team's merge decisions
 """
 
 import argparse
@@ -95,6 +96,24 @@ def merge_blind_labels(pairs: pd.DataFrame, blind_1: pd.DataFrame, blind_2: pd.D
     return p
 
 
+MERGE_DECISIONS = {"merge", "keep_separate"}
+
+
+def merge_map(merges: pd.DataFrame | None):
+    """proposed_event_id -> event it is merged into, following chains (A->B, B->C gives A->C).
+    Only rows with decision == 'merge' count; the team fills `decision` together after discussing."""
+    if merges is None or not len(merges):
+        return {}
+    _validate(merges["decision"], MERGE_DECISIONS, "merges decision")
+    parent = {}
+    root = lambda x: x if x not in parent else root(parent[x])
+    for r in merges[merges["decision"] == "merge"].itertuples():
+        a, b = root(r.proposed_event_id), root(r.merge_into)
+        if a != b:
+            parent[max(a, b)] = min(a, b)   # deterministic: keep the lower PE id
+    return {x: root(x) for x in parent}
+
+
 def final_status(m: pd.DataFrame, adjudicated: pd.Series | None):
     agree = m["human_status_a"] == m["human_status_b"]
     status = m["human_status_a"].where(agree, other=None)
@@ -105,7 +124,8 @@ def final_status(m: pd.DataFrame, adjudicated: pd.Series | None):
     return status
 
 
-def main(sheet_a, sheet_b, pairs_path=None, clean_path=None, write=True, pairs_blind_1=None, pairs_blind_2=None):
+def main(sheet_a, sheet_b, pairs_path=None, clean_path=None, write=True, pairs_blind_1=None, pairs_blind_2=None,
+         merges_path=None):
     a, b = load_csv(sheet_a), load_csv(sheet_b)
     report = {}
     report["review_sheet"], m = sheet_agreement(a, b)
@@ -126,23 +146,27 @@ def main(sheet_a, sheet_b, pairs_path=None, clean_path=None, write=True, pairs_b
     disagree = m[m["final_status"].isna()]
     report["unresolved_disagreements"] = len(disagree)
 
-    conf = m[m["final_status"] == "confirmed_same_event"]
+    conf = m[m["final_status"] == "confirmed_same_event"].copy()
+    mm = merge_map(load_csv(merges_path) if merges_path else None)
+    report["merges_applied"] = len(mm)
+    conf["final_group"] = conf["proposed_event_id"].map(lambda x: mm.get(x, x))
     ev_rows, k = [], 0
-    for pe, g in conf.groupby("proposed_event_id", sort=True):
+    for pe, g in conf.groupby("final_group", sort=True):
         en, ur = int((g["language"] == "English").sum()), int((g["language"] == "Urdu").sum())
         if en < C.BALANCE_MIN_ENGLISH or ur < C.BALANCE_MIN_URDU:
             continue
         k += 1
         eid = f"EV_{k:03d}"
         for r in g.itertuples():
-            ev_rows.append(dict(event_id=eid, proposed_event_id=pe, event_description=r.proposed_event_description,
+            ev_rows.append(dict(event_id=eid, proposed_event_id=r.proposed_event_id, merged_into=pe,
+                                event_description=r.proposed_event_description,
                                 article_id=r.article_id, outlet=r.outlet, language=r.language, title=r.title,
                                 publication_date=r.publication_date, annotator_a=r.annotator_a, annotator_b=r.annotator_b))
-    ver = pd.DataFrame(ev_rows, columns=["event_id", "proposed_event_id", "event_description", "article_id", "outlet",
+    ver = pd.DataFrame(ev_rows, columns=["event_id", "proposed_event_id", "merged_into", "event_description", "article_id", "outlet",
                                          "language", "title", "publication_date", "annotator_a", "annotator_b"])
     report["verified_events"] = int(ver["event_id"].nunique()) if len(ver) else 0
     report["verified_articles"] = len(ver)
-    report["confirmed_events_failing_balance_rule"] = int(conf["proposed_event_id"].nunique() - report["verified_events"])
+    report["confirmed_events_failing_balance_rule"] = int(conf["final_group"].nunique() - report["verified_events"])
 
     if write:
         save_csv(disagree, C.CLEAN_DIR / "review_disagreements.csv")
@@ -173,5 +197,6 @@ if __name__ == "__main__":
     ap.add_argument("--pairs", help="event_pair_sample.csv with annotator_1_label / annotator_2_label filled")
     ap.add_argument("--pairs-blind-1", help="annotator 1's filled copy of event_pair_sample_blind.csv")
     ap.add_argument("--pairs-blind-2", help="annotator 2's filled copy of event_pair_sample_blind.csv")
+    ap.add_argument("--merges", help="proposed_event_merges.csv with the team's `decision` (merge | keep_separate)")
     a = ap.parse_args()
-    main(a.sheet_a, a.sheet_b, a.pairs, pairs_blind_1=a.pairs_blind_1, pairs_blind_2=a.pairs_blind_2)
+    main(a.sheet_a, a.sheet_b, a.pairs, pairs_blind_1=a.pairs_blind_1, pairs_blind_2=a.pairs_blind_2, merges_path=a.merges)
