@@ -1,0 +1,19 @@
+﻿article_id,url,outlet,language,rejection_stage,rejection_reason,details
+M0506,https://www.dawn.com/news/2048087/how-microinsurance-can-cater-to-pakistanis-who-reject-conventional-insurance,Dawn,English,deduplication,near_duplicate,kept=M0125; similarity=0.998; same_outlet=True
+M0024,https://www.dawn.com/news/2047440/man-buried-under-rubble-rescued-alive-2-days-after-building-collapse-in-karachis-baloch-colony,Dawn,English,deduplication,near_duplicate,kept=M0003; similarity=0.903; same_outlet=True
+M0588,https://www.dawn.com/news/2047835/when-punjab-runs-dry,Dawn,English,deduplication,exact_duplicate,kept=M0511; similarity=1.0; same_outlet=True
+M0559,https://www.dawn.com/news/2047904/will-blocking-jo-bachay-hain-sang-samait-lo-really-stop-indians-already-watching-dar-i-nijaat,Dawn,English,deduplication,near_duplicate,kept=M0620; similarity=0.991; same_outlet=True
+M0599,https://www.dawn.com/news/2047966/dwindling-demand-shrinking-gold-market,Dawn,English,deduplication,exact_duplicate,kept=M0509; similarity=1.0; same_outlet=True
+M0565,https://www.dawn.com/news/2048026/como-punish-juventus-as-soule-double-powers-roma-in-serie-a,Dawn,English,deduplication,near_duplicate,kept=M0626; similarity=0.925; same_outlet=False
+M0069,https://www.dawn.com/news/2047476/hackers-breach-us-air-force-flagship-cloud-one-computing-platform,Dawn,English,deduplication,near_duplicate,kept=M0085; similarity=0.959; same_outlet=True
+M0512,https://www.dawn.com/news/2048072/jis-maulana-hidayatur-rehman-joins-balochistan-cabinet,Dawn,English,deduplication,near_duplicate,kept=M0117; similarity=0.998; same_outlet=True
+M0513,https://www.dawn.com/news/2048071/fpcci-urges-pm-shehbaz-to-scrap-proposed-fuel-cost-adjustment,Dawn,English,deduplication,near_duplicate,kept=M0124; similarity=0.993; same_outlet=True
+M0030,https://www.dawn.com/news/2047642/jui-f-claims-dozens-of-workers-arrested-amid-protests-across-kp-balochistan-and-punjab,Dawn,English,deduplication,near_duplicate,kept=M0088; similarity=0.997; same_outlet=True
+M0078,https://www.dawn.com/news/2047546/adb-approves-468m-water-farm-projects,Dawn,English,deduplication,near_duplicate,kept=M0046; similarity=0.955; same_outlet=True
+M0050,https://www.dawn.com/news/2047481/pm-calls-for-effective-guidance-simplified-procedures-for-smes-seeking-financial-support,Dawn,English,deduplication,near_duplicate,kept=M0080; similarity=0.966; same_outlet=True
+M0578,https://www.dawn.com/news/2047590/holders-italy-edge-out-czechs-to-reach-davis-cup-final-again,Dawn,English,deduplication,near_duplicate,kept=M0133; similarity=0.935; same_outlet=False
+M0039,https://www.dawn.com/news/2047463/fo-says-reports-of-boat-carrying-pakistani-migrants-capsizing-off-libya-remain-unverified,Dawn,English,deduplication,near_duplicate,kept=M0087; similarity=0.998; same_outlet=True
+M0008,https://www.dawn.com/news/2047651/us-military-says-cyber-systems-secure-after-reports-of-air-force-hack,Dawn,English,deduplication,near_duplicate,kept=M0142; similarity=0.911; same_outlet=False
+M0510,https://www.dawn.com/news/2048075/gb-local-govt-elections-may-be-delayed-again,Dawn,English,deduplication,near_duplicate,kept=M0123; similarity=0.975; same_outlet=True
+M0082,https://www.dawn.com/news/2047552/uk-court-convicts-three-of-forcing-woman-into-marriage,Dawn,English,deduplication,near_duplicate,kept=M0025; similarity=0.902; same_outlet=True
+M0297,https://jang.com.pk/news/1637438,Jang,Urdu,deduplication,near_duplicate,kept=M0958; similarity=0.908; same_outlet=False

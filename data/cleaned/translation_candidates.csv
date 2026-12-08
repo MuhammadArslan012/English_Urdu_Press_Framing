@@ -1,0 +1,751 @@
+﻿tribune_id,express_id,cosine,day_gap,shared_numbers,shared_number_values,entity_jaccard,shared_entities,mutual_best,flagged,tribune_title,express_title
+M0126,M0442,0.7883,3,0,,0.2,china,False,False,A million satellites? What SpaceX's Starmind could mean for Earth and space,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0126,M0939,0.7883,49,0,,0.286,musk;spacex,False,False,A million satellites? What SpaceX's Starmind could mean for Earth and space,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0126,M0414,0.7674,0,0,,0.111,china,False,False,A million satellites? What SpaceX's Starmind could mean for Earth and space,وزیراعظم اور فیلڈ مارشل کی چینی خلائی اسٹیشن پر موجود پہلے پاکستانی خلا نورد سے ویڈیو کال پر گفتگو
+M0127,M0945,0.839,10,1,28,0.25,iran;israel;usa,False,False,"PM Shehbaz condemns drone attack on Kuwait, assures support to injured Pakistani",ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0127,M0904,0.8143,1,2,28;60,0.286,iran;islamabad;saudi_arabia;shehbaz_sharif;turkiye;usa,False,False,"PM Shehbaz condemns drone attack on Kuwait, assures support to injured Pakistani",تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0127,M0425,0.8113,0,0,,0.0,,False,False,"PM Shehbaz condemns drone attack on Kuwait, assures support to injured Pakistani",فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0128,M0948,0.8391,1,1,50,0.25,qatar;sri_lanka,False,False,Pakistan A target another Asia Cup crown,ایشیا کپ رائزنگ اسٹارز فائنل: سری لنکا اے نے پاکستان شاہینز کو شکست دے کر ٹائٹل جیت لیا
+M0128,M0947,0.8345,1,0,,0.375,pcb;qatar;sri_lanka,False,False,Pakistan A target another Asia Cup crown,ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان
+M0128,M0491,0.8175,2,0,,0.143,sri_lanka,False,False,Pakistan A target another Asia Cup crown,احمد دانیال سری لنکا اے کے خلاف شکست کے بعد زار و قطار رو پڑے، ویڈیو وائرل
+M0129,M0945,0.7919,10,2,17;28,0.0,,False,False,Six terrorists killed in operation in Balochistan's Basima: sources,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0129,M0879,0.7842,2,1,28,0.0,,False,False,Six terrorists killed in operation in Balochistan's Basima: sources,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0129,M0396,0.7814,0,0,,0.0,,False,False,Six terrorists killed in operation in Balochistan's Basima: sources,افغانستان میں اسکول کے قریب خوفناک دھماکا، 7 طلبہ جاں بحق، 97 زخمی
+M0130,M0391,0.8666,0,9,11;12;19;40;49;53;54;73;87,0.667,ajk;imran_khan;islamabad;punjab,True,False,Army dominate National Taekwondo Championships with 40 gold medals,نیشنل تائیکوانڈو چیمپئن شپ: پاکستان آرمی نے 40 گولڈ میڈلز کیساتھ میدان مار لیا
+M0130,M0971,0.8067,11,0,,0.083,islamabad,False,False,Army dominate National Taekwondo Championships with 40 gold medals,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0130,M0957,0.8047,1,1,12,0.0,,False,False,Army dominate National Taekwondo Championships with 40 gold medals,کراچی میں خصوصی افراد کی میراتھن، 21 کلو میٹر کی دوڑ انٹرنیشنل رنر محمد سجاد نے جیت لی
+M0131,M0414,0.9388,0,3,24;400;7.9,0.857,asim_munir;china;islamabad;shehbaz_sharif;tiangong;zeeshan_ali,True,True,"PM Shehbaz, CDF Munir speak to Pakistan's first astronaut Zeeshan Ali aboard China's space station",وزیراعظم اور فیلڈ مارشل کی چینی خلائی اسٹیشن پر موجود پہلے پاکستانی خلا نورد سے ویڈیو کال پر گفتگو
+M0131,M0442,0.9331,3,1,24,0.286,china;zeeshan_ali,False,False,"PM Shehbaz, CDF Munir speak to Pakistan's first astronaut Zeeshan Ali aboard China's space station",پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0131,M0385,0.9057,0,0,,0.375,china;tiangong;zeeshan_ali,False,False,"PM Shehbaz, CDF Munir speak to Pakistan's first astronaut Zeeshan Ali aboard China's space station",ایئرکرافٹ اونرز اینڈ آپریٹرز کی قوم کو تاریخی خلائی کامیابی پر مبارکباد
+M0132,M0396,0.8537,0,1,97,1.0,afghanistan;kunar,False,False,"Blast near Afghan middle school kills at least 7 students, injures 97 others",افغانستان میں اسکول کے قریب خوفناک دھماکا، 7 طلبہ جاں بحق، 97 زخمی
+M0132,M0945,0.7847,10,0,,0.0,,False,False,"Blast near Afghan middle school kills at least 7 students, injures 97 others",ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0132,M0889,0.7835,2,0,,0.0,,False,False,"Blast near Afghan middle school kills at least 7 students, injures 97 others",بنوں؛ پولیس موبائل وین پر آئی ای ڈی دھماکا، دو بچے جاں بحق، ویڈیو بھی سامنے آگئی
+M0133,M0881,0.7814,2,0,,0.0,,False,False,Italy edge Czech Republic to reach Davis Cup final,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0133,M0963,0.7792,0,0,,0.0,,False,False,Italy edge Czech Republic to reach Davis Cup final,میسی کے مداحوں کیلیے بری خبر، انٹر میامی ایم ایل ایس کپ پلے آف سے باہر
+M0133,M0971,0.7693,11,1,16,0.0,,False,False,Italy edge Czech Republic to reach Davis Cup final,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0134,M0945,0.7821,10,0,,0.0,,False,False,8 people killed in Peruvian military helicopter crash,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0134,M0389,0.7698,0,0,,0.0,,False,False,8 people killed in Peruvian military helicopter crash,شمالی وزیرستان میں پاک فوج کے زیراہتمام میڈیکل کیمپ کا انعقاد، مستحق خاندانوں میں راشن تقسیم
+M0134,M0415,0.7692,0,0,,0.0,,False,False,8 people killed in Peruvian military helicopter crash,میر علی میں فتنہ الخوارج کی جانب سے خواتین کو انسانی ڈھال بنانے کے ویڈیو شواہد منظرِ عام پر
+M0135,M0963,0.7975,0,0,,0.0,,False,False,Chelsea suffer third successive loss in Premier League,میسی کے مداحوں کیلیے بری خبر، انٹر میامی ایم ایل ایس کپ پلے آف سے باہر
+M0135,M0964,0.7918,3,0,,0.0,,False,False,Chelsea suffer third successive loss in Premier League,جوڈ بیلنگھم کا شاندار گول، رافیل نڈال اور ان کے ننھے بیٹے کا حیران کن رد عمل وائرل
+M0135,M0881,0.7897,2,0,,0.0,,False,False,Chelsea suffer third successive loss in Premier League,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0136,M0891,0.8084,2,0,,0.167,israel,True,False,Israeli strike kills two Doctors Without Borders staff in Gaza,اسرائیل میں فلسطینی قیدی کو سزائے موت دینے کی تیاری، انسانی حقوق کی تنظیمیں سراپا احتجاج
+M0136,M0945,0.7992,10,1,17,0.25,israel;usa,False,False,Israeli strike kills two Doctors Without Borders staff in Gaza,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0136,M0444,0.7959,9,0,,0.0,,False,False,Israeli strike kills two Doctors Without Borders staff in Gaza,جناح اسپتال کراچی میں نجی کمپنی کے سیکیورٹی گارڈ کا سرکاری گارڈ پر تشدد، ویڈیو وائرل
+M0137,M0963,0.8639,0,0,,0.0,,True,False,Columbus knock out Messi's Inter Miami with stoppage-time winner,میسی کے مداحوں کیلیے بری خبر، انٹر میامی ایم ایل ایس کپ پلے آف سے باہر
+M0137,M0959,0.7785,1,0,,0.0,,False,False,Columbus knock out Messi's Inter Miami with stoppage-time winner,کیا میسی اور رونالڈو پہلی بار ایک ٹیم میں کھیلیں گے؟
+M0137,M0976,0.7701,105,0,,0.0,,False,False,Columbus knock out Messi's Inter Miami with stoppage-time winner,شادی کے بعد رونالڈو کی نئے سنہری بالوں کے ساتھ النصر میں واپسی، تصاویر وائرل
+M0138,M0442,0.8083,3,0,,0.0,,False,False,'Dar-e-Nijaat' to premiere in Arabic on Saudi channel,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0138,M0890,0.8074,2,0,,0.25,india,False,False,'Dar-e-Nijaat' to premiere in Arabic on Saudi channel,پاکستان کی پہلی نیٹ فلکس سیریز بھارت میں ریلیز نہیں ہو گی، بھارتی میڈیا کا دعویٰ
+M0138,M0414,0.7962,0,0,,0.0,,False,False,'Dar-e-Nijaat' to premiere in Arabic on Saudi channel,وزیراعظم اور فیلڈ مارشل کی چینی خلائی اسٹیشن پر موجود پہلے پاکستانی خلا نورد سے ویڈیو کال پر گفتگو
+M0139,M0989,0.7784,1,0,,0.0,,False,False,OpenAI countersues Apple for stealing trade secrets,سائنس دانوں کی حیران کن ایجاد، اب بغیر بولے اے آئی سے بات کرنا ممکن
+M0139,M0945,0.7755,10,0,,0.0,,False,False,OpenAI countersues Apple for stealing trade secrets,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0139,M0442,0.7754,3,1,24,0.0,,False,False,OpenAI countersues Apple for stealing trade secrets,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0140,M0409,0.8534,0,1,13,1.0,iran;usa,True,False,"US forces drove off drones at British air base, Financial Times reports",برطانوی ایئربیس پر امریکی فوج نے متعدد ڈرونز کو پسپا کردیا، ایران سے تعلق کا شبہ
+M0140,M0945,0.8329,10,0,,0.4,iran;usa,False,False,"US forces drove off drones at British air base, Financial Times reports",ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0140,M0991,0.7998,1,0,,0.25,usa,False,False,"US forces drove off drones at British air base, Financial Times reports",امریکی فضائیہ کے کلاؤڈ کمپیوٹنگ سسٹم پر ہیکرز کا کامیاب حملہ
+M0141,M0407,0.8378,0,2,145;577,0.5,india,True,False,Nathan Lyon dropped from Australia squad,نیتھن لائن کا ٹیم سے نکالے جانے پر ردعمل، مستقبل سے متعلق اہم فیصلہ کرلیا
+M0141,M0958,0.8234,1,0,,0.0,,False,False,Nathan Lyon dropped from Australia squad,آسٹریلیا اور نیوزی لینڈ نے ٹیسٹ سیریز کے لیے اسکواڈز کا اعلان کردیا
+M0141,M0881,0.7982,2,0,,0.5,india,False,False,Nathan Lyon dropped from Australia squad,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0142,M0991,0.8299,1,0,,0.333,usa,True,False,US military says cyber systems secure after reports of Air Force hack,امریکی فضائیہ کے کلاؤڈ کمپیوٹنگ سسٹم پر ہیکرز کا کامیاب حملہ
+M0142,M0945,0.8234,10,0,,0.2,usa,False,False,US military says cyber systems secure after reports of Air Force hack,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0142,M0409,0.8219,0,0,,0.5,usa,False,False,US military says cyber systems secure after reports of Air Force hack,برطانوی ایئربیس پر امریکی فوج نے متعدد ڈرونز کو پسپا کردیا، ایران سے تعلق کا شبہ
+M0143,M0958,0.8441,1,0,,0.0,,True,False,New Zealand go pace-heavy for Australia Tests,آسٹریلیا اور نیوزی لینڈ نے ٹیسٹ سیریز کے لیے اسکواڈز کا اعلان کردیا
+M0143,M0407,0.8017,0,0,,1.0,india,False,False,New Zealand go pace-heavy for Australia Tests,نیتھن لائن کا ٹیم سے نکالے جانے پر ردعمل، مستقبل سے متعلق اہم فیصلہ کرلیا
+M0143,M0881,0.7924,2,0,,1.0,india,False,False,New Zealand go pace-heavy for Australia Tests,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0144,M0392,0.7863,0,0,,0.0,,False,False,14 found dead on migrant boat off Spain's Canary Islands,لیبیا کشتی حادثے میں لاپتا باجوڑ کے نوجوانوں کا چھ روز بعد بھی سراغ نہ مل سکا
+M0144,M0941,0.7832,31,1,27,0.0,,False,False,14 found dead on migrant boat off Spain's Canary Islands,یورپ میں نئی احتجاجی لہر، جین زی کی ناراضی کی وجہ کیا ہے؟
+M0144,M0883,0.7765,2,1,10,0.0,,False,False,14 found dead on migrant boat off Spain's Canary Islands,بنگلہ دیش نے ملائیشیا جانے والی کشتی سے 317 افراد کو بچالیا، 7 انسانی اسمگلر گرفتار
+M0145,M0424,0.8555,0,2,116;356,0.5,india,True,False,New Zealand dominate as India slump to 116-6 on day-2,کرائسٹ چرچ ٹیسٹ: بھارتی بیٹرز مشکلات کا شکار، نیوزی لینڈ کی گرفت مضبوط
+M0145,M0881,0.8435,2,0,,0.5,india,False,False,New Zealand dominate as India slump to 116-6 on day-2,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0145,M0384,0.8114,0,1,356,0.5,india,False,False,New Zealand dominate as India slump to 116-6 on day-2,رشبھ پانت کے غیر ذمہ دارانہ شاٹ پر سنیل گواسکر برہم، ردعمل کی ویڈیو وائرل
+M0146,M0487,0.842,2,0,,0.333,fazlur_rehman;islamabad;jui_f;multan,True,False,Fazl's Islamabad residence sealed after CDA cancels property transfer over alleged irregularities,مولانا فضل الرحمٰن کے گھر کو سیل کرنے کا معاملہ اسلام آباد ہائیکورٹ پہنچ گیا
+M0146,M0382,0.8388,0,0,,0.4,fazlur_rehman;islamabad;jui_f;shehbaz_sharif,False,False,Fazl's Islamabad residence sealed after CDA cancels property transfer over alleged irregularities,وفاقی پولیس نے مولانا فضل الرحمان کے بیٹے  کی گرفتاری کی تردید کردی
+M0146,M0399,0.8211,0,0,,0.182,cda;islamabad,False,False,Fazl's Islamabad residence sealed after CDA cancels property transfer over alleged irregularities,اسلام آباد میں اہم پیشرفت؛ تجاوزات کیخلاف کارروائیاں مزید تیز ہونے کا امکان
+M0147,M0496,0.8,2,0,,0.333,gaza;israel,False,False,Gaza weather system threatens 1.3m Palestinians with humanitarian disaster,غزہ منصوبے پر عمل درآمد نہ کرنے پر بورڈ آف پیس کی اسرائیل کو وارننگ
+M0147,M0934,0.7977,1,0,,0.0,,False,False,Gaza weather system threatens 1.3m Palestinians with humanitarian disaster,ہمارے پاس پیسے نہیں، پیٹرول اور روٹی پر سبسڈی ختم، لوڈشیڈنگ بھی ہوگی؛ ایرانی صدر
+M0147,M0935,0.7929,1,0,,0.0,,False,False,Gaza weather system threatens 1.3m Palestinians with humanitarian disaster,متحدہ عرب امارات کے پہاڑوں میں موسلادھار بارش کے بعد آبشاریں پھوٹ پڑیں، ویڈیو وائرل
+M0148,M0945,0.8395,10,1,28,0.125,usa,False,False,Saudi-led coalition says it destroyed Houthi ballistic missile targeting southern region,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0148,M0933,0.8237,1,0,,0.429,houthi;saudi_arabia;yemen,False,False,Saudi-led coalition says it destroyed Houthi ballistic missile targeting southern region,یمن جنگ کل ختم ہو سکتی ہے اگر حوثی مذاکرات کی میز پر آ جائیں، ترجمان سعودی اتحاد
+M0148,M0488,0.813,2,0,,0.5,houthi;saudi_arabia;yemen,False,False,Saudi-led coalition says it destroyed Houthi ballistic missile targeting southern region,حوثیوں نے سعودی عرب کے ساتھ جنگ بندی کے لیے شرائط پیش کردیں
+M0149,M0432,0.8359,1,1,12,0.333,karachi;sindh,True,False,Karachi building collapse toll rises to 11 after recovery of three more bodies,کراچی؛ عمارت گرنے کے واقعے پر ایس بی سی اے کے مزید 12 افسران معطل
+M0149,M0452,0.8176,1,1,25,0.333,asim_munir;karachi;sindh,False,False,Karachi building collapse toll rises to 11 after recovery of three more bodies,پیر تک عمارتیں ڈی سیل نہ کیں تو کاروبار بند کرکے سڑکوں پر آجائیں گے، آباد
+M0149,M0444,0.8027,9,0,,0.2,karachi,False,False,Karachi building collapse toll rises to 11 after recovery of three more bodies,جناح اسپتال کراچی میں نجی کمپنی کے سیکیورٹی گارڈ کا سرکاری گارڈ پر تشدد، ویڈیو وائرل
+M0150,M0945,0.8593,10,1,28,0.5,iran;irgc;israel;usa,True,False,"Naval blockade signals 'adversary’s failure', says IRGC navy chief",ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0150,M0419,0.8499,0,0,,0.429,hormuz;iran;usa,False,False,"Naval blockade signals 'adversary’s failure', says IRGC navy chief",آبنائے ہرمز سے بحرِ ہند تک سمندری کنٹرول ہمارا ہے: ایران کا بڑا دعویٰ
+M0150,M0880,0.7958,2,0,,0.25,iran;usa,False,False,"Naval blockade signals 'adversary’s failure', says IRGC navy chief",’جنگ ہوئی تو امریکی معیشت کا دل نشانے پر ہوگا‘، ایران کی امریکا کو بڑی دھمکی
+M0151,M0427,0.8488,1,0,,0.667,asif_zardari;bilawal_bhutto;ppp;punjab,False,False,Bilawal opposes dividing Punjab into four,پنجاب کو چار حصوں میں تقسیم کرنے کے حق میں نہیں صرف جنوبی پنجاب صوبے کا قائل ہوں، بلاول
+M0151,M0484,0.8441,2,1,12,0.222,punjab;sindh,False,False,Bilawal opposes dividing Punjab into four,اسپیکر پنجاب اسمبلی کے پی پی رہنماؤں سے صوبوں کے معاملے پر سوال
+M0151,M0425,0.8094,0,0,,0.556,asif_zardari;bilawal_bhutto;ppp;punjab;sindh,False,False,Bilawal opposes dividing Punjab into four,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0152,M0429,0.8243,1,0,,0.3,maryam_nawaz;nawaz_sharif;punjab,False,False,No one's rule remains forever: Maryam,حکومت سدا نہیں رہتی اور اقتدار سے زیادہ عارضی کچھ بھی نہیں ہے، وزیراعلیٰ پنجاب
+M0152,M0398,0.8156,0,0,,0.4,maryam_nawaz;pmln;ppp;punjab,False,False,No one's rule remains forever: Maryam,بڑوں نے غلطیاں کیں، پھر سیکھا، اب ہم ایک دوسرے کی حکومت گرانے کی سازش نہیں کرتے، بلاول بھٹو
+M0152,M0433,0.8122,1,0,,0.25,maryam_nawaz;punjab,False,False,No one's rule remains forever: Maryam,عظمیٰ بخاری کا مریم نواز کے بیرون ملک دورے سے متعلق جھوٹی خبر پر سخت ردعمل
+M0153,M0449,0.8376,1,1,886,0.5,punjab;saudi_arabia;sbp;shehbaz_sharif,True,False,"PM hails alliance unity on security, sovereignty",ایس ایم ایز کو آسان قرضوں کی فراہمی کیلیے رہنمائی اور معاونت فراہم کرنے کی ہدایت
+M0153,M0904,0.8343,1,0,,0.2,punjab;saudi_arabia;shehbaz_sharif;turkiye,False,False,"PM hails alliance unity on security, sovereignty",تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0153,M0470,0.8284,23,0,,0.25,sbp;shehbaz_sharif,False,False,"PM hails alliance unity on security, sovereignty",وزیراعظم نے چھوٹے کاروباری طبقے پر عائد شرط ختم کردی
+M0154,M0485,0.8168,2,0,,0.1,punjab,False,False,"Zardari, Shujaat discuss politics",بلوچستان میں مسلم لیگ ق کی سیاسی سرگرمیاں تیز، اہم شخصیات سمیت دیگر افراد پارٹی میں شامل
+M0154,M0381,0.8151,0,0,,0.571,asif_zardari;lahore;mohsin_naqvi;punjab,False,False,"Zardari, Shujaat discuss politics",صدر مملکت آصف کی وزیر داخلہ سے ملاقات،  مجموعی سیاسی صورتحال کے حوالے سے گفتگو
+M0154,M0398,0.8118,0,0,,0.3,asif_zardari;ppp;punjab,False,False,"Zardari, Shujaat discuss politics",بڑوں نے غلطیاں کیں، پھر سیکھا، اب ہم ایک دوسرے کی حکومت گرانے کی سازش نہیں کرتے، بلاول بھٹو
+M0155,M0392,0.8531,0,0,,0.0,,True,False,Libya migrant boat reports unverified,لیبیا کشتی حادثے میں لاپتا باجوڑ کے نوجوانوں کا چھ روز بعد بھی سراغ نہ مل سکا
+M0155,M0397,0.7924,0,0,,0.0,,False,False,Libya migrant boat reports unverified,بلاول بھٹو  کی پارٹی کے سینئر رہنما کو مولانا فضل الرحمان کے گھر کے باہر پہنچنے کی ہدایت
+M0155,M0433,0.7924,1,0,,0.0,,False,False,Libya migrant boat reports unverified,عظمیٰ بخاری کا مریم نواز کے بیرون ملک دورے سے متعلق جھوٹی خبر پر سخت ردعمل
+M0156,M0904,0.8241,1,0,,0.273,asim_munir;ishaq_dar;islamabad;saudi_arabia;shehbaz_sharif;turkiye,False,False,Makkah alliance turns commitment into action,تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0156,M0933,0.8029,1,0,,0.214,houthi;saudi_arabia;turkiye,False,False,Makkah alliance turns commitment into action,یمن جنگ کل ختم ہو سکتی ہے اگر حوثی مذاکرات کی میز پر آ جائیں، ترجمان سعودی اتحاد
+M0156,M0485,0.7997,2,0,,0.0,,False,False,Makkah alliance turns commitment into action,بلوچستان میں مسلم لیگ ق کی سیاسی سرگرمیاں تیز، اہم شخصیات سمیت دیگر افراد پارٹی میں شامل
+M0157,M0904,0.8171,1,0,,0.227,iran;islamabad;saudi_arabia;turkiye;usa,False,False,Erdogan completes ratification of pact,تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0157,M0933,0.7943,1,0,,0.455,houthi;iran;saudi_arabia;turkiye;yemen,False,False,Erdogan completes ratification of pact,یمن جنگ کل ختم ہو سکتی ہے اگر حوثی مذاکرات کی میز پر آ جائیں، ترجمان سعودی اتحاد
+M0157,M0945,0.7884,10,0,,0.25,iran;israel;usa,False,False,Erdogan completes ratification of pact,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0158,M0435,0.8048,1,0,,0.0,,False,False,Lack of joint court policy raises questions,جے یو آئی رہنماؤں اور کارکنان کی گرفتاریاں، وکلاء کا بلوچستان میں عدالتی کارروائی کا بائیکاٹ
+M0158,M0428,0.7973,1,0,,0.0,,False,False,Lack of joint court policy raises questions,کراچی: ایم کیو ایم پاکستان کا 29 نومبر کی ریلی اور جلسہ منسوخ کرنے پر غور
+M0158,M0383,0.797,0,0,,0.0,,False,False,Lack of joint court policy raises questions,آزاد کشمیر میں کالعدم کمیٹی کی مسلح سرگرمیوں کے مبینہ شواہد سامنے آگئے، ریاستی اداروں کو کھلی دھمکیاں
+M0159,M0934,0.8132,1,0,,0.0,,False,False,'PM must clear air on new provinces',ہمارے پاس پیسے نہیں، پیٹرول اور روٹی پر سبسڈی ختم، لوڈشیڈنگ بھی ہوگی؛ ایرانی صدر
+M0159,M0493,0.8104,2,0,,0.0,,False,False,'PM must clear air on new provinces',نئے صوبوں کا مطالبہ آئینی ہے، ریفرنڈم سے انکار آئین سے انکار ہے، علی خورشیدی
+M0159,M0425,0.8057,0,1,47,0.0,,False,False,'PM must clear air on new provinces',فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0160,M0397,0.8116,0,0,,0.0,,False,False,Sanaullah calls for empowering LGs,بلاول بھٹو  کی پارٹی کے سینئر رہنما کو مولانا فضل الرحمان کے گھر کے باہر پہنچنے کی ہدایت
+M0160,M0484,0.8107,2,0,,0.0,,False,False,Sanaullah calls for empowering LGs,اسپیکر پنجاب اسمبلی کے پی پی رہنماؤں سے صوبوں کے معاملے پر سوال
+M0160,M0908,0.8097,1,0,,0.0,,False,False,Sanaullah calls for empowering LGs,خواجہ سعد رفیق کی نئی سیاسی جماعت بنانے کی تردید، سول سوسائٹی تحریک تشکیل دینے کا اعلان
+M0161,M0429,0.7964,1,0,,0.0,,False,False,Laws alone cannot protect women: SC judge,حکومت سدا نہیں رہتی اور اقتدار سے زیادہ عارضی کچھ بھی نہیں ہے، وزیراعلیٰ پنجاب
+M0161,M0425,0.7922,0,0,,0.0,,False,False,Laws alone cannot protect women: SC judge,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0161,M0435,0.791,1,0,,0.0,,False,False,Laws alone cannot protect women: SC judge,جے یو آئی رہنماؤں اور کارکنان کی گرفتاریاں، وکلاء کا بلوچستان میں عدالتی کارروائی کا بائیکاٹ
+M0162,M0920,0.8086,1,0,,0.0,,False,False,President urges faster G-B development,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0162,M0455,0.7952,2,0,,0.0,,False,False,President urges faster G-B development,پیٹرولیم قیمتوں میں کمی؛  گڈز ٹرانسپورٹ کا کرایوں میں بھی کمی کا اعلان
+M0162,M0461,0.7946,188,0,,0.0,,False,False,President urges faster G-B development,اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0163,M0470,0.7915,23,0,,0.0,,False,False,Senate panel probes tax evasion in ex-FATA,وزیراعظم نے چھوٹے کاروباری طبقے پر عائد شرط ختم کردی
+M0163,M0474,0.7913,29,0,,0.333,fbr,False,False,Senate panel probes tax evasion in ex-FATA,ٹائر سازی کی صنعت میں پیداوار کی نگرانی کیلیے ایف بی آر کا نیا اقدام
+M0163,M0463,0.7891,135,0,,0.25,fbr,False,False,Senate panel probes tax evasion in ex-FATA,پیٹرول کا وافر ذخیرہ موجود ہے، حکومت نے آئل کمپنیز کے خدشات دور کردیے
+M0164,M0920,0.81,1,0,,0.0,,False,False,Pakistan reaffirms nuclear security,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0164,M0904,0.7999,1,1,26,0.059,islamabad,False,False,Pakistan reaffirms nuclear security,تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0164,M0463,0.7967,135,1,15,0.0,,False,False,Pakistan reaffirms nuclear security,پیٹرول کا وافر ذخیرہ موجود ہے، حکومت نے آئل کمپنیز کے خدشات دور کردیے
+M0165,M0879,0.7895,2,0,,0.0,,False,False,Three convicted over UK woman's forced marriage,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0165,M0420,0.7889,0,0,,0.0,,False,False,Three convicted over UK woman's forced marriage,پشاور ہائیکورٹ نے پاکستانی خاتون کے افغان شوہر کی ملک بدری 6 ماہ کے لیے روک دی
+M0165,M0888,0.7846,2,0,,0.0,,False,False,Three convicted over UK woman's forced marriage,’شادی اور ہنی مون منا کر واپس آئیں‘: عدالت نے پی ٹی آئی احتجاج کیس میں ملزم کو لمبی تاریخ دیدی
+M0166,M0439,0.8155,88,0,,0.5,ecp,False,False,ECP says parties control women tickets,فیکٹ چیک: پنجاب بلدیاتی انتخابات میں امیدواروں کی تعلیمی قابلیت کا وائرل دعویٰ جعلی نکلا
+M0166,M0425,0.8065,0,0,,0.0,,False,False,ECP says parties control women tickets,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0166,M0493,0.7957,2,0,,0.0,,False,False,ECP says parties control women tickets,نئے صوبوں کا مطالبہ آئینی ہے، ریفرنڈم سے انکار آئین سے انکار ہے، علی خورشیدی
+M0167,M0450,0.888,1,3,208;260;468,1.0,adb;kp;punjab,True,True,ADB approves $468m for Pak water,ایشیائی ترقیاتی بینک کی پاکستان کو 468 ملین ڈالر کے دو رعایتی قرضوں کی منظوری
+M0167,M0920,0.792,1,0,,0.0,,False,False,ADB approves $468m for Pak water,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0167,M0913,0.7913,1,0,,0.0,,False,False,ADB approves $468m for Pak water,فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0168,M0917,0.8136,1,0,,0.0,,True,False,German airline eyes direct Pakistan flights,پی آئی اے کی تاریخ کا سب سے بڑا طیاروں کی خریداری کا منصوبہ، 50 نئے جہاز بیڑے میں شامل کرنے کی تیاری
+M0168,M0439,0.7952,88,0,,0.0,,False,False,German airline eyes direct Pakistan flights,فیکٹ چیک: پنجاب بلدیاتی انتخابات میں امیدواروں کی تعلیمی قابلیت کا وائرل دعویٰ جعلی نکلا
+M0168,M0442,0.7943,3,0,,0.0,,False,False,German airline eyes direct Pakistan flights,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0169,M0897,0.7914,2,0,,0.0,,False,False,Seven 'terrorists' eliminated in Bannu,موسیٰ خیل؛ پولیس تھانے پر دو درجن سے زائد دہشت گردوں کا حملہ، دو اہلکار شہید
+M0169,M0383,0.7845,0,0,,0.0,,False,False,Seven 'terrorists' eliminated in Bannu,آزاد کشمیر میں کالعدم کمیٹی کی مسلح سرگرمیوں کے مبینہ شواہد سامنے آگئے، ریاستی اداروں کو کھلی دھمکیاں
+M0169,M0415,0.7799,0,0,,0.0,,False,False,Seven 'terrorists' eliminated in Bannu,میر علی میں فتنہ الخوارج کی جانب سے خواتین کو انسانی ڈھال بنانے کے ویڈیو شواہد منظرِ عام پر
+M0170,M0425,0.8317,0,0,,0.214,asif_zardari;bilawal_bhutto;ppp,False,False,Talal seeks to quash govt ouster rumours,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0170,M0398,0.8212,0,0,,0.364,asif_zardari;bilawal_bhutto;pmln;ppp,False,False,Talal seeks to quash govt ouster rumours,بڑوں نے غلطیاں کیں، پھر سیکھا، اب ہم ایک دوسرے کی حکومت گرانے کی سازش نہیں کرتے، بلاول بھٹو
+M0170,M0484,0.8171,2,0,,0.0,,False,False,Talal seeks to quash govt ouster rumours,اسپیکر پنجاب اسمبلی کے پی پی رہنماؤں سے صوبوں کے معاملے پر سوال
+M0171,M0899,0.8268,2,0,,0.333,ishaq_dar,False,False,"Dar, Turkish FM discuss de-escalation",اسحاق ڈار کا ایرانی وزیر خارجہ سے ٹیلیفونک رابطہ، اعلیٰ سطح کے روابط جاری رکھنے پر اتفاق
+M0171,M0904,0.8103,1,0,,0.056,ishaq_dar,False,False,"Dar, Turkish FM discuss de-escalation",تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0171,M0431,0.8024,1,0,,0.0,,False,False,"Dar, Turkish FM discuss de-escalation",پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0172,M0420,0.7903,0,0,,0.0,,False,False,'Law against child marriage mandatory',پشاور ہائیکورٹ نے پاکستانی خاتون کے افغان شوہر کی ملک بدری 6 ماہ کے لیے روک دی
+M0172,M0439,0.7834,88,0,,0.0,,False,False,'Law against child marriage mandatory',فیکٹ چیک: پنجاب بلدیاتی انتخابات میں امیدواروں کی تعلیمی قابلیت کا وائرل دعویٰ جعلی نکلا
+M0172,M0890,0.7791,2,0,,0.0,,False,False,'Law against child marriage mandatory',پاکستان کی پہلی نیٹ فلکس سیریز بھارت میں ریلیز نہیں ہو گی، بھارتی میڈیا کا دعویٰ
+M0173,M0490,0.8308,2,0,,0.25,sbp,True,False,Rs200 commemorative coin issued,اسٹیٹ بینک نے 100 روپے کا یادگاری سکہ جاری کر دیا
+M0173,M0974,0.7851,7,0,,0.0,,False,False,Rs200 commemorative coin issued,کاویا مرن نے شادی کی تقریب سے پہلے ملازمین میں سونے کی انگوٹھیاں بانٹ دیں
+M0173,M0442,0.7774,3,0,,0.0,,False,False,Rs200 commemorative coin issued,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0174,M0921,0.8167,0,0,,0.0,,False,False,Flour price row grinds Hyderabad into a standoff,حکومتی کوششیں ناکام؛ ملک بھر میں آٹے کی قیمتیں مزید بڑھ گئیں
+M0174,M0922,0.8125,0,0,,0.167,sindh,False,False,Flour price row grinds Hyderabad into a standoff,حکومت نے 25 لاکھ میٹرک ٹن تک گندم درآمد کرنے کی منظوری دے دی
+M0174,M0426,0.8011,1,0,,0.0,,False,False,Flour price row grinds Hyderabad into a standoff,حکومت نے اگلے 3 روز کیلئے پیٹرول کی قیمت میں مزید کمی کردی
+M0175,M0437,0.8303,1,1,169,0.0,,True,False,"Mobile phones worth over Rs7m, cash looted",کراچی؛ قائد آباد شاپنگ سینٹر میں بڑی ڈکیتی، 169 موبائل فون اور 8 لاکھ روپے لوٹ لیے گئے
+M0175,M0886,0.7984,2,0,,0.0,,False,False,"Mobile phones worth over Rs7m, cash looted",لاہور: خاتون سے دست درازی پر تھانیدار معطل
+M0175,M0936,0.7911,37,0,,0.0,,False,False,"Mobile phones worth over Rs7m, cash looted",جیب میں رکھا موبائل فون پھٹنے سے نوجوان ہلاک
+M0176,M0402,0.8221,2344,0,,0.0,,False,False,Public hospitals staff to be tested across Sindh,پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0176,M0444,0.8097,2335,0,,0.333,karachi,False,False,Public hospitals staff to be tested across Sindh,جناح اسپتال کراچی میں نجی کمپنی کے سیکیورٹی گارڈ کا سرکاری گارڈ پر تشدد، ویڈیو وائرل
+M0176,M0418,0.8065,2344,0,,0.0,,False,False,Public hospitals staff to be tested across Sindh,خیبرپختونخوا کے 8 میڈیکل ٹیچنگ اسپتالوں کے ادویات فراہمی کے معاہدے جمع نہ ہوسکے
+M0177,M0886,0.8035,2346,0,,0.0,,False,False,MQM-London ‘hitman’ apprehended,لاہور: خاتون سے دست درازی پر تھانیدار معطل
+M0177,M0905,0.8007,2345,0,,0.0,,False,False,MQM-London ‘hitman’ apprehended,خیبرپختونخوا سے  ہمارے 800 کارکنوں و رہنماؤں کو گرفتار کرلیا گیا، جے یو آئی
+M0177,M0478,0.7982,2346,0,,0.0,,False,False,MQM-London ‘hitman’ apprehended,سابق پولیس چیف نے مجھے 'قتل' کرنے کی کوشش کی، صدر انڈونیشیا
+M0178,M0402,0.8093,2344,1,40,0.0,,False,False,"2,179 people diagnosed with coronavirus in Sindh",پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0178,M0907,0.792,2345,0,,0.0,,False,False,"2,179 people diagnosed with coronavirus in Sindh",بلوچستان میں امراضِ قلب کے علاج کے لیے پہلا جدید ترین اسپتال مکمل، دسمبر میں افتتاح ہوگا
+M0178,M0879,0.783,2346,1,19,0.0,,False,False,"2,179 people diagnosed with coronavirus in Sindh",عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0179,M0898,0.8207,2346,0,,0.5,karachi,True,False,Youngster killed while shooting TikTok video in Karachi,کراچی: ایس آئی یو ٹی اسپتال کورنگی میں پولیس اہلکار نے خودکشی کرلی
+M0179,M0936,0.8205,2307,0,,0.0,,False,False,Youngster killed while shooting TikTok video in Karachi,جیب میں رکھا موبائل فون پھٹنے سے نوجوان ہلاک
+M0179,M0447,0.8027,2333,0,,0.5,karachi,False,False,Youngster killed while shooting TikTok video in Karachi,کراچی: ٹرک ڈرائیور کی ٹریفک پولیس کی گاڑی کو ٹکریں، ویڈیو وائرل
+M0180,M0402,0.8146,2344,2,10;11,0.286,china;turkiye,False,False,Illegal plasma sale thrives in Lahore,پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0180,M0442,0.8102,2341,0,,0.2,china,False,False,Illegal plasma sale thrives in Lahore,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0180,M0921,0.798,2344,0,,0.1,lahore,False,False,Illegal plasma sale thrives in Lahore,حکومتی کوششیں ناکام؛ ملک بھر میں آٹے کی قیمتیں مزید بڑھ گئیں
+M0181,M0936,0.812,2307,0,,0.0,,False,False,Woman commits suicide with two daughters,جیب میں رکھا موبائل فون پھٹنے سے نوجوان ہلاک
+M0181,M0898,0.8035,2346,0,,0.0,,False,False,Woman commits suicide with two daughters,کراچی: ایس آئی یو ٹی اسپتال کورنگی میں پولیس اہلکار نے خودکشی کرلی
+M0181,M0884,0.7923,2346,0,,0.0,,False,False,Woman commits suicide with two daughters,سپریم کورٹ نے 3 بچوں کی مبینہ قاتل کو بری کردیا
+M0182,M0879,0.813,2346,0,,0.25,lahore;punjab,False,False,Letter to Punjab IGP seeks ban on PUBG video game,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0182,M0392,0.7994,2344,0,,0.0,,False,False,Letter to Punjab IGP seeks ban on PUBG video game,لیبیا کشتی حادثے میں لاپتا باجوڑ کے نوجوانوں کا چھ روز بعد بھی سراغ نہ مل سکا
+M0182,M0936,0.7917,2307,0,,0.0,,False,False,Letter to Punjab IGP seeks ban on PUBG video game,جیب میں رکھا موبائل فون پھٹنے سے نوجوان ہلاک
+M0183,M0916,0.7907,2345,0,,0.0,,False,False,NGO offers transgender people foreign scholarships,فری لانسرز کی برآمدات رواں مالی سال 760 ملین ڈالر تک پہنچ گئیں، وزیر خزانہ
+M0183,M0412,0.7901,2344,0,,0.2,usa,False,False,NGO offers transgender people foreign scholarships,"عطا تارڑ کا  سرکاری سطح پر ""سانجھ"" کے نام سے پنجابی نیوز چینل لانچ کرنے  کا اعلان"
+M0183,M0442,0.7876,2341,0,,0.0,,False,False,NGO offers transgender people foreign scholarships,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0184,M0431,0.8211,2343,0,,0.143,china,False,False,‘Pakistan’s progress linked to Balochistan peace’,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0184,M0448,0.8184,2343,0,,0.111,china,False,False,‘Pakistan’s progress linked to Balochistan peace’,شوگر سیکٹر کو ڈی ریگولیٹ کرنے کے مثبت نتائج نکلیں گے، چیئرمین پی ایس ایم اے
+M0184,M0470,0.8143,2321,0,,0.0,,False,False,‘Pakistan’s progress linked to Balochistan peace’,وزیراعظم نے چھوٹے کاروباری طبقے پر عائد شرط ختم کردی
+M0185,M0456,0.781,2342,0,,0.0,,False,False,Balochistan collects Rs2.5b from mineral sector,پاکستان کے زرمبادلہ کے ذخائر میں مزید اضافہ
+M0185,M0448,0.7781,2343,0,,0.0,,False,False,Balochistan collects Rs2.5b from mineral sector,شوگر سیکٹر کو ڈی ریگولیٹ کرنے کے مثبت نتائج نکلیں گے، چیئرمین پی ایس ایم اے
+M0185,M0922,0.7777,2344,0,,0.167,balochistan,False,False,Balochistan collects Rs2.5b from mineral sector,حکومت نے 25 لاکھ میٹرک ٹن تک گندم درآمد کرنے کی منظوری دے دی
+M0186,M0442,0.7769,2341,0,,0.0,,False,False,First phase of HingIaj road construction completed,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0186,M0939,0.7712,2295,0,,0.0,,False,False,First phase of HingIaj road construction completed,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0186,M0385,0.771,2344,0,,0.0,,False,False,First phase of HingIaj road construction completed,ایئرکرافٹ اونرز اینڈ آپریٹرز کی قوم کو تاریخی خلائی کامیابی پر مبارکباد
+M0187,M0398,0.8306,2344,0,,0.2,bilawal_bhutto;ppp,False,False,"Bilawal, Mengal agree on joint strategy for budget",بڑوں نے غلطیاں کیں، پھر سیکھا، اب ہم ایک دوسرے کی حکومت گرانے کی سازش نہیں کرتے، بلاول بھٹو
+M0187,M0425,0.8295,2344,0,,0.167,bilawal_bhutto;ppp,False,False,"Bilawal, Mengal agree on joint strategy for budget",فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0187,M0427,0.8241,2343,0,,0.25,bilawal_bhutto;ppp,False,False,"Bilawal, Mengal agree on joint strategy for budget",پنجاب کو چار حصوں میں تقسیم کرنے کے حق میں نہیں صرف جنوبی پنجاب صوبے کا قائل ہوں، بلاول
+M0188,M0448,0.8023,2343,0,,0.0,,False,False,K-P wants revival of tourism hit hard by Covid,شوگر سیکٹر کو ڈی ریگولیٹ کرنے کے مثبت نتائج نکلیں گے، چیئرمین پی ایس ایم اے
+M0188,M0485,0.7968,2346,0,,0.2,kp,False,False,K-P wants revival of tourism hit hard by Covid,بلوچستان میں مسلم لیگ ق کی سیاسی سرگرمیاں تیز، اہم شخصیات سمیت دیگر افراد پارٹی میں شامل
+M0188,M0968,0.7968,2331,0,,0.333,kp,False,False,K-P wants revival of tourism hit hard by Covid,کراچی میں ہاکی کا بڑا ایونٹ سجنے کو تیار، نیشنل ہاکی چیمپئن شپ کی تاریخ سامنے آگئی
+M0189,M0429,0.822,2344,0,,0.1,kp,False,False,Poor internet access for students echoes in K-P assembly,حکومت سدا نہیں رہتی اور اقتدار سے زیادہ عارضی کچھ بھی نہیں ہے، وزیراعلیٰ پنجاب
+M0189,M0425,0.819,2345,0,,0.077,ppp,False,False,Poor internet access for students echoes in K-P assembly,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0189,M0879,0.8165,2347,0,,0.077,kp,False,False,Poor internet access for students echoes in K-P assembly,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0190,M0879,0.8197,2347,1,19,0.182,kp;pti,False,False,K-P up in arms against custodial torture,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0190,M0498,0.8187,2347,0,,0.0,,False,False,K-P up in arms against custodial torture,کراچی: قوم پرست جماعت کی ریلی میں پاکستان مخالف نعروں کا مقدمہ درج
+M0190,M0905,0.8184,2346,0,,0.111,kp,False,False,K-P up in arms against custodial torture,خیبرپختونخوا سے  ہمارے 800 کارکنوں و رہنماؤں کو گرفتار کرلیا گیا، جے یو آئی
+M0191,M0886,0.8203,2347,0,,0.0,,True,False,Another case of police excesses surfaces,لاہور: خاتون سے دست درازی پر تھانیدار معطل
+M0191,M0498,0.8037,2347,0,,0.0,,False,False,Another case of police excesses surfaces,کراچی: قوم پرست جماعت کی ریلی میں پاکستان مخالف نعروں کا مقدمہ درج
+M0191,M0433,0.7985,2344,0,,0.0,,False,False,Another case of police excesses surfaces,عظمیٰ بخاری کا مریم نواز کے بیرون ملک دورے سے متعلق جھوٹی خبر پر سخت ردعمل
+M0192,M0383,0.8049,2344,0,,1.0,ajk;india,False,False,"Virus cases in Indian Occupied Kashmir top 7,000",آزاد کشمیر میں کالعدم کمیٹی کی مسلح سرگرمیوں کے مبینہ شواہد سامنے آگئے، ریاستی اداروں کو کھلی دھمکیاں
+M0192,M0402,0.7903,2344,1,40,0.167,india,False,False,"Virus cases in Indian Occupied Kashmir top 7,000",پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0192,M0446,0.7889,2328,0,,0.0,,False,False,"Virus cases in Indian Occupied Kashmir top 7,000",پاکستان میں ذیابیطس کے ساڑھے 3 کروڑ مریض، نوجوان بھی تیزی سے متاثر ہونے لگے
+M0193,M0383,0.8062,2344,0,,0.4,ajk;india,False,False,AJK president lauds Joe Biden for urging India to restore people’s rights in IOJ&K,آزاد کشمیر میں کالعدم کمیٹی کی مسلح سرگرمیوں کے مبینہ شواہد سامنے آگئے، ریاستی اداروں کو کھلی دھمکیاں
+M0193,M0442,0.798,2341,0,,0.0,,False,False,AJK president lauds Joe Biden for urging India to restore people’s rights in IOJ&K,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0193,M0945,0.797,2334,1,28,0.111,usa,False,False,AJK president lauds Joe Biden for urging India to restore people’s rights in IOJ&K,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0194,M0879,0.8001,2346,1,27,0.0,,False,False,"Hinduism being masqueraded as secularism in India, says AJK president",عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0194,M0383,0.791,2344,0,,0.25,ajk;india,False,False,"Hinduism being masqueraded as secularism in India, says AJK president",آزاد کشمیر میں کالعدم کمیٹی کی مسلح سرگرمیوں کے مبینہ شواہد سامنے آگئے، ریاستی اداروں کو کھلی دھمکیاں
+M0194,M0484,0.7839,2346,0,,0.0,,False,False,"Hinduism being masqueraded as secularism in India, says AJK president",اسپیکر پنجاب اسمبلی کے پی پی رہنماؤں سے صوبوں کے معاملے پر سوال
+M0195,M0383,0.8151,2346,0,,0.5,ajk;india,False,False,World leaders urged to help end Indian atrocities against Kashmiris,آزاد کشمیر میں کالعدم کمیٹی کی مسلح سرگرمیوں کے مبینہ شواہد سامنے آگئے، ریاستی اداروں کو کھلی دھمکیاں
+M0195,M0879,0.8047,2348,0,,0.0,,False,False,World leaders urged to help end Indian atrocities against Kashmiris,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0195,M0493,0.7957,2348,1,10,0.0,,False,False,World leaders urged to help end Indian atrocities against Kashmiris,نئے صوبوں کا مطالبہ آئینی ہے، ریفرنڈم سے انکار آئین سے انکار ہے، علی خورشیدی
+M0196,M0493,0.826,3,2,100;29,0.2,mqm;ppp;sindh,True,False,Shahid Khaqan Abbasi warns against referendum on new provinces without a clear roadmap,نئے صوبوں کا مطالبہ آئینی ہے، ریفرنڈم سے انکار آئین سے انکار ہے، علی خورشیدی
+M0196,M0484,0.8098,3,1,12,0.214,kp;punjab;sindh,False,False,Shahid Khaqan Abbasi warns against referendum on new provinces without a clear roadmap,اسپیکر پنجاب اسمبلی کے پی پی رہنماؤں سے صوبوں کے معاملے پر سوال
+M0196,M0425,0.8081,1,0,,0.25,mqm;ppp;punjab;sindh,False,False,Shahid Khaqan Abbasi warns against referendum on new provinces without a clear roadmap,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0197,M0933,0.8053,2,0,,0.455,houthi;iran;saudi_arabia;turkiye;yemen,False,False,Makkah pact trio to discuss Yemen conflict: Asif,یمن جنگ کل ختم ہو سکتی ہے اگر حوثی مذاکرات کی میز پر آ جائیں، ترجمان سعودی اتحاد
+M0197,M0488,0.8005,3,0,,0.25,houthi;saudi_arabia;yemen,False,False,Makkah pact trio to discuss Yemen conflict: Asif,حوثیوں نے سعودی عرب کے ساتھ جنگ بندی کے لیے شرائط پیش کردیں
+M0197,M0904,0.7947,2,0,,0.227,iran;islamabad;saudi_arabia;turkiye;usa,False,False,Makkah pact trio to discuss Yemen conflict: Asif,تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0198,M0432,0.8282,0,1,12,0.4,karachi;sindh,False,False,FIR over Karachi building collapse omits government officials despite SBCA action,کراچی؛ عمارت گرنے کے واقعے پر ایس بی سی اے کے مزید 12 افسران معطل
+M0198,M0452,0.8212,0,1,25,0.222,karachi;sindh,False,False,FIR over Karachi building collapse omits government officials despite SBCA action,پیر تک عمارتیں ڈی سیل نہ کیں تو کاروبار بند کرکے سڑکوں پر آجائیں گے، آباد
+M0198,M0498,0.7983,3,2,30;34,0.4,karachi;sindh,False,False,FIR over Karachi building collapse omits government officials despite SBCA action,کراچی: قوم پرست جماعت کی ریلی میں پاکستان مخالف نعروں کا مقدمہ درج
+M0199,M0922,0.8506,2,1,20,0.125,ishaq_dar,True,False,Govt mulls 500k-tonne wheat import,حکومت نے 25 لاکھ میٹرک ٹن تک گندم درآمد کرنے کی منظوری دے دی
+M0199,M0921,0.8211,2,1,20,0.111,karachi,False,False,Govt mulls 500k-tonne wheat import,حکومتی کوششیں ناکام؛ ملک بھر میں آٹے کی قیمتیں مزید بڑھ گئیں
+M0199,M0463,0.8133,133,0,,0.0,,False,False,Govt mulls 500k-tonne wheat import,پیٹرول کا وافر ذخیرہ موجود ہے، حکومت نے آئل کمپنیز کے خدشات دور کردیے
+M0200,M0879,0.8068,2361,2,19;28,0.154,kp;punjab,False,False,"Over 300,000 put under 1,291 smart lockdowns",عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0200,M0402,0.8043,2359,3,10;36;43,0.091,kp,False,False,"Over 300,000 put under 1,291 smart lockdowns",پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0200,M0418,0.798,2359,0,,0.1,kp,False,False,"Over 300,000 put under 1,291 smart lockdowns",خیبرپختونخوا کے 8 میڈیکل ٹیچنگ اسپتالوں کے ادویات فراہمی کے معاہدے جمع نہ ہوسکے
+M0201,M0402,0.8154,2432,0,,0.1,usa,False,False,"Tales of survivors: ‘Isolation, not coronavirus, was my worst nightmare’",پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0201,M0879,0.8093,2434,2,19;28,0.077,lahore,False,False,"Tales of survivors: ‘Isolation, not coronavirus, was my worst nightmare’",عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0201,M0442,0.8035,2429,0,,0.0,,False,False,"Tales of survivors: ‘Isolation, not coronavirus, was my worst nightmare’",پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0202,M0442,0.8134,2438,0,,0.0,,False,False,'We honour his sacrifice': Dr Usama's fight against COVID-19,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0202,M0879,0.804,2443,1,19,0.0,,False,False,'We honour his sacrifice': Dr Usama's fight against COVID-19,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0202,M0402,0.8003,2441,0,,0.0,,False,False,'We honour his sacrifice': Dr Usama's fight against COVID-19,پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0203,M0402,0.833,2453,0,,0.091,china,True,False,"New coronavirus case emerges in Gilgit-Baltistan, Pakistan's tally rises to 20",پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0203,M0879,0.813,2455,2,13;19,0.0,,False,False,"New coronavirus case emerges in Gilgit-Baltistan, Pakistan's tally rises to 20",عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0203,M0442,0.81,2450,1,24,0.125,china,False,False,"New coronavirus case emerges in Gilgit-Baltistan, Pakistan's tally rises to 20",پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0204,M0922,0.8459,0,4,164;27;54;57,1.0,balochistan;ecc;ishaq_dar;kp;punjab;sindh,False,False,ECC raises wheat import to 2.5mt,حکومت نے 25 لاکھ میٹرک ٹن تک گندم درآمد کرنے کی منظوری دے دی
+M0204,M0463,0.8143,135,0,,0.125,kp,False,False,ECC raises wheat import to 2.5mt,پیٹرول کا وافر ذخیرہ موجود ہے، حکومت نے آئل کمپنیز کے خدشات دور کردیے
+M0204,M0448,0.8102,1,0,,0.375,ecc;punjab;sindh,False,False,ECC raises wheat import to 2.5mt,شوگر سیکٹر کو ڈی ریگولیٹ کرنے کے مثبت نتائج نکلیں گے، چیئرمین پی ایس ایم اے
+M0205,M0461,0.8227,188,0,,0.333,china,False,False,Work on $22b investment projects remains slow,اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0205,M0431,0.8087,1,0,,0.25,china,False,False,Work on $22b investment projects remains slow,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0205,M0470,0.8005,23,0,,0.0,,False,False,Work on $22b investment projects remains slow,وزیراعظم نے چھوٹے کاروباری طبقے پر عائد شرط ختم کردی
+M0206,M0462,0.8112,478,0,,0.0,,False,False,Exporters embrace change to secure EU access,پاک امریکا تجارتی معاہدہ کی اہم تفصیلات سامنے آ گئیں
+M0206,M0454,0.8047,2,0,,0.0,,False,False,Exporters embrace change to secure EU access,کپاس اور گندم کی مقامی پیداوار میں مزید کمی کے خطرات
+M0206,M0470,0.801,23,0,,0.0,,False,False,Exporters embrace change to secure EU access,وزیراعظم نے چھوٹے کاروباری طبقے پر عائد شرط ختم کردی
+M0207,M0448,0.8543,1,1,99,0.2,ecc,True,False,Govt asked to restore sugar export land routes,شوگر سیکٹر کو ڈی ریگولیٹ کرنے کے مثبت نتائج نکلیں گے، چیئرمین پی ایس ایم اے
+M0207,M0454,0.8145,2,0,,0.0,,False,False,Govt asked to restore sugar export land routes,کپاس اور گندم کی مقامی پیداوار میں مزید کمی کے خطرات
+M0207,M0475,0.8074,30,0,,0.0,,False,False,Govt asked to restore sugar export land routes,اکتوبر میں مہنگائی کی شرح ساڑھے 10 فیصد رہنے کا امکان، معاشی بحالی کی توقع
+M0208,M0473,0.8279,29,0,,0.0,,False,False,SPI inflation moderates to single digits,اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0208,M0471,0.8124,29,0,,0.0,,False,False,SPI inflation moderates to single digits,اوگرا نے اکتوبر کے لیے ایل این جی کی قیمتوں میں 15 فیصد تک اضافہ کردیا
+M0208,M0475,0.8105,30,1,9.5,0.0,,False,False,SPI inflation moderates to single digits,اکتوبر میں مہنگائی کی شرح ساڑھے 10 فیصد رہنے کا امکان، معاشی بحالی کی توقع
+M0209,M0458,0.836,2,0,,0.0,,True,False,"Gold prices surge Rs11,500 per tola",سونے کی قیمت میں ایک روزہ وقفے کے بعد دوبارہ اضافہ
+M0209,M0467,0.8352,248,3,10;15;200,0.0,,False,False,"Gold prices surge Rs11,500 per tola",سونے کی قیمتوں میں آج پھر بڑا اضافہ، چاندی بھی مہنگی ہوگئی
+M0209,M0459,0.8324,53,3,11;277;5,0.0,,False,False,"Gold prices surge Rs11,500 per tola",آئی ایم ایف اور پاکستان کے درمیان کامیاب مذاکرات، ڈالر کے مقابلے میں روپیہ مضبوط رہا
+M0210,M0473,0.8649,29,3,100;30;60,0.333,psx,True,False,Stocks end lower on lack of triggers,اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0210,M0472,0.8116,45,1,22,0.0,,False,False,Stocks end lower on lack of triggers,انٹربینک مارکیٹ میں ڈالر کی قدر میں اضافہ
+M0210,M0459,0.804,53,1,11,0.5,imf,False,False,Stocks end lower on lack of triggers,آئی ایم ایف اور پاکستان کے درمیان کامیاب مذاکرات، ڈالر کے مقابلے میں روپیہ مضبوط رہا
+M0211,M0913,0.8668,3,7,100;12.11;167.82;20;50;7.5;7.6,0.286,china;saudi_arabia,True,False,"FoodAg signs $168m in deals, MoUs",فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0211,M0431,0.8135,1,0,,0.25,china;karachi,False,False,"FoodAg signs $168m in deals, MoUs",پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0211,M0922,0.8014,2,3,17;20;50,0.182,punjab;sindh,False,False,"FoodAg signs $168m in deals, MoUs",حکومت نے 25 لاکھ میٹرک ٹن تک گندم درآمد کرنے کی منظوری دے دی
+M0212,M0473,0.8614,27,3,100;501;60,0.2,psx,False,False,PSX edges lower in range-bound session,اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0212,M0472,0.8258,43,1,70,0.25,saudi_arabia,False,False,PSX edges lower in range-bound session,انٹربینک مارکیٹ میں ڈالر کی قدر میں اضافہ
+M0212,M0459,0.8189,51,0,,0.0,,False,False,PSX edges lower in range-bound session,آئی ایم ایف اور پاکستان کے درمیان کامیاب مذاکرات، ڈالر کے مقابلے میں روپیہ مضبوط رہا
+M0213,M0454,0.7852,1,0,,0.333,bangladesh,False,False,Bangladesh raises minimum wage by 36%,کپاس اور گندم کی مقامی پیداوار میں مزید کمی کے خطرات
+M0213,M0934,0.781,4,0,,0.0,,False,False,Bangladesh raises minimum wage by 36%,ہمارے پاس پیسے نہیں، پیٹرول اور روٹی پر سبسڈی ختم، لوڈشیڈنگ بھی ہوگی؛ ایرانی صدر
+M0213,M0883,0.7808,5,0,,1.0,bangladesh,False,False,Bangladesh raises minimum wage by 36%,بنگلہ دیش نے ملائیشیا جانے والی کشتی سے 317 افراد کو بچالیا، 7 انسانی اسمگلر گرفتار
+M0214,M0468,0.8285,251,1,10,0.0,,True,False,"Gold loses Rs11,500 amid US inflation fears",سونے کی قیمتیں  آسمان سے نیچے آ گریں، اچانک بڑی کمی ریکارڈ
+M0214,M0408,0.8271,3,1,10,0.0,,False,False,"Gold loses Rs11,500 amid US inflation fears",سونے اور چاندی کی عالمی و مقامی مارکیٹوں میں قیمت مزید گر گئی
+M0214,M0473,0.8223,26,0,,0.0,,False,False,"Gold loses Rs11,500 amid US inflation fears",اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0215,M0920,0.8481,1,0,,0.0,,True,False,"Pakistan, IFC to enhance cooperation in priority sectors",وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0215,M0431,0.8271,1,0,,0.0,,False,False,"Pakistan, IFC to enhance cooperation in priority sectors",پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0215,M0449,0.8166,1,0,,0.0,,False,False,"Pakistan, IFC to enhance cooperation in priority sectors",ایس ایم ایز کو آسان قرضوں کی فراہمی کیلیے رہنمائی اور معاونت فراہم کرنے کی ہدایت
+M0216,M0920,0.813,3,0,,0.0,,False,False,UNDP examines investment in priority climate projects,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0216,M0450,0.809,1,0,,0.0,,False,False,UNDP examines investment in priority climate projects,ایشیائی ترقیاتی بینک کی پاکستان کو 468 ملین ڈالر کے دو رعایتی قرضوں کی منظوری
+M0216,M0431,0.8042,1,0,,0.0,,False,False,UNDP examines investment in priority climate projects,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0217,M0461,0.8244,185,0,,0.0,,False,False,"Pakistan, Russia target $5b trade by 2030",اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0217,M0431,0.8181,2,1,10,0.0,,False,False,"Pakistan, Russia target $5b trade by 2030",پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0217,M0913,0.8123,4,0,,0.0,,False,False,"Pakistan, Russia target $5b trade by 2030",فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0218,M0461,0.8206,186,0,,0.0,,False,False,Bangladesh sees new era in bilateral ties,اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0218,M0920,0.7993,3,0,,0.0,,False,False,Bangladesh sees new era in bilateral ties,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0218,M0913,0.7951,3,0,,0.0,,False,False,Bangladesh sees new era in bilateral ties,فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0219,M0916,0.8257,5,0,,0.0,,True,False,Cybersecurity key to achieving Digital Pakistan vision,فری لانسرز کی برآمدات رواں مالی سال 760 ملین ڈالر تک پہنچ گئیں، وزیر خزانہ
+M0219,M0449,0.8035,3,0,,0.0,,False,False,Cybersecurity key to achieving Digital Pakistan vision,ایس ایم ایز کو آسان قرضوں کی فراہمی کیلیے رہنمائی اور معاونت فراہم کرنے کی ہدایت
+M0219,M1000,0.8002,18,0,,0.0,,False,False,Cybersecurity key to achieving Digital Pakistan vision,پی ٹی اے نے میٹا کے تعاون سے ایک لاکھ 76 ہزار واٹس ایپ اکاؤنٹس بلاک کردیا
+M0220,M0440,0.8104,15,0,,0.0,,False,False,"Court issues notices to govt, other respondents",جماعت اسلامی کا 29 نومبر کو مینار پاکستان پر جلسے کا اعلان
+M0220,M0471,0.8096,27,0,,0.25,islamabad,False,False,"Court issues notices to govt, other respondents",اوگرا نے اکتوبر کے لیے ایل این جی کی قیمتوں میں 15 فیصد تک اضافہ کردیا
+M0220,M0463,0.8095,133,0,,0.0,,False,False,"Court issues notices to govt, other respondents",پیٹرول کا وافر ذخیرہ موجود ہے، حکومت نے آئل کمپنیز کے خدشات دور کردیے
+M0221,M0425,0.7935,772,0,,0.125,asif_zardari,False,False,"President summons NA, Senate sessions",فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0221,M0484,0.7931,774,0,,0.0,,False,False,"President summons NA, Senate sessions",اسپیکر پنجاب اسمبلی کے پی پی رہنماؤں سے صوبوں کے معاملے پر سوال
+M0221,M0381,0.7892,772,0,,0.25,asif_zardari,False,False,"President summons NA, Senate sessions",صدر مملکت آصف کی وزیر داخلہ سے ملاقات،  مجموعی سیاسی صورتحال کے حوالے سے گفتگو
+M0222,M0932,0.7896,811,0,,0.0,,False,False,NA amends National University of Technology Act,انٹیلیجنس وزیر کیلیے عالم دین ہونے کی شرط ختم؛ ایران میں بڑی تبدیلی کا آغاز
+M0222,M0439,0.7835,722,0,,0.0,,False,False,NA amends National University of Technology Act,فیکٹ چیک: پنجاب بلدیاتی انتخابات میں امیدواروں کی تعلیمی قابلیت کا وائرل دعویٰ جعلی نکلا
+M0222,M0425,0.7723,810,0,,0.0,,False,False,NA amends National University of Technology Act,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0223,M0471,0.7942,1132,0,,0.0,,False,False,Traffic fines increased on national highways,اوگرا نے اکتوبر کے لیے ایل این جی کی قیمتوں میں 15 فیصد تک اضافہ کردیا
+M0223,M0906,0.7835,1162,0,,0.0,,False,False,Traffic fines increased on national highways,بجلی صارفین پر 95 ارب روپے کا اضافی بوجھ ڈالنے کی تیاری
+M0223,M0481,0.7812,1163,0,,0.0,,False,False,Traffic fines increased on national highways,اوگرا نے نومبر کے لیے آر ایل این جی 10.08 فیصد تک مہنگی کر دی
+M0224,M0425,0.7923,1167,0,,0.0,,False,False,Institutions above individuals: a call for national integrity,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0224,M0383,0.7905,1167,0,,0.0,,False,False,Institutions above individuals: a call for national integrity,آزاد کشمیر میں کالعدم کمیٹی کی مسلح سرگرمیوں کے مبینہ شواہد سامنے آگئے، ریاستی اداروں کو کھلی دھمکیاں
+M0224,M0398,0.7899,1167,0,,0.0,,False,False,Institutions above individuals: a call for national integrity,بڑوں نے غلطیاں کیں، پھر سیکھا، اب ہم ایک دوسرے کی حکومت گرانے کی سازش نہیں کرتے، بلاول بھٹو
+M0225,M0431,0.809,1541,0,,0.167,china,False,False,Mega solar or small,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0225,M0920,0.8038,1543,0,,0.0,,False,False,Mega solar or small,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0225,M0939,0.8013,1493,0,,0.0,,False,False,Mega solar or small,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0226,M0892,0.8749,0,0,,0.4,punjab;rana_irfan,True,False,Pakistan announces biggest-ever snooker talent hunt after Muscat triumph,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0226,M0972,0.8291,21,0,,0.0,,False,False,Pakistan announces biggest-ever snooker talent hunt after Muscat triumph,ورلڈ جونیئر ٹینس چیمپئن شپ کا اسلام آباد میں آغاز، 17 ممالک کے 62 کھلاڑیوں کی شرکت
+M0226,M0978,0.8282,4,0,,0.333,oman;rana_irfan,False,False,Pakistan announces biggest-ever snooker talent hunt after Muscat triumph,پاکستان کے رانا عرفان نے اسنوکر ورلڈکپ کا فائنل جیت لیا
+M0227,M0963,0.8003,2,0,,0.0,,False,False,Man City denied in controversial Arsenal draw,میسی کے مداحوں کیلیے بری خبر، انٹر میامی ایم ایل ایس کپ پلے آف سے باہر
+M0227,M0881,0.7937,0,0,,0.0,,False,False,Man City denied in controversial Arsenal draw,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0227,M0964,0.7853,5,0,,0.0,,False,False,Man City denied in controversial Arsenal draw,جوڈ بیلنگھم کا شاندار گول، رافیل نڈال اور ان کے ننھے بیٹے کا حیران کن رد عمل وائرل
+M0228,M0879,0.8111,0,0,,0.308,bushra_bibi;imran_khan;pti;punjab,False,False,"IHC rejects request to live-stream Imran, Bushra's appeal in £190m case",عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0228,M0482,0.8005,0,0,,0.0,,False,False,"IHC rejects request to live-stream Imran, Bushra's appeal in £190m case",کراچی؛ مصطفی عامر قتل کیس میں پیش رفت، عدالت کے اہم ریمارکس
+M0228,M0425,0.8,2,0,,0.062,punjab,False,False,"IHC rejects request to live-stream Imran, Bushra's appeal in £190m case",فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0229,M0881,0.811,0,0,,0.0,,False,False,Anderson claims Arsenal 'protected' by officials after VAR row,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0229,M0421,0.7922,2,0,,0.0,,False,False,Anderson claims Arsenal 'protected' by officials after VAR row,فٹبال میچ کے دوران تماشائی الیکٹرک اسکوٹر پر میدان میں داخل، کھلاڑی حیران
+M0229,M0964,0.7881,5,0,,0.0,,False,False,Anderson claims Arsenal 'protected' by officials after VAR row,جوڈ بیلنگھم کا شاندار گول، رافیل نڈال اور ان کے ننھے بیٹے کا حیران کن رد عمل وائرل
+M0230,M0391,0.8011,2,1,19,0.143,islamabad,False,False,"Hurraira, Afaq dominate Quaid-e-Azam Trophy Gold charts",نیشنل تائیکوانڈو چیمپئن شپ: پاکستان آرمی نے 40 گولڈ میڈلز کیساتھ میدان مار لیا
+M0230,M0947,0.7957,1,0,,0.0,,False,False,"Hurraira, Afaq dominate Quaid-e-Azam Trophy Gold charts",ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان
+M0230,M0979,0.7951,21,2,20;32,0.0,,False,False,"Hurraira, Afaq dominate Quaid-e-Azam Trophy Gold charts",گرینڈ بلوچستان کرکٹ لیگ کا ٹائٹل کوئٹہ بیئرز نے اپنے نام کر لیا
+M0231,M0497,0.8526,0,3,12;26;39,1.0,india,True,False,"26 killed, 12 injured in road accident in central India",بھارت میں ہولناک ٹریفک حادثہ، 26 افراد ہلاک، 12 زخمی
+M0231,M0936,0.7882,39,0,,1.0,india,False,False,"26 killed, 12 injured in road accident in central India",جیب میں رکھا موبائل فون پھٹنے سے نوجوان ہلاک
+M0231,M0910,0.7749,1,1,15,0.0,,False,False,"26 killed, 12 injured in road accident in central India",شانگلہ؛ گاڑی گہری کھائی میں گرنے سے ایک شخص جاں بحق، 15 زخمی
+M0232,M0947,0.8596,1,0,,1.0,mohsin_naqvi;pcb;qatar;sri_lanka,True,False,Naqvi rewards Pakistan A with Rs50 million after Rising Stars final,ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان
+M0232,M0979,0.8176,21,0,,0.0,,False,False,Naqvi rewards Pakistan A with Rs50 million after Rising Stars final,گرینڈ بلوچستان کرکٹ لیگ کا ٹائٹل کوئٹہ بیئرز نے اپنے نام کر لیا
+M0232,M0968,0.8155,15,0,,0.0,,False,False,Naqvi rewards Pakistan A with Rs50 million after Rising Stars final,کراچی میں ہاکی کا بڑا ایونٹ سجنے کو تیار، نیشنل ہاکی چیمپئن شپ کی تاریخ سامنے آگئی
+M0233,M0431,0.809,3,0,,0.0,,False,False,PM Shehbaz departs for Moscow on official visit to strengthen Pakistan-Russia ties,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0233,M0461,0.8068,190,0,,0.1,shehbaz_sharif,False,False,PM Shehbaz departs for Moscow on official visit to strengthen Pakistan-Russia ties,اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0233,M0965,0.8055,4,0,,0.2,iran;islamabad,False,False,PM Shehbaz departs for Moscow on official visit to strengthen Pakistan-Russia ties,ایرانی مینز اور ویمنز ہاکی ٹیمیں 22 سے 29 دسمبر تک پاکستان کا دورہ کریں گی
+M0234,M0433,0.8038,3,0,,0.0,,False,False,"Malaysian premier postpones Bangladesh visit, citing political violence",عظمیٰ بخاری کا مریم نواز کے بیرون ملک دورے سے متعلق جھوٹی خبر پر سخت ردعمل
+M0234,M0487,0.7953,0,0,,0.0,,False,False,"Malaysian premier postpones Bangladesh visit, citing political violence",مولانا فضل الرحمٰن کے گھر کو سیل کرنے کا معاملہ اسلام آباد ہائیکورٹ پہنچ گیا
+M0234,M0485,0.7944,0,0,,0.0,,False,False,"Malaysian premier postpones Bangladesh visit, citing political violence",بلوچستان میں مسلم لیگ ق کی سیاسی سرگرمیاں تیز، اہم شخصیات سمیت دیگر افراد پارٹی میں شامل
+M0235,M0888,0.8162,0,0,,0.4,islamabad;pti,True,False,"Aleema Khan's detention extended until December 19, LHC told",’شادی اور ہنی مون منا کر واپس آئیں‘: عدالت نے پی ٹی آئی احتجاج کیس میں ملزم کو لمبی تاریخ دیدی
+M0235,M0879,0.8119,0,1,19,0.444,imran_khan;lahore;pti;punjab,False,False,"Aleema Khan's detention extended until December 19, LHC told",عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0235,M0482,0.8026,0,0,,0.0,,False,False,"Aleema Khan's detention extended until December 19, LHC told",کراچی؛ مصطفی عامر قتل کیس میں پیش رفت، عدالت کے اہم ریمارکس
+M0236,M0473,0.8602,31,1,100,0.2,psx,False,False,KSE-100 sheds over 400 points as selling spreads across key sectors,اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0236,M0459,0.8192,55,1,11,0.0,,False,False,KSE-100 sheds over 400 points as selling spreads across key sectors,آئی ایم ایف اور پاکستان کے درمیان کامیاب مذاکرات، ڈالر کے مقابلے میں روپیہ مضبوط رہا
+M0236,M0472,0.8084,47,0,,0.25,saudi_arabia,False,False,KSE-100 sheds over 400 points as selling spreads across key sectors,انٹربینک مارکیٹ میں ڈالر کی قدر میں اضافہ
+M0237,M0495,0.8623,0,1,29,0.714,gaza;hamas;israel;trump;usa,True,False,Israel approves limited International Stabilization Force mission to enter Gaza,اسرائیل نے غزہ میں بین الاقوامی استحکام فورس کی محدود تعیناتی کی منظوری دے دی
+M0237,M0496,0.8285,0,0,,0.857,gaza;israel;netanyahu;trump;un;usa,False,False,Israel approves limited International Stabilization Force mission to enter Gaza,غزہ منصوبے پر عمل درآمد نہ کرنے پر بورڈ آف پیس کی اسرائیل کو وارننگ
+M0237,M0891,0.7944,0,0,,0.125,israel,False,False,Israel approves limited International Stabilization Force mission to enter Gaza,اسرائیل میں فلسطینی قیدی کو سزائے موت دینے کی تیاری، انسانی حقوق کی تنظیمیں سراپا احتجاج
+M0238,M0984,0.8176,71,1,20,0.333,india,True,False,Cricket rivalry on the brink of a brawl,دنیا کے امیر ترین کرکٹ بورڈ کی غفلت سامنے آ گئی، بھارتی کرکٹ ٹیم کو تاحال کٹس نہ مل سکیں
+M0238,M0881,0.8128,0,0,,0.333,india,False,False,Cricket rivalry on the brink of a brawl,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0238,M0384,0.8061,2,0,,0.333,india,False,False,Cricket rivalry on the brink of a brawl,رشبھ پانت کے غیر ذمہ دارانہ شاٹ پر سنیل گواسکر برہم، ردعمل کی ویڈیو وائرل
+M0239,M0957,0.7853,1,0,,0.0,,False,False,Dos Santos and Russell named World Athletes of the Year,کراچی میں خصوصی افراد کی میراتھن، 21 کلو میٹر کی دوڑ انٹرنیشنل رنر محمد سجاد نے جیت لی
+M0239,M0892,0.7768,0,0,,0.0,,False,False,Dos Santos and Russell named World Athletes of the Year,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0239,M0377,0.7706,2,0,,0.0,,False,False,Dos Santos and Russell named World Athletes of the Year,مس یونیورس میں پاکستان کی نمائندگی کرنے والی مصباح ارشد کا جذباتی پیغام وائرل
+M0240,M0934,0.8154,1,1,110,0.333,iran;usa;yemen,True,False,Oil heads for first monthly loss in five on Middle East exports,ہمارے پاس پیسے نہیں، پیٹرول اور روٹی پر سبسڈی ختم، لوڈشیڈنگ بھی ہوگی؛ ایرانی صدر
+M0240,M0453,0.8084,4,2,100;15,0.091,yemen,False,False,Oil heads for first monthly loss in five on Middle East exports,حکومت کا ونڈ فال ٹیکس کی تجویز دوبارہ زیر غور لانے کا فیصلہ
+M0240,M0460,0.8058,56,1,76,0.0,,False,False,Oil heads for first monthly loss in five on Middle East exports,پیٹرول کی قیمت میں معمولی اضافہ، ڈیزل سستا ہوگیا
+M0241,M0965,0.8352,4,0,,0.0,,True,False,"Pakistan to host Canada, Egypt in January hockey tri-series",ایرانی مینز اور ویمنز ہاکی ٹیمیں 22 سے 29 دسمبر تک پاکستان کا دورہ کریں گی
+M0241,M0967,0.8318,15,0,,0.0,,False,False,"Pakistan to host Canada, Egypt in January hockey tri-series",اسپورٹس ڈپلومیسی کے تحت ایران کا پاکستان کیساتھ ہاکی کے فروغ کے لیے اظہارِ دلچسپی
+M0241,M0968,0.8203,15,0,,0.0,,False,False,"Pakistan to host Canada, Egypt in January hockey tri-series",کراچی میں ہاکی کا بڑا ایونٹ سجنے کو تیار، نیشنل ہاکی چیمپئن شپ کی تاریخ سامنے آگئی
+M0242,M0424,0.8357,2,0,,0.5,india,False,False,India 115-1 in chase of record 418 to win New Zealand series,کرائسٹ چرچ ٹیسٹ: بھارتی بیٹرز مشکلات کا شکار، نیوزی لینڈ کی گرفت مضبوط
+M0242,M0881,0.8076,0,0,,0.5,india,False,False,India 115-1 in chase of record 418 to win New Zealand series,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0242,M0384,0.7936,2,0,,0.5,india,False,False,India 115-1 in chase of record 418 to win New Zealand series,رشبھ پانت کے غیر ذمہ دارانہ شاٹ پر سنیل گواسکر برہم، ردعمل کی ویڈیو وائرل
+M0243,M0889,0.8497,0,0,,0.333,bannu,True,False,Two children killed in IED attack targeting police van in Bannu,بنوں؛ پولیس موبائل وین پر آئی ای ڈی دھماکا، دو بچے جاں بحق، ویڈیو بھی سامنے آگئی
+M0243,M0945,0.8149,12,0,,0.0,,False,False,Two children killed in IED attack targeting police van in Bannu,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0243,M0936,0.8055,39,0,,0.0,,False,False,Two children killed in IED attack targeting police van in Bannu,جیب میں رکھا موبائل فون پھٹنے سے نوجوان ہلاک
+M0244,M0924,0.8387,0,4,116;176;350;52,0.25,trump,True,False,"Spain's conservatives win election, expected to rule with far right",ٹرمپ مخالف ہسپانوی وزیر اعظم پیڈرو سانچیز انتخابات میں سادہ اکثریت حاصل کرنے میں ناکام
+M0244,M0929,0.7967,1,0,,0.5,trump;usa,False,False,"Spain's conservatives win election, expected to rule with far right",اسپین الیکشن؛ ٹرمپ کے سامنے ڈٹ جانے والے ہسپانوی وزیراعظم کا سیاسی مستقبل خطرے میں
+M0244,M0941,0.7919,33,0,,0.0,,False,False,"Spain's conservatives win election, expected to rule with far right",یورپ میں نئی احتجاجی لہر، جین زی کی ناراضی کی وجہ کیا ہے؟
+M0245,M0488,0.8215,0,0,,0.444,houthi;oman;saudi_arabia;yemen,True,False,"Peace proposal sent to Oman for Saudi Arabia, Houthi official says",حوثیوں نے سعودی عرب کے ساتھ جنگ بندی کے لیے شرائط پیش کردیں
+M0245,M0933,0.806,1,1,24,0.556,houthi;iran;saudi_arabia;un;yemen,False,False,"Peace proposal sent to Oman for Saudi Arabia, Houthi official says",یمن جنگ کل ختم ہو سکتی ہے اگر حوثی مذاکرات کی میز پر آ جائیں، ترجمان سعودی اتحاد
+M0245,M0945,0.8037,12,0,,0.3,iran;israel;usa,False,False,"Peace proposal sent to Oman for Saudi Arabia, Houthi official says",ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0246,M0925,0.8066,1,1,5.0,0.5,usa,True,False,7.4-magnitude earthquake off Alaska’s Aleutian Islands triggers tsunami warning,لاس اینجلس کے قریب 5.0 شدت کے زلزلے کے بعد کم از کم 90 آفٹر شاکس
+M0246,M0927,0.782,1,2,30;5.0,0.5,usa,False,False,7.4-magnitude earthquake off Alaska’s Aleutian Islands triggers tsunami warning,لاس اینجلس؛ خوفناک زلزلے میں ماں کی نومولود کو سینے سے لگاکر بچانے کی ویڈیو وائرل
+M0246,M0396,0.7702,2,0,,0.0,,False,False,7.4-magnitude earthquake off Alaska’s Aleutian Islands triggers tsunami warning,افغانستان میں اسکول کے قریب خوفناک دھماکا، 7 طلبہ جاں بحق، 97 زخمی
+M0247,M0500,0.83,0,0,,0.333,iran;islamabad;trump;usa,True,False,"Vance signed Islamabad agreement but Trump tore it up, says Rezaei",ٹرمپ نے جے ڈی وینس کو ایران مذاکرات سے باہر کردیا، محسن رضائی کا بڑا الزام
+M0247,M0945,0.8245,12,1,28,0.417,iran;irgc;israel;trump;usa,False,False,"Vance signed Islamabad agreement but Trump tore it up, says Rezaei",ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0247,M0940,0.8018,107,0,,0.167,iran;usa,False,False,"Vance signed Islamabad agreement but Trump tore it up, says Rezaei",امریکا کی پہلی ترجیح تیل کی قیمتیں کم رکھنا، ایران کو جوہری ہتھیاروں سے روکنا ہے، جے ڈی وینس
+M0248,M0876,0.7691,0,0,,0.0,,False,False,Antonelli wins Qatar Grand Prix,رونالڈو کا بیٹے کیساتھ پرفیشنل فٹبال کھیلنے کا خواب پورا ہونے کے قریب
+M0248,M0442,0.7668,5,0,,0.0,,False,False,Antonelli wins Qatar Grand Prix,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0248,M0963,0.7646,2,0,,0.0,,False,False,Antonelli wins Qatar Grand Prix,میسی کے مداحوں کیلیے بری خبر، انٹر میامی ایم ایل ایس کپ پلے آف سے باہر
+M0249,M0963,0.8065,2,0,,0.0,,False,False,Marseille climb to third in France as fans defy ban on flares,میسی کے مداحوں کیلیے بری خبر، انٹر میامی ایم ایل ایس کپ پلے آف سے باہر
+M0249,M0421,0.7816,2,0,,0.0,,False,False,Marseille climb to third in France as fans defy ban on flares,فٹبال میچ کے دوران تماشائی الیکٹرک اسکوٹر پر میدان میں داخل، کھلاڑی حیران
+M0249,M0885,0.7786,0,0,,0.0,,False,False,Marseille climb to third in France as fans defy ban on flares,کراچی: گزشتہ روز لائنز ایریا میں ہونے والے جھگڑے کا مقدمہ درج
+M0250,M0978,0.7681,4,0,,0.0,,False,False,Musetti guides Italy past Alcaraz's Spain to Davis Cup glory,پاکستان کے رانا عرفان نے اسنوکر ورلڈکپ کا فائنل جیت لیا
+M0250,M0963,0.7681,2,0,,0.0,,False,False,Musetti guides Italy past Alcaraz's Spain to Davis Cup glory,میسی کے مداحوں کیلیے بری خبر، انٹر میامی ایم ایل ایس کپ پلے آف سے باہر
+M0250,M0892,0.7653,0,0,,0.0,,False,False,Musetti guides Italy past Alcaraz's Spain to Davis Cup glory,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0626,M0963,0.8092,2,0,,0.0,,False,False,Como punish Juventus as Soule double powers Roma in Serie A,میسی کے مداحوں کیلیے بری خبر، انٹر میامی ایم ایل ایس کپ پلے آف سے باہر
+M0626,M0421,0.7883,2,0,,0.0,,False,False,Como punish Juventus as Soule double powers Roma in Serie A,فٹبال میچ کے دوران تماشائی الیکٹرک اسکوٹر پر میدان میں داخل، کھلاڑی حیران
+M0626,M0964,0.782,5,0,,0.0,,False,False,Como punish Juventus as Soule double powers Roma in Serie A,جوڈ بیلنگھم کا شاندار گول، رافیل نڈال اور ان کے ننھے بیٹے کا حیران کن رد عمل وائرل
+M0627,M0899,0.8523,0,0,,0.5,iran;ishaq_dar,True,False,"FM Dar, Araghchi discuss bilateral ties, agree to meet on sidelines of ECO Summit in Tehran",اسحاق ڈار کا ایرانی وزیر خارجہ سے ٹیلیفونک رابطہ، اعلیٰ سطح کے روابط جاری رکھنے پر اتفاق
+M0627,M0920,0.8236,1,0,,0.0,,False,False,"FM Dar, Araghchi discuss bilateral ties, agree to meet on sidelines of ECO Summit in Tehran",وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0627,M0904,0.821,1,2,30;50,0.235,iran;ishaq_dar;islamabad;saudi_arabia,False,False,"FM Dar, Araghchi discuss bilateral ties, agree to meet on sidelines of ECO Summit in Tehran",تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0628,M0939,0.7825,51,0,,0.0,,False,False,Alpuri bridge rebuilding begins after delay,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0628,M0489,0.7765,0,0,,0.0,,False,False,Alpuri bridge rebuilding begins after delay,راولپنڈی؛ متروکہ وقف املاک بورڈ نے گرودوارے کو سیل کردیا
+M0628,M0452,0.7723,3,0,,0.0,,False,False,Alpuri bridge rebuilding begins after delay,پیر تک عمارتیں ڈی سیل نہ کیں تو کاروبار بند کرکے سڑکوں پر آجائیں گے، آباد
+M0629,M0377,0.7948,2,1,30,0.0,,False,False,Women face barriers to safe and independent mobility,مس یونیورس میں پاکستان کی نمائندگی کرنے والی مصباح ارشد کا جذباتی پیغام وائرل
+M0629,M0946,0.7842,13,0,,0.0,,False,False,Women face barriers to safe and independent mobility,بھارت: رکشہ ڈرائیور کی غیر ملکی یوٹیوبر سے نامناسب فرمائش، پولیس نے گرفتار کر لیا
+M0629,M0429,0.7832,3,0,,0.0,,False,False,Women face barriers to safe and independent mobility,حکومت سدا نہیں رہتی اور اقتدار سے زیادہ عارضی کچھ بھی نہیں ہے، وزیراعلیٰ پنجاب
+M0630,M0879,0.8172,0,1,27,0.0,,False,False,Mansehra prison chief jailed for contempt,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0630,M0487,0.8024,0,0,,0.0,,False,False,Mansehra prison chief jailed for contempt,مولانا فضل الرحمٰن کے گھر کو سیل کرنے کا معاملہ اسلام آباد ہائیکورٹ پہنچ گیا
+M0630,M0482,0.7988,0,0,,0.0,,False,False,Mansehra prison chief jailed for contempt,کراچی؛ مصطفی عامر قتل کیس میں پیش رفت، عدالت کے اہم ریمارکس
+M0631,M0907,0.8854,1,1,150,0.667,balochistan;sarfraz_bugti,True,True,Balochistan heart hospital completed,بلوچستان میں امراضِ قلب کے علاج کے لیے پہلا جدید ترین اسپتال مکمل، دسمبر میں افتتاح ہوگا
+M0631,M0402,0.824,2,0,,0.0,,False,False,Balochistan heart hospital completed,پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0631,M0879,0.8038,0,0,,0.0,,False,False,Balochistan heart hospital completed,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0632,M0452,0.8047,3,0,,0.0,,False,False,K-P notifies new 2026 governance rules,پیر تک عمارتیں ڈی سیل نہ کیں تو کاروبار بند کرکے سڑکوں پر آجائیں گے، آباد
+M0632,M0439,0.7996,90,0,,0.0,,False,False,K-P notifies new 2026 governance rules,فیکٹ چیک: پنجاب بلدیاتی انتخابات میں امیدواروں کی تعلیمی قابلیت کا وائرل دعویٰ جعلی نکلا
+M0632,M0410,0.7975,2,0,,0.5,kp,False,False,K-P notifies new 2026 governance rules,پنجاب بھر میں دفعہ 144؛ کھلی فضا میں ڈرون اڑانے پر پابندی
+M0633,M0902,0.8062,1,0,,0.333,lahore,True,False,Peshawar chokes as AQI hits 443,شدید دُھند کے باعث موٹر وے کے مختلف سیکشنز ٹریفک کے لیے بند
+M0633,M0410,0.7831,2,0,,0.0,,False,False,Peshawar chokes as AQI hits 443,پنجاب بھر میں دفعہ 144؛ کھلی فضا میں ڈرون اڑانے پر پابندی
+M0633,M0440,0.7807,19,0,,0.0,,False,False,Peshawar chokes as AQI hits 443,جماعت اسلامی کا 29 نومبر کو مینار پاکستان پر جلسے کا اعلان
+M0634,M0891,0.7678,0,1,30,0.0,,False,False,France exhumes former minister's body,اسرائیل میں فلسطینی قیدی کو سزائے موت دینے کی تیاری، انسانی حقوق کی تنظیمیں سراپا احتجاج
+M0634,M0898,0.7659,0,0,,0.0,,False,False,France exhumes former minister's body,کراچی: ایس آئی یو ٹی اسپتال کورنگی میں پولیس اہلکار نے خودکشی کرلی
+M0634,M0879,0.765,0,0,,0.0,,False,False,France exhumes former minister's body,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0635,M0496,0.7904,0,0,,0.286,gaza;israel,False,False,Palestinian Authority eyes elections in early 2027,غزہ منصوبے پر عمل درآمد نہ کرنے پر بورڈ آف پیس کی اسرائیل کو وارننگ
+M0635,M0493,0.7883,0,0,,0.0,,False,False,Palestinian Authority eyes elections in early 2027,نئے صوبوں کا مطالبہ آئینی ہے، ریفرنڈم سے انکار آئین سے انکار ہے، علی خورشیدی
+M0635,M0439,0.7835,90,1,28,0.0,,False,False,Palestinian Authority eyes elections in early 2027,فیکٹ چیک: پنجاب بلدیاتی انتخابات میں امیدواروں کی تعلیمی قابلیت کا وائرل دعویٰ جعلی نکلا
+M0636,M0393,0.7871,2,0,,0.0,,False,False,Sweden's outgoing PM secures key backing for new govt,پیپلز پارٹی کھلم کھلا سندھو دیش بنانے اور اپنی پراکسیز کی سرپرستی کرنا چاہتی ہے، ایم کیو ایم
+M0636,M0924,0.7818,0,1,176,0.0,,False,False,Sweden's outgoing PM secures key backing for new govt,ٹرمپ مخالف ہسپانوی وزیر اعظم پیڈرو سانچیز انتخابات میں سادہ اکثریت حاصل کرنے میں ناکام
+M0636,M0425,0.7798,2,0,,0.0,,False,False,Sweden's outgoing PM secures key backing for new govt,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0637,M0442,0.85,5,1,24,0.667,china;zeeshan_ali,False,False,Astronaut Zeeshan completes scientific experiments,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0637,M0914,0.8403,2,0,,0.667,china;zeeshan_ali,False,False,Astronaut Zeeshan completes scientific experiments,پاکستانی خلاباز ذیشان علی کا خلا میں سائنسی تجربات کا آغاز، ویڈیو سامنے آگئی
+M0637,M0479,0.8301,0,0,,0.5,china;zeeshan_ali,False,False,Astronaut Zeeshan completes scientific experiments,پاکستانی خلا باز ذیشان علی خلا سے کیا چیزیں ساتھ لائے ہیں؟
+M0638,M0898,0.7926,0,0,,0.0,,False,False,Suspect killed 'by accomplices',کراچی: ایس آئی یو ٹی اسپتال کورنگی میں پولیس اہلکار نے خودکشی کرلی
+M0638,M0886,0.7905,0,0,,0.0,,False,False,Suspect killed 'by accomplices',لاہور: خاتون سے دست درازی پر تھانیدار معطل
+M0638,M0897,0.7829,0,0,,0.0,,False,False,Suspect killed 'by accomplices',موسیٰ خیل؛ پولیس تھانے پر دو درجن سے زائد دہشت گردوں کا حملہ، دو اہلکار شہید
+M0639,M0450,0.7807,3,1,28,0.25,punjab,False,False,Washing machines remain a luxury for most homes,ایشیائی ترقیاتی بینک کی پاکستان کو 468 ملین ڈالر کے دو رعایتی قرضوں کی منظوری
+M0639,M0411,0.7699,2,0,,0.0,,False,False,Washing machines remain a luxury for most homes,سردیوں کے مہنگے سویٹر دھونے سے خراب ہو جاتے ہیں؟ صحیح طریقہ اپنائیں
+M0639,M0442,0.7659,5,1,67,0.0,,False,False,Washing machines remain a luxury for most homes,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0640,M0905,0.8026,1,0,,0.0,,False,False,Impersonator caught fleecing drivers,خیبرپختونخوا سے  ہمارے 800 کارکنوں و رہنماؤں کو گرفتار کرلیا گیا، جے یو آئی
+M0640,M0886,0.8013,0,0,,0.0,,False,False,Impersonator caught fleecing drivers,لاہور: خاتون سے دست درازی پر تھانیدار معطل
+M0640,M0498,0.7993,0,0,,0.0,,False,False,Impersonator caught fleecing drivers,کراچی: قوم پرست جماعت کی ریلی میں پاکستان مخالف نعروں کا مقدمہ درج
+M0641,M0412,0.8266,2,0,,0.2,punjab,True,False,Punjabi identity and language discussed,"عطا تارڑ کا  سرکاری سطح پر ""سانجھ"" کے نام سے پنجابی نیوز چینل لانچ کرنے  کا اعلان"
+M0641,M0425,0.7828,2,0,,0.125,punjab,False,False,Punjabi identity and language discussed,فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0641,M0398,0.7776,2,0,,0.167,punjab,False,False,Punjabi identity and language discussed,بڑوں نے غلطیاں کیں، پھر سیکھا، اب ہم ایک دوسرے کی حکومت گرانے کی سازش نہیں کرتے، بلاول بھٹو
+M0642,M0902,0.7693,1,0,,0.5,lahore,False,False,Air pollution deteriorates historic buildings,شدید دُھند کے باعث موٹر وے کے مختلف سیکشنز ٹریفک کے لیے بند
+M0642,M0879,0.7688,0,0,,0.25,lahore;punjab,False,False,Air pollution deteriorates historic buildings,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0642,M0452,0.7683,3,0,,0.0,,False,False,Air pollution deteriorates historic buildings,پیر تک عمارتیں ڈی سیل نہ کیں تو کاروبار بند کرکے سڑکوں پر آجائیں گے، آباد
+M0643,M0413,0.8099,2,0,,0.5,maryam_nawaz;nawaz_sharif;punjab,False,False,Another feather in Punjab's cap as CM takes stage at Hong Kong moot,وزیر اعلیٰ پنجاب سرکاری دورے پر ہانگ کانگ روانہ
+M0643,M0431,0.7977,3,0,,0.125,china,False,False,Another feather in Punjab's cap as CM takes stage at Hong Kong moot,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0643,M0892,0.7896,0,0,,0.143,punjab,False,False,Another feather in Punjab's cap as CM takes stage at Hong Kong moot,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0644,M0922,0.8215,2,1,25,0.167,sindh,False,False,"Official flour prices fixed, strict monitoring ordered",حکومت نے 25 لاکھ میٹرک ٹن تک گندم درآمد کرنے کی منظوری دے دی
+M0644,M0426,0.8122,3,0,,0.0,,False,False,"Official flour prices fixed, strict monitoring ordered",حکومت نے اگلے 3 روز کیلئے پیٹرول کی قیمت میں مزید کمی کردی
+M0644,M0474,0.8085,31,0,,0.0,,False,False,"Official flour prices fixed, strict monitoring ordered",ٹائر سازی کی صنعت میں پیداوار کی نگرانی کیلیے ایف بی آر کا نیا اقدام
+M0645,M0452,0.8449,3,0,,0.182,karachi;sindh,True,False,JI blames PPP govt for Karachi's illegal construction boom,پیر تک عمارتیں ڈی سیل نہ کیں تو کاروبار بند کرکے سڑکوں پر آجائیں گے، آباد
+M0645,M0432,0.8089,3,0,,0.286,karachi;sindh,False,False,JI blames PPP govt for Karachi's illegal construction boom,کراچی؛ عمارت گرنے کے واقعے پر ایس بی سی اے کے مزید 12 افسران معطل
+M0645,M0879,0.8073,0,0,,0.077,punjab,False,False,JI blames PPP govt for Karachi's illegal construction boom,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0646,M0391,0.8068,2,0,,0.0,,False,False,Pink Games closing ceremony marred by brawl,نیشنل تائیکوانڈو چیمپئن شپ: پاکستان آرمی نے 40 گولڈ میڈلز کیساتھ میدان مار لیا
+M0646,M0979,0.8012,21,0,,0.0,,False,False,Pink Games closing ceremony marred by brawl,گرینڈ بلوچستان کرکٹ لیگ کا ٹائٹل کوئٹہ بیئرز نے اپنے نام کر لیا
+M0646,M0957,0.8009,1,0,,0.5,karachi,False,False,Pink Games closing ceremony marred by brawl,کراچی میں خصوصی افراد کی میراتھن، 21 کلو میٹر کی دوڑ انٹرنیشنل رنر محمد سجاد نے جیت لی
+M0647,M0903,0.847,1,0,,0.0,,True,False,Bird bazaar leaves hospital access in a flap,کورنگی کراسنگ پر تجاوزات، مرکزی شاہراہ اور سروس روڈ پر قبضے
+M0647,M0452,0.8103,3,0,,0.143,sindh,False,False,Bird bazaar leaves hospital access in a flap,پیر تک عمارتیں ڈی سیل نہ کیں تو کاروبار بند کرکے سڑکوں پر آجائیں گے، آباد
+M0647,M0418,0.8036,2,0,,0.0,,False,False,Bird bazaar leaves hospital access in a flap,خیبرپختونخوا کے 8 میڈیکل ٹیچنگ اسپتالوں کے ادویات فراہمی کے معاہدے جمع نہ ہوسکے
+M0648,M0393,0.8268,2,0,,0.267,karachi;mqm;ppp;sindh,False,False,Nationalist march rejects division of Sindh,پیپلز پارٹی کھلم کھلا سندھو دیش بنانے اور اپنی پراکسیز کی سرپرستی کرنا چاہتی ہے، ایم کیو ایم
+M0648,M0498,0.8178,0,0,,0.182,karachi;sindh,False,False,Nationalist march rejects division of Sindh,کراچی: قوم پرست جماعت کی ریلی میں پاکستان مخالف نعروں کا مقدمہ درج
+M0648,M0493,0.8083,0,0,,0.333,karachi;mqm;ppp;sindh,False,False,Nationalist march rejects division of Sindh,نئے صوبوں کا مطالبہ آئینی ہے، ریفرنڈم سے انکار آئین سے انکار ہے، علی خورشیدی
+M0649,M0936,0.8116,39,0,,0.0,,False,False,Breakfast outing turns fatal as three friends die in crash,جیب میں رکھا موبائل فون پھٹنے سے نوجوان ہلاک
+M0649,M0910,0.8072,1,0,,0.0,,False,False,Breakfast outing turns fatal as three friends die in crash,شانگلہ؛ گاڑی گہری کھائی میں گرنے سے ایک شخص جاں بحق، 15 زخمی
+M0649,M0889,0.8049,0,0,,0.0,,False,False,Breakfast outing turns fatal as three friends die in crash,بنوں؛ پولیس موبائل وین پر آئی ای ڈی دھماکا، دو بچے جاں بحق، ویڈیو بھی سامنے آگئی
+M0650,M0392,0.8039,2,0,,0.0,,False,False,Hopes fade as search for survivors nears end,لیبیا کشتی حادثے میں لاپتا باجوڑ کے نوجوانوں کا چھ روز بعد بھی سراغ نہ مل سکا
+M0650,M0879,0.8018,0,0,,0.0,,False,False,Hopes fade as search for survivors nears end,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0650,M0936,0.7932,39,0,,0.0,,False,False,Hopes fade as search for survivors nears end,جیب میں رکھا موبائل فون پھٹنے سے نوجوان ہلاک
+M0651,M0887,0.8001,0,0,,0.0,,True,False,"Eleven coalminers abducted, executed in Kohlu",کے پی میں قانون کی حکمرانی بحال؛ غیر قانونی پلیسر گولڈ مائننگ کو کامیابی سے روک دیا گیا
+M0651,M0425,0.7923,2,0,,0.1,asif_zardari,False,False,"Eleven coalminers abducted, executed in Kohlu",فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0651,M0396,0.7919,2,0,,0.0,,False,False,"Eleven coalminers abducted, executed in Kohlu",افغانستان میں اسکول کے قریب خوفناک دھماکا، 7 طلبہ جاں بحق، 97 زخمی
+M0652,M0418,0.797,0,0,,0.0,,False,False,PR grapples with shortage of 70 coaches,خیبرپختونخوا کے 8 میڈیکل ٹیچنگ اسپتالوں کے ادویات فراہمی کے معاہدے جمع نہ ہوسکے
+M0652,M0984,0.7892,69,0,,0.0,,False,False,PR grapples with shortage of 70 coaches,دنیا کے امیر ترین کرکٹ بورڈ کی غفلت سامنے آ گئی، بھارتی کرکٹ ٹیم کو تاحال کٹس نہ مل سکیں
+M0652,M0463,0.7889,135,0,,0.0,,False,False,PR grapples with shortage of 70 coaches,پیٹرول کا وافر ذخیرہ موجود ہے، حکومت نے آئل کمپنیز کے خدشات دور کردیے
+M0653,M0425,0.8628,0,0,,0.375,asif_zardari;bilawal_bhutto;karachi;mqm;ppp;sindh,True,False,"No referendum talks in Bilawal meeting, PPP to remain part of coalition: minister",فارم 47 کی پیداوار، چور دروازے سے  آنے والے ہی کہہ سکتے ہیں اسمبلی کی کوئی اہمیت نہیں، شرجیل میمن
+M0653,M0484,0.8565,2,0,,0.056,sindh,False,False,"No referendum talks in Bilawal meeting, PPP to remain part of coalition: minister",اسپیکر پنجاب اسمبلی کے پی پی رہنماؤں سے صوبوں کے معاملے پر سوال
+M0653,M0398,0.8564,0,0,,0.176,asif_zardari;bilawal_bhutto;ppp,False,False,"No referendum talks in Bilawal meeting, PPP to remain part of coalition: minister",بڑوں نے غلطیاں کیں، پھر سیکھا، اب ہم ایک دوسرے کی حکومت گرانے کی سازش نہیں کرتے، بلاول بھٹو
+M0654,M0399,0.8035,0,0,,0.333,cda;islamabad,False,False,ICT moves to probe property ownership by ‘foreign national’ after NADRA cancels CNIC,اسلام آباد میں اہم پیشرفت؛ تجاوزات کیخلاف کارروائیاں مزید تیز ہونے کا امکان
+M0654,M0487,0.803,2,0,,0.375,fazlur_rehman;islamabad;jui_f,False,False,ICT moves to probe property ownership by ‘foreign national’ after NADRA cancels CNIC,مولانا فضل الرحمٰن کے گھر کو سیل کرنے کا معاملہ اسلام آباد ہائیکورٹ پہنچ گیا
+M0654,M0879,0.7995,2,0,,0.0,,False,False,ICT moves to probe property ownership by ‘foreign national’ after NADRA cancels CNIC,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0655,M0462,0.8004,479,0,,0.143,usa,False,False,US tariffs: road ahead for Pakistan,پاک امریکا تجارتی معاہدہ کی اہم تفصیلات سامنے آ گئیں
+M0655,M0453,0.7848,3,2,25;90,0.091,china,False,False,US tariffs: road ahead for Pakistan,حکومت کا ونڈ فال ٹیکس کی تجویز دوبارہ زیر غور لانے کا فیصلہ
+M0655,M0473,0.7793,30,1,60,0.125,china,False,False,US tariffs: road ahead for Pakistan,اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0656,M0473,0.8301,30,0,,0.0,,False,False,Rs57b oil profits mask $6b upgrade,اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0656,M0475,0.8198,31,1,27,0.0,,False,False,Rs57b oil profits mask $6b upgrade,اکتوبر میں مہنگائی کی شرح ساڑھے 10 فیصد رہنے کا امکان، معاشی بحالی کی توقع
+M0656,M0453,0.816,3,0,,0.0,,False,False,Rs57b oil profits mask $6b upgrade,حکومت کا ونڈ فال ٹیکس کی تجویز دوبارہ زیر غور لانے کا فیصلہ
+M0657,M0402,0.8199,1,0,,0.143,india,False,False,Five-point agenda to reset economic governance,پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0657,M0462,0.8185,479,0,,0.0,,False,False,Five-point agenda to reset economic governance,پاک امریکا تجارتی معاہدہ کی اہم تفصیلات سامنے آ گئیں
+M0657,M0920,0.8135,0,0,,0.0,,False,False,Five-point agenda to reset economic governance,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0658,M0460,0.7977,52,0,,0.0,,False,False,Oil up 2% on mine strikes in Hormuz,پیٹرول کی قیمت میں معمولی اضافہ، ڈیزل سستا ہوگیا
+M0658,M0467,0.7906,246,0,,0.0,,False,False,Oil up 2% on mine strikes in Hormuz,سونے کی قیمتوں میں آج پھر بڑا اضافہ، چاندی بھی مہنگی ہوگئی
+M0658,M0481,0.7863,4,0,,0.0,,False,False,Oil up 2% on mine strikes in Hormuz,اوگرا نے نومبر کے لیے آر ایل این جی 10.08 فیصد تک مہنگی کر دی
+M0659,M0462,0.8169,473,0,,0.0,,False,False,"Pakistan, Oman eye long-term oil partnership",پاک امریکا تجارتی معاہدہ کی اہم تفصیلات سامنے آ گئیں
+M0659,M0904,0.8088,6,0,,0.0,,False,False,"Pakistan, Oman eye long-term oil partnership",تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0659,M0913,0.8072,6,0,,0.0,,False,False,"Pakistan, Oman eye long-term oil partnership",فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0660,M0461,0.8242,173,0,,0.0,,False,False,Türkiye seeks deeper mining ties,اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0660,M0431,0.8135,14,0,,0.0,,False,False,Türkiye seeks deeper mining ties,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0660,M0920,0.8084,16,0,,0.0,,False,False,Türkiye seeks deeper mining ties,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0661,M0941,0.7962,14,0,,0.0,,False,False,Millions of Spaniards stage general strike,یورپ میں نئی احتجاجی لہر، جین زی کی ناراضی کی وجہ کیا ہے؟
+M0661,M0924,0.7853,19,0,,0.0,,False,False,Millions of Spaniards stage general strike,ٹرمپ مخالف ہسپانوی وزیر اعظم پیڈرو سانچیز انتخابات میں سادہ اکثریت حاصل کرنے میں ناکام
+M0661,M0929,0.7815,18,0,,0.0,,False,False,Millions of Spaniards stage general strike,اسپین الیکشن؛ ٹرمپ کے سامنے ڈٹ جانے والے ہسپانوی وزیراعظم کا سیاسی مستقبل خطرے میں
+M0662,M0920,0.7966,34,0,,0.0,,False,False,Business rules being curtailed,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0662,M0402,0.7895,33,0,,0.0,,False,False,Business rules being curtailed,پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0662,M0470,0.787,10,0,,0.0,,False,False,Business rules being curtailed,وزیراعظم نے چھوٹے کاروباری طبقے پر عائد شرط ختم کردی
+M0663,M0913,0.8216,54,0,,0.0,,False,False,Pakistan showcases AI innovations at UAE fair,فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0663,M0442,0.812,50,0,,0.0,,False,False,Pakistan showcases AI innovations at UAE fair,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0663,M0461,0.8046,135,0,,0.0,,False,False,Pakistan showcases AI innovations at UAE fair,اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0664,M0461,0.8142,130,0,,0.0,,False,False,Farmers to get access to AI in daily lives,اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0664,M0442,0.8091,55,0,,0.0,,False,False,Farmers to get access to AI in daily lives,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0664,M0913,0.8045,59,0,,0.0,,False,False,Farmers to get access to AI in daily lives,فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0665,M0939,0.7674,26,0,,0.0,,False,False,AI risk warnings rattle global markets,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0665,M0454,0.7612,73,0,,0.0,,False,False,AI risk warnings rattle global markets,کپاس اور گندم کی مقامی پیداوار میں مزید کمی کے خطرات
+M0665,M0473,0.7602,46,1,100,0.0,,False,False,AI risk warnings rattle global markets,اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0666,M0945,0.8391,11,1,28,0.333,iran;irgc;israel;usa,False,False,"Iran’s foreign minister says ‘no new developments’ in US talks, Iranian proposal still on table",ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0666,M0419,0.8223,1,0,,0.273,hormuz;iran;usa,False,False,"Iran’s foreign minister says ‘no new developments’ in US talks, Iranian proposal still on table",آبنائے ہرمز سے بحرِ ہند تک سمندری کنٹرول ہمارا ہے: ایران کا بڑا دعویٰ
+M0666,M0880,0.8163,1,0,,0.167,iran;usa,False,False,"Iran’s foreign minister says ‘no new developments’ in US talks, Iranian proposal still on table",’جنگ ہوئی تو امریکی معیشت کا دل نشانے پر ہوگا‘، ایران کی امریکا کو بڑی دھمکی
+M0667,M0945,0.8304,11,0,,0.0,,False,False,Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0667,M0488,0.8059,1,0,,0.6,houthi;saudi_arabia;yemen,False,False,Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes,حوثیوں نے سعودی عرب کے ساتھ جنگ بندی کے لیے شرائط پیش کردیں
+M0667,M0409,0.805,1,0,,0.0,,False,False,Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes,برطانوی ایئربیس پر امریکی فوج نے متعدد ڈرونز کو پسپا کردیا، ایران سے تعلق کا شبہ
+M0668,M0904,0.8165,2,0,,0.273,iran;ishaq_dar;islamabad;saudi_arabia;turkiye;usa,False,False,Erdogan completes Turkiye's ratification of Makkah defence pact,تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0668,M0933,0.7992,2,0,,0.417,houthi;iran;saudi_arabia;turkiye;yemen,False,False,Erdogan completes Turkiye's ratification of Makkah defence pact,یمن جنگ کل ختم ہو سکتی ہے اگر حوثی مذاکرات کی میز پر آ جائیں، ترجمان سعودی اتحاد
+M0668,M0431,0.793,0,0,,0.0,,False,False,Erdogan completes Turkiye's ratification of Makkah defence pact,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0669,M0462,0.81,476,0,,0.167,usa,False,False,Five takeaways from Trump's new tariffs,پاک امریکا تجارتی معاہدہ کی اہم تفصیلات سامنے آ گئیں
+M0669,M0453,0.7843,0,2,15;25,0.1,china,False,False,Five takeaways from Trump's new tariffs,حکومت کا ونڈ فال ٹیکس کی تجویز دوبارہ زیر غور لانے کا فیصلہ
+M0669,M0461,0.7777,186,0,,0.143,china,False,False,Five takeaways from Trump's new tariffs,اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0670,M0462,0.8031,476,0,,0.111,usa,False,False,How Trump's proposed tariffs for India compare with rival nations,پاک امریکا تجارتی معاہدہ کی اہم تفصیلات سامنے آ گئیں
+M0670,M0453,0.792,0,2,100;25,0.077,china,False,False,How Trump's proposed tariffs for India compare with rival nations,حکومت کا ونڈ فال ٹیکس کی تجویز دوبارہ زیر غور لانے کا فیصلہ
+M0670,M0459,0.7813,51,0,,0.0,,False,False,How Trump's proposed tariffs for India compare with rival nations,آئی ایم ایف اور پاکستان کے درمیان کامیاب مذاکرات، ڈالر کے مقابلے میں روپیہ مضبوط رہا
+M0671,M0991,0.8006,2,0,,0.333,usa,False,False,"US CIA, ODNI suffer cybersecurity breach of some unclassified information, source says",امریکی فضائیہ کے کلاؤڈ کمپیوٹنگ سسٹم پر ہیکرز کا کامیاب حملہ
+M0671,M0945,0.7968,7,0,,0.2,usa,False,False,"US CIA, ODNI suffer cybersecurity breach of some unclassified information, source says",ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0671,M0409,0.795,3,0,,0.5,usa,False,False,"US CIA, ODNI suffer cybersecurity breach of some unclassified information, source says",برطانوی ایئربیس پر امریکی فوج نے متعدد ڈرونز کو پسپا کردیا، ایران سے تعلق کا شبہ
+M0672,M0442,0.8897,1,1,24,0.667,china;zeeshan_ali,False,False,"Nihari, korma and butter chicken: What's on Zeeshan Ali's menu in space?",پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0672,M0479,0.8481,4,0,,0.5,china;zeeshan_ali,False,False,"Nihari, korma and butter chicken: What's on Zeeshan Ali's menu in space?",پاکستانی خلا باز ذیشان علی خلا سے کیا چیزیں ساتھ لائے ہیں؟
+M0672,M0414,0.8465,2,1,24,0.5,china;tiangong;zeeshan_ali,False,False,"Nihari, korma and butter chicken: What's on Zeeshan Ali's menu in space?",وزیراعظم اور فیلڈ مارشل کی چینی خلائی اسٹیشن پر موجود پہلے پاکستانی خلا نورد سے ویڈیو کال پر گفتگو
+M0673,M0941,0.8262,32,0,,0.0,,True,False,Protest against govt turns violent in Albania,یورپ میں نئی احتجاجی لہر، جین زی کی ناراضی کی وجہ کیا ہے؟
+M0673,M0478,0.7948,1,0,,0.0,,False,False,Protest against govt turns violent in Albania,سابق پولیس چیف نے مجھے 'قتل' کرنے کی کوشش کی، صدر انڈونیشیا
+M0673,M0934,0.7889,0,0,,0.4,trump;usa,False,False,Protest against govt turns violent in Albania,ہمارے پاس پیسے نہیں، پیٹرول اور روٹی پر سبسڈی ختم، لوڈشیڈنگ بھی ہوگی؛ ایرانی صدر
+M0674,M0493,0.7871,1,0,,0.0,,False,False,Eight countries urge Palestinian elections in early 2027,نئے صوبوں کا مطالبہ آئینی ہے، ریفرنڈم سے انکار آئین سے انکار ہے، علی خورشیدی
+M0674,M0496,0.7761,1,0,,0.167,israel,False,False,Eight countries urge Palestinian elections in early 2027,غزہ منصوبے پر عمل درآمد نہ کرنے پر بورڈ آف پیس کی اسرائیل کو وارننگ
+M0674,M0891,0.7716,1,0,,0.5,israel,False,False,Eight countries urge Palestinian elections in early 2027,اسرائیل میں فلسطینی قیدی کو سزائے موت دینے کی تیاری، انسانی حقوق کی تنظیمیں سراپا احتجاج
+M0675,M0945,0.7936,11,0,,0.167,usa,False,False,"Russia claims 1,200-plus Ukrainian drones downed overnight",ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0675,M0933,0.7689,0,1,24,0.0,,False,False,"Russia claims 1,200-plus Ukrainian drones downed overnight",یمن جنگ کل ختم ہو سکتی ہے اگر حوثی مذاکرات کی میز پر آ جائیں، ترجمان سعودی اتحاد
+M0675,M0934,0.7656,0,0,,0.167,usa,False,False,"Russia claims 1,200-plus Ukrainian drones downed overnight",ہمارے پاس پیسے نہیں، پیٹرول اور روٹی پر سبسڈی ختم، لوڈشیڈنگ بھی ہوگی؛ ایرانی صدر
+M0676,M0928,0.836,1,0,,0.667,israel;netanyahu,True,False,Netanyahu agrees to let Eisenkot serve first as Israeli premier in proposed unity government,نیتن یاہو کا پھر سے وزیراعظم بننے کا خواب چکنا چور؛ اپوزیشن رہنما نے پیشکش ٹھکرادی
+M0676,M0496,0.8128,2,0,,0.333,israel;netanyahu,False,False,Netanyahu agrees to let Eisenkot serve first as Israeli premier in proposed unity government,غزہ منصوبے پر عمل درآمد نہ کرنے پر بورڈ آف پیس کی اسرائیل کو وارننگ
+M0676,M0433,0.7991,1,0,,0.0,,False,False,Netanyahu agrees to let Eisenkot serve first as Israeli premier in proposed unity government,عظمیٰ بخاری کا مریم نواز کے بیرون ملک دورے سے متعلق جھوٹی خبر پر سخت ردعمل
+M0677,M0419,0.8135,1,0,,0.5,hormuz;iran;usa,False,False,Iran warns Iraq against serving 'Trump's agenda',آبنائے ہرمز سے بحرِ ہند تک سمندری کنٹرول ہمارا ہے: ایران کا بڑا دعویٰ
+M0677,M0945,0.8125,11,0,,0.571,iran;irgc;trump;usa,False,False,Iran warns Iraq against serving 'Trump's agenda',ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0677,M0934,0.8025,0,0,,0.375,iran;trump;usa,False,False,Iran warns Iraq against serving 'Trump's agenda',ہمارے پاس پیسے نہیں، پیٹرول اور روٹی پر سبسڈی ختم، لوڈشیڈنگ بھی ہوگی؛ ایرانی صدر
+M0678,M0924,0.8163,1,0,,0.0,,False,False,Spain heads for snap vote amid right-wing surge,ٹرمپ مخالف ہسپانوی وزیر اعظم پیڈرو سانچیز انتخابات میں سادہ اکثریت حاصل کرنے میں ناکام
+M0678,M0929,0.7897,0,0,,0.0,,False,False,Spain heads for snap vote amid right-wing surge,اسپین الیکشن؛ ٹرمپ کے سامنے ڈٹ جانے والے ہسپانوی وزیراعظم کا سیاسی مستقبل خطرے میں
+M0678,M0941,0.7839,32,0,,0.0,,False,False,Spain heads for snap vote amid right-wing surge,یورپ میں نئی احتجاجی لہر، جین زی کی ناراضی کی وجہ کیا ہے؟
+M0679,M0945,0.7891,11,0,,0.0,,False,False,UK pensions dept says cyberattack hit services,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0679,M0409,0.7824,1,0,,0.0,,False,False,UK pensions dept says cyberattack hit services,برطانوی ایئربیس پر امریکی فوج نے متعدد ڈرونز کو پسپا کردیا، ایران سے تعلق کا شبہ
+M0679,M0886,0.7758,1,0,,0.0,,False,False,UK pensions dept says cyberattack hit services,لاہور: خاتون سے دست درازی پر تھانیدار معطل
+M0680,M0396,0.8683,1,0,,0.5,afghanistan;kunar,True,False,Afghanistan school blast kills 7 students,افغانستان میں اسکول کے قریب خوفناک دھماکا، 7 طلبہ جاں بحق، 97 زخمی
+M0680,M0477,0.7866,1,0,,0.0,,False,False,Afghanistan school blast kills 7 students,لاہور؛ اسکول میں تقریب کے دوران اچانک سیڑھیاں گر گئیں، 4طالبات زخمی
+M0680,M0497,0.7863,1,0,,0.0,,False,False,Afghanistan school blast kills 7 students,بھارت میں ہولناک ٹریفک حادثہ، 26 افراد ہلاک، 12 زخمی
+M0681,M0439,0.7959,87,0,,0.0,,False,False,Fact check: Viral video of China's glass-roof examination surveillance system is AI-generated,فیکٹ چیک: پنجاب بلدیاتی انتخابات میں امیدواروں کی تعلیمی قابلیت کا وائرل دعویٰ جعلی نکلا
+M0681,M0442,0.7927,2,0,,0.333,china,False,False,Fact check: Viral video of China's glass-roof examination surveillance system is AI-generated,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0681,M0474,0.7917,28,0,,0.0,,False,False,Fact check: Viral video of China's glass-roof examination surveillance system is AI-generated,ٹائر سازی کی صنعت میں پیداوار کی نگرانی کیلیے ایف بی آر کا نیا اقدام
+M0682,M0948,0.8603,0,11,16;216;217;26;30;33;37;40;50;60,0.667,qatar;sri_lanka,True,False,Sri Lanka A reclaim Asia Cup Rising Stars title,ایشیا کپ رائزنگ اسٹارز فائنل: سری لنکا اے نے پاکستان شاہینز کو شکست دے کر ٹائٹل جیت لیا
+M0682,M0491,0.8317,1,0,,0.5,sri_lanka,False,False,Sri Lanka A reclaim Asia Cup Rising Stars title,احمد دانیال سری لنکا اے کے خلاف شکست کے بعد زار و قطار رو پڑے، ویڈیو وائرل
+M0682,M0947,0.819,0,1,216,0.5,qatar;sri_lanka,False,False,Sri Lanka A reclaim Asia Cup Rising Stars title,ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان
+M0683,M0391,0.8106,0,2,54;73,0.125,islamabad,False,False,"Zain, Imran, Sameer smash tons in Quaid-e-Azam Trophy",نیشنل تائیکوانڈو چیمپئن شپ: پاکستان آرمی نے 40 گولڈ میڈلز کیساتھ میدان مار لیا
+M0683,M0979,0.8068,19,0,,0.0,,False,False,"Zain, Imran, Sameer smash tons in Quaid-e-Azam Trophy",گرینڈ بلوچستان کرکٹ لیگ کا ٹائٹل کوئٹہ بیئرز نے اپنے نام کر لیا
+M0683,M0982,0.801,34,0,,0.0,,False,False,"Zain, Imran, Sameer smash tons in Quaid-e-Azam Trophy",مصر کے کھلاڑیوں نے اپ سیٹ فتوحات  پاکر انٹرنیشنل اسکواش کا میلہ لوٹ لیا
+M0684,M0962,0.8854,0,5,10;100;15;78;90,0.0,,True,True,Arthur reveals Babar stopped speaking to him after criticism,بابر اعظم ایک ہفتے تک کیوں ناراض رہے؟ سابق کوچ کا بابر کے رویے سے متعلق انکشاف
+M0684,M0881,0.8212,2,0,,0.0,,False,False,Arthur reveals Babar stopped speaking to him after criticism,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0684,M0956,0.8085,1,0,,0.0,,False,False,Arthur reveals Babar stopped speaking to him after criticism,ٹی 20 کرکٹ بولرز کیلئے بہت سخت، میں بھی اس میں جدوجہد کر رہا ہوتا، وقار یونس
+M0685,M0920,0.8168,4,0,,0.0,,False,False,PFF sets ambitious football agenda,وزیر توانائی سے آئی ایف سی وفد کی ملاقات؛ بجلی سستی کرنے کے اقدامات پر غور
+M0685,M0965,0.8066,1,0,,0.25,islamabad,False,False,PFF sets ambitious football agenda,ایرانی مینز اور ویمنز ہاکی ٹیمیں 22 سے 29 دسمبر تک پاکستان کا دورہ کریں گی
+M0685,M0968,0.805,10,0,,0.0,,False,False,PFF sets ambitious football agenda,کراچی میں ہاکی کا بڑا ایونٹ سجنے کو تیار، نیشنل ہاکی چیمپئن شپ کی تاریخ سامنے آگئی
+M0686,M0947,0.7697,5,0,,0.0,,False,False,CAS upholds Senegal's historic AFCON triumph,ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان
+M0686,M0491,0.7677,6,0,,0.0,,False,False,CAS upholds Senegal's historic AFCON triumph,احمد دانیال سری لنکا اے کے خلاف شکست کے بعد زار و قطار رو پڑے، ویڈیو وائرل
+M0686,M0979,0.7645,15,0,,0.0,,False,False,CAS upholds Senegal's historic AFCON triumph,گرینڈ بلوچستان کرکٹ لیگ کا ٹائٹل کوئٹہ بیئرز نے اپنے نام کر لیا
+M0687,M0948,0.8129,1,1,30,0.0,,False,False,Pakistan finish fourth in Azlan Shah Cup,ایشیا کپ رائزنگ اسٹارز فائنل: سری لنکا اے نے پاکستان شاہینز کو شکست دے کر ٹائٹل جیت لیا
+M0687,M0947,0.8098,1,0,,0.0,,False,False,Pakistan finish fourth in Azlan Shah Cup,ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان
+M0687,M0966,0.8097,8,0,,1.0,usa,False,False,Pakistan finish fourth in Azlan Shah Cup,اذلان شاہ کپ: کینیڈا کو پاکستان کےہاتھوں یکطرفہ مقابلے کے بعد 1-5 سے شکست
+M0688,M0948,0.819,3,0,,0.0,,False,False,Pakistan miss final after a dramatic draw with Malaysia in Azlan Shah Cup,ایشیا کپ رائزنگ اسٹارز فائنل: سری لنکا اے نے پاکستان شاہینز کو شکست دے کر ٹائٹل جیت لیا
+M0688,M0947,0.8079,3,0,,0.0,,False,False,Pakistan miss final after a dramatic draw with Malaysia in Azlan Shah Cup,ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان
+M0688,M0966,0.8037,6,0,,0.0,,False,False,Pakistan miss final after a dramatic draw with Malaysia in Azlan Shah Cup,اذلان شاہ کپ: کینیڈا کو پاکستان کےہاتھوں یکطرفہ مقابلے کے بعد 1-5 سے شکست
+M0689,M0966,0.7999,5,0,,0.333,usa,False,False,Pakistan face Malaysia in do-or-die Azlan Shah Cup clash,اذلان شاہ کپ: کینیڈا کو پاکستان کےہاتھوں یکطرفہ مقابلے کے بعد 1-5 سے شکست
+M0689,M0962,0.7989,3,1,15,0.0,,False,False,Pakistan face Malaysia in do-or-die Azlan Shah Cup clash,بابر اعظم ایک ہفتے تک کیوں ناراض رہے؟ سابق کوچ کا بابر کے رویے سے متعلق انکشاف
+M0689,M0948,0.7984,4,0,,0.0,,False,False,Pakistan face Malaysia in do-or-die Azlan Shah Cup clash,ایشیا کپ رائزنگ اسٹارز فائنل: سری لنکا اے نے پاکستان شاہینز کو شکست دے کر ٹائٹل جیت لیا
+M0690,M0966,0.8218,3,0,,1.0,usa,True,False,Australia down Pakistan in Sultan Azlan Shah Cup,اذلان شاہ کپ: کینیڈا کو پاکستان کےہاتھوں یکطرفہ مقابلے کے بعد 1-5 سے شکست
+M0690,M0948,0.8188,6,2,33;60,0.0,,False,False,Australia down Pakistan in Sultan Azlan Shah Cup,ایشیا کپ رائزنگ اسٹارز فائنل: سری لنکا اے نے پاکستان شاہینز کو شکست دے کر ٹائٹل جیت لیا
+M0690,M0971,0.8115,6,2,22;33,0.0,,False,False,Australia down Pakistan in Sultan Azlan Shah Cup,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0691,M0377,0.7845,0,0,,0.0,,False,False,Rybakina turns focus to Roland Garros after landmark season,مس یونیورس میں پاکستان کی نمائندگی کرنے والی مصباح ارشد کا جذباتی پیغام وائرل
+M0691,M0971,0.7685,11,0,,0.125,russia,False,False,Rybakina turns focus to Roland Garros after landmark season,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0691,M0970,0.7668,9,0,,0.0,,False,False,Rybakina turns focus to Roland Garros after landmark season,عالمی نمبر ایک ٹینس کھلاڑی کیخلاف سابقہ پارٹنر نے ایک اور مقدمہ دائر کردیا
+M0692,M0491,0.7731,2,0,,0.0,,False,False,Alcaraz powers Spain into final,احمد دانیال سری لنکا اے کے خلاف شکست کے بعد زار و قطار رو پڑے، ویڈیو وائرل
+M0692,M0962,0.7731,0,0,,0.0,,False,False,Alcaraz powers Spain into final,بابر اعظم ایک ہفتے تک کیوں ناراض رہے؟ سابق کوچ کا بابر کے رویے سے متعلق انکشاف
+M0692,M0964,0.7717,3,0,,0.0,,False,False,Alcaraz powers Spain into final,جوڈ بیلنگھم کا شاندار گول، رافیل نڈال اور ان کے ننھے بیٹے کا حیران کن رد عمل وائرل
+M0693,M0970,0.8105,6,0,,0.0,,True,False,Rinderknech charged over alleged doping test refusal,عالمی نمبر ایک ٹینس کھلاڑی کیخلاف سابقہ پارٹنر نے ایک اور مقدمہ دائر کردیا
+M0693,M0977,0.7897,106,0,,0.0,,False,False,Rinderknech charged over alleged doping test refusal,بھارتی کرکٹر میڈیکل کی طالبہ کے ساتھ زیادتی اور دیگر سنگین الزامات پر گرفتار
+M0693,M0984,0.7834,66,0,,0.0,,False,False,Rinderknech charged over alleged doping test refusal,دنیا کے امیر ترین کرکٹ بورڈ کی غفلت سامنے آ گئی، بھارتی کرکٹ ٹیم کو تاحال کٹس نہ مل سکیں
+M0694,M0963,0.7857,7,0,,0.0,,False,False,Alcaraz eases injury concerns with Cobolli win,میسی کے مداحوں کیلیے بری خبر، انٹر میامی ایم ایل ایس کپ پلے آف سے باہر
+M0694,M0971,0.7722,4,0,,0.125,russia,False,False,Alcaraz eases injury concerns with Cobolli win,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0694,M0964,0.7678,4,0,,0.0,,False,False,Alcaraz eases injury concerns with Cobolli win,جوڈ بیلنگھم کا شاندار گول، رافیل نڈال اور ان کے ننھے بیٹے کا حیران کن رد عمل وائرل
+M0695,M0881,0.8027,26,0,,1.0,india,False,False,Fact check: Glenn Phillips did not score 16-ball century against India,’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0695,M0962,0.7986,24,3,10;100;15,0.0,,False,False,Fact check: Glenn Phillips did not score 16-ball century against India,بابر اعظم ایک ہفتے تک کیوں ناراض رہے؟ سابق کوچ کا بابر کے رویے سے متعلق انکشاف
+M0695,M0424,0.793,24,0,,1.0,india,False,False,Fact check: Glenn Phillips did not score 16-ball century against India,کرائسٹ چرچ ٹیسٹ: بھارتی بیٹرز مشکلات کا شکار، نیوزی لینڈ کی گرفت مضبوط
+M0696,M0971,0.8135,48,0,,0.143,china,False,False,GM Bashir makes strong start in Asian Games shooting,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0696,M0391,0.8123,59,1,12,0.0,,False,False,GM Bashir makes strong start in Asian Games shooting,نیشنل تائیکوانڈو چیمپئن شپ: پاکستان آرمی نے 40 گولڈ میڈلز کیساتھ میدان مار لیا
+M0696,M0442,0.8102,56,0,,0.5,china,False,False,GM Bashir makes strong start in Asian Games shooting,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0697,M0984,0.8165,3,1,20,0.0,,False,False,Usman’s horse Eden Du Veret makes historic Asian Games landing,دنیا کے امیر ترین کرکٹ بورڈ کی غفلت سامنے آ گئی، بھارتی کرکٹ ٹیم کو تاحال کٹس نہ مل سکیں
+M0697,M0442,0.8066,69,0,,0.0,,False,False,Usman’s horse Eden Du Veret makes historic Asian Games landing,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0697,M0892,0.8001,74,0,,0.0,,False,False,Usman’s horse Eden Du Veret makes historic Asian Games landing,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0698,M0442,0.82,75,0,,0.0,,False,False,Razaullah’s rocket rise,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0698,M0900,0.8133,80,0,,0.0,,False,False,Razaullah’s rocket rise,راولپنڈیز کے ٹرائلز میں ڈانسنگ اسپنر کے چرچے، ویڈیو وائرل
+M0698,M0964,0.7992,75,0,,0.0,,False,False,Razaullah’s rocket rise,جوڈ بیلنگھم کا شاندار گول، رافیل نڈال اور ان کے ننھے بیٹے کا حیران کن رد عمل وائرل
+M0699,M0968,0.816,66,0,,0.0,,False,False,Rs5.7 billion approved for SAG infrastructure development,کراچی میں ہاکی کا بڑا ایونٹ سجنے کو تیار، نیشنل ہاکی چیمپئن شپ کی تاریخ سامنے آگئی
+M0699,M0967,0.8079,66,0,,0.5,islamabad,False,False,Rs5.7 billion approved for SAG infrastructure development,اسپورٹس ڈپلومیسی کے تحت ایران کا پاکستان کیساتھ ہاکی کے فروغ کے لیے اظہارِ دلچسپی
+M0699,M0947,0.8059,80,0,,0.0,,False,False,Rs5.7 billion approved for SAG infrastructure development,ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان
+M0700,M0978,0.8134,2,1,68,0.375,india;oman;rana_irfan,False,False,Pakistan teams storm into World Cup semi-finals,پاکستان کے رانا عرفان نے اسنوکر ورلڈکپ کا فائنل جیت لیا
+M0700,M0972,0.8097,19,2,23;39,0.083,bangladesh,False,False,Pakistan teams storm into World Cup semi-finals,ورلڈ جونیئر ٹینس چیمپئن شپ کا اسلام آباد میں آغاز، 17 ممالک کے 62 کھلاڑیوں کی شرکت
+M0700,M0971,0.8082,11,0,,0.154,bangladesh;india,False,False,Pakistan teams storm into World Cup semi-finals,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0701,M0978,0.8358,3,1,46,0.4,india;rana_irfan,False,False,India edge Pakistan to win Snooker World Cup,پاکستان کے رانا عرفان نے اسنوکر ورلڈکپ کا فائنل جیت لیا
+M0701,M0948,0.8172,0,0,,0.0,,False,False,India edge Pakistan to win Snooker World Cup,ایشیا کپ رائزنگ اسٹارز فائنل: سری لنکا اے نے پاکستان شاہینز کو شکست دے کر ٹائٹل جیت لیا
+M0701,M0971,0.8136,12,1,10,0.1,india,False,False,India edge Pakistan to win Snooker World Cup,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0702,M0972,0.8487,18,1,30,0.0,,True,False,Pakistan sweep opening ties at IBSF World Cup,ورلڈ جونیئر ٹینس چیمپئن شپ کا اسلام آباد میں آغاز، 17 ممالک کے 62 کھلاڑیوں کی شرکت
+M0702,M0892,0.8377,3,0,,0.25,rana_irfan,False,False,Pakistan sweep opening ties at IBSF World Cup,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0702,M0971,0.8335,10,2,16;30,0.0,,False,False,Pakistan sweep opening ties at IBSF World Cup,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0703,M0965,0.7939,1,0,,0.167,islamabad,False,False,POA announces revised schedule of 14th South Asian Games,ایرانی مینز اور ویمنز ہاکی ٹیمیں 22 سے 29 دسمبر تک پاکستان کا دورہ کریں گی
+M0703,M0968,0.7929,12,0,,0.0,,False,False,POA announces revised schedule of 14th South Asian Games,کراچی میں ہاکی کا بڑا ایونٹ سجنے کو تیار، نیشنل ہاکی چیمپئن شپ کی تاریخ سامنے آگئی
+M0703,M0980,0.7923,60,0,,0.0,,False,False,POA announces revised schedule of 14th South Asian Games,ایشین گیمز 2026، بارش نے پاکستان کو کوارٹر فائنل کھیلے بغیر سیمی فائنل میں پہنچا دیا
+M0704,M0978,0.8529,0,9,12;46;48;64;67;68;69;91;96,0.286,oman;rana_irfan,True,False,Rana Irfan stuns Asif to win Snooker World Cup,پاکستان کے رانا عرفان نے اسنوکر ورلڈکپ کا فائنل جیت لیا
+M0704,M0892,0.8304,4,0,,0.143,rana_irfan,False,False,Rana Irfan stuns Asif to win Snooker World Cup,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0704,M0972,0.8277,17,2,23;62,0.0,,False,False,Rana Irfan stuns Asif to win Snooker World Cup,ورلڈ جونیئر ٹینس چیمپئن شپ کا اسلام آباد میں آغاز، 17 ممالک کے 62 کھلاڑیوں کی شرکت
+M0705,M0971,0.8245,8,2,22;55,0.091,india,False,False,Pakistan cueists storm into World Cup quarter-finals,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0705,M0978,0.8228,1,3,64;69;96,0.6,india;oman;rana_irfan,False,False,Pakistan cueists storm into World Cup quarter-finals,پاکستان کے رانا عرفان نے اسنوکر ورلڈکپ کا فائنل جیت لیا
+M0705,M0892,0.8117,5,0,,0.167,rana_irfan,False,False,Pakistan cueists storm into World Cup quarter-finals,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0706,M0968,0.8014,9,0,,0.0,,False,False,South Asian Games postponed again,کراچی میں ہاکی کا بڑا ایونٹ سجنے کو تیار، نیشنل ہاکی چیمپئن شپ کی تاریخ سامنے آگئی
+M0706,M0980,0.7969,57,0,,0.0,,False,False,South Asian Games postponed again,ایشین گیمز 2026، بارش نے پاکستان کو کوارٹر فائنل کھیلے بغیر سیمی فائنل میں پہنچا دیا
+M0706,M0984,0.787,65,1,28,0.0,,False,False,South Asian Games postponed again,دنیا کے امیر ترین کرکٹ بورڈ کی غفلت سامنے آ گئی، بھارتی کرکٹ ٹیم کو تاحال کٹس نہ مل سکیں
+M0707,M0971,0.8345,7,2,16;22,0.167,bangladesh;india,True,False,Pakistan’s quartet reach World Cup knockouts,ورلڈ جونیئر ٹینس چیمپئن شپ، دوسرے روز کھلاڑیوں کا شاندار کھیل کا مظاہرہ
+M0707,M0972,0.8156,15,0,,0.091,bangladesh,False,False,Pakistan’s quartet reach World Cup knockouts,ورلڈ جونیئر ٹینس چیمپئن شپ کا اسلام آباد میں آغاز، 17 ممالک کے 62 کھلاڑیوں کی شرکت
+M0707,M0892,0.8147,6,0,,0.125,rana_irfan,False,False,Pakistan’s quartet reach World Cup knockouts,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0708,M0972,0.8065,14,1,23,0.4,china;islamabad,False,False,Islamabad to host CAS International Squash Championship from November 24,ورلڈ جونیئر ٹینس چیمپئن شپ کا اسلام آباد میں آغاز، 17 ممالک کے 62 کھلاڑیوں کی شرکت
+M0708,M0968,0.8055,8,0,,0.0,,False,False,Islamabad to host CAS International Squash Championship from November 24,کراچی میں ہاکی کا بڑا ایونٹ سجنے کو تیار، نیشنل ہاکی چیمپئن شپ کی تاریخ سامنے آگئی
+M0708,M0955,0.8022,6,0,,0.111,islamabad,False,False,Islamabad to host CAS International Squash Championship from November 24,نیشنل باسکٹ بال چیمپئن شپ کا آغاز منگل سے اسلام آباد میں ہوگا
+M0709,M0391,0.8207,14,2,54;73,0.0,,False,False,Aadam Syed holds CNS Open lead,نیشنل تائیکوانڈو چیمپئن شپ: پاکستان آرمی نے 40 گولڈ میڈلز کیساتھ میدان مار لیا
+M0709,M0957,0.8143,15,0,,1.0,karachi,False,False,Aadam Syed holds CNS Open lead,کراچی میں خصوصی افراد کی میراتھن، 21 کلو میٹر کی دوڑ انٹرنیشنل رنر محمد سجاد نے جیت لی
+M0709,M0982,0.8094,20,0,,0.0,,False,False,Aadam Syed holds CNS Open lead,مصر کے کھلاڑیوں نے اپ سیٹ فتوحات  پاکر انٹرنیشنل اسکواش کا میلہ لوٹ لیا
+M0710,M0968,0.8088,1,0,,0.333,kp,False,False,KP honours sports personalities,کراچی میں ہاکی کا بڑا ایونٹ سجنے کو تیار، نیشنل ہاکی چیمپئن شپ کی تاریخ سامنے آگئی
+M0710,M0892,0.8077,16,0,,0.0,,False,False,KP honours sports personalities,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0710,M0957,0.8017,15,0,,0.0,,False,False,KP honours sports personalities,کراچی میں خصوصی افراد کی میراتھن، 21 کلو میٹر کی دوڑ انٹرنیشنل رنر محمد سجاد نے جیت لی
+M0711,M0960,0.819,8,0,,0.5,karachi,False,False,Sukkur set to host international marathon,کراچی، خصوصی افراد سے اظہار یکجہتی کے لیے یونیفائیڈ میراتھن کا انعقاد، ہزاروں افراد کی شرکت
+M0711,M0957,0.8158,8,0,,0.5,karachi,False,False,Sukkur set to host international marathon,کراچی میں خصوصی افراد کی میراتھن، 21 کلو میٹر کی دوڑ انٹرنیشنل رنر محمد سجاد نے جیت لی
+M0711,M0377,0.8008,7,0,,0.0,,False,False,Sukkur set to host international marathon,مس یونیورس میں پاکستان کی نمائندگی کرنے والی مصباح ارشد کا جذباتی پیغام وائرل
+M0712,M0892,0.8231,15,0,,0.0,,False,False,Indus Hospital stages annual golf tournament,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0712,M0965,0.8088,11,1,29,0.2,islamabad,False,False,Indus Hospital stages annual golf tournament,ایرانی مینز اور ویمنز ہاکی ٹیمیں 22 سے 29 دسمبر تک پاکستان کا دورہ کریں گی
+M0712,M0402,0.8072,13,0,,0.0,,False,False,Indus Hospital stages annual golf tournament,پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0713,M0965,0.8219,12,1,22,0.111,islamabad,False,False,PSB schedules 14th South Asian Games meetings,ایرانی مینز اور ویمنز ہاکی ٹیمیں 22 سے 29 دسمبر تک پاکستان کا دورہ کریں گی
+M0713,M0955,0.8194,15,0,,0.25,islamabad;lahore;peshawar,False,False,PSB schedules 14th South Asian Games meetings,نیشنل باسکٹ بال چیمپئن شپ کا آغاز منگل سے اسلام آباد میں ہوگا
+M0713,M0972,0.8148,5,0,,0.333,bangladesh;islamabad;sri_lanka,False,False,PSB schedules 14th South Asian Games meetings,ورلڈ جونیئر ٹینس چیمپئن شپ کا اسلام آباد میں آغاز، 17 ممالک کے 62 کھلاڑیوں کی شرکت
+M0714,M0939,0.8161,50,0,,0.25,india;modi,False,False,Future bleak for Pakistan-India reproachment,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0714,M0879,0.8066,1,0,,0.0,,False,False,Future bleak for Pakistan-India reproachment,عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0714,M0398,0.7992,1,0,,0.0,,False,False,Future bleak for Pakistan-India reproachment,بڑوں نے غلطیاں کیں، پھر سیکھا، اب ہم ایک دوسرے کی حکومت گرانے کی سازش نہیں کرتے، بلاول بھٹو
+M0715,M0939,0.7839,50,0,,0.0,,False,False,Happy teachers: an extinct species,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0715,M0442,0.7713,4,0,,0.0,,False,False,Happy teachers: an extinct species,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0715,M0439,0.7684,89,0,,0.0,,False,False,Happy teachers: an extinct species,فیکٹ چیک: پنجاب بلدیاتی انتخابات میں امیدواروں کی تعلیمی قابلیت کا وائرل دعویٰ جعلی نکلا
+M0716,M0431,0.8237,2,0,,0.0,,False,False,Pakistan's minerals: beyond the gold rush,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0716,M0462,0.8187,479,0,,0.333,usa,False,False,Pakistan's minerals: beyond the gold rush,پاک امریکا تجارتی معاہدہ کی اہم تفصیلات سامنے آ گئیں
+M0716,M0913,0.8142,0,0,,0.0,,False,False,Pakistan's minerals: beyond the gold rush,فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0717,M0904,0.8345,0,0,,0.381,asim_munir;india;iran;islamabad;saudi_arabia;shehbaz_sharif;turkiye;usa,True,False,Courage to pivot: Pakistan's leadership moment,تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0717,M0385,0.8077,1,0,,0.143,china;india,False,False,Courage to pivot: Pakistan's leadership moment,ایئرکرافٹ اونرز اینڈ آپریٹرز کی قوم کو تاریخی خلائی کامیابی پر مبارکباد
+M0717,M0442,0.8066,4,0,,0.077,china,False,False,Courage to pivot: Pakistan's leadership moment,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0718,M0939,0.7691,49,0,,0.0,,False,False,Ignorantia juris excusat?,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0718,M0383,0.7675,0,0,,0.0,,False,False,Ignorantia juris excusat?,آزاد کشمیر میں کالعدم کمیٹی کی مسلح سرگرمیوں کے مبینہ شواہد سامنے آگئے، ریاستی اداروں کو کھلی دھمکیاں
+M0718,M0435,0.7672,1,0,,0.0,,False,False,Ignorantia juris excusat?,جے یو آئی رہنماؤں اور کارکنان کی گرفتاریاں، وکلاء کا بلوچستان میں عدالتی کارروائی کا بائیکاٹ
+M0719,M0939,0.8113,49,0,,0.444,india;musk;russia;spacex,False,False,Digital sovereignty - the new frontier in geopolitics,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0719,M0442,0.8049,3,0,,0.111,china,False,False,Digital sovereignty - the new frontier in geopolitics,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0719,M0385,0.7916,0,0,,0.2,china;india,False,False,Digital sovereignty - the new frontier in geopolitics,ایئرکرافٹ اونرز اینڈ آپریٹرز کی قوم کو تاریخی خلائی کامیابی پر مبارکباد
+M0720,M0439,0.8023,88,0,,0.167,punjab,False,False,Sliding varsity rankings,فیکٹ چیک: پنجاب بلدیاتی انتخابات میں امیدواروں کی تعلیمی قابلیت کا وائرل دعویٰ جعلی نکلا
+M0720,M0429,0.8021,1,0,,0.25,kp;punjab,False,False,Sliding varsity rankings,حکومت سدا نہیں رہتی اور اقتدار سے زیادہ عارضی کچھ بھی نہیں ہے، وزیراعلیٰ پنجاب
+M0720,M0402,0.7991,0,0,,0.111,kp,False,False,Sliding varsity rankings,پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0721,M0916,0.82,0,1,12,0.0,,False,False,Falling behind in AI,فری لانسرز کی برآمدات رواں مالی سال 760 ملین ڈالر تک پہنچ گئیں، وزیر خزانہ
+M0721,M0450,0.8122,2,0,,0.0,,False,False,Falling behind in AI,ایشیائی ترقیاتی بینک کی پاکستان کو 468 ملین ڈالر کے دو رعایتی قرضوں کی منظوری
+M0721,M0475,0.7997,31,1,10,0.0,,False,False,Falling behind in AI,اکتوبر میں مہنگائی کی شرح ساڑھے 10 فیصد رہنے کا امکان، معاشی بحالی کی توقع
+M0722,M0934,0.8003,0,0,,0.0,,False,False,War and hunger,ہمارے پاس پیسے نہیں، پیٹرول اور روٹی پر سبسڈی ختم، لوڈشیڈنگ بھی ہوگی؛ ایرانی صدر
+M0722,M0922,0.7816,1,0,,0.0,,False,False,War and hunger,حکومت نے 25 لاکھ میٹرک ٹن تک گندم درآمد کرنے کی منظوری دے دی
+M0722,M0913,0.7809,0,0,,0.0,,False,False,War and hunger,فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0723,M0393,0.7843,1,0,,0.222,sindh;supreme_court,False,False,Beyond the classroom,پیپلز پارٹی کھلم کھلا سندھو دیش بنانے اور اپنی پراکسیز کی سرپرستی کرنا چاہتی ہے، ایم کیو ایم
+M0723,M0941,0.7816,32,0,,0.0,,False,False,Beyond the classroom,یورپ میں نئی احتجاجی لہر، جین زی کی ناراضی کی وجہ کیا ہے؟
+M0723,M0493,0.7771,1,0,,0.143,sindh,False,False,Beyond the classroom,نئے صوبوں کا مطالبہ آئینی ہے، ریفرنڈم سے انکار آئین سے انکار ہے، علی خورشیدی
+M0724,M0904,0.8173,1,0,,0.158,iran;islamabad;saudi_arabia,False,False,Makkah allies in action,تمام اہم معاملات پر قومی ہم آہنگی اور مکالمہ ضروری ہے، وزیراعظم
+M0724,M0933,0.799,1,0,,0.375,houthi;iran;saudi_arabia,False,False,Makkah allies in action,یمن جنگ کل ختم ہو سکتی ہے اگر حوثی مذاکرات کی میز پر آ جائیں، ترجمان سعودی اتحاد
+M0724,M0488,0.7901,2,0,,0.25,houthi;saudi_arabia,False,False,Makkah allies in action,حوثیوں نے سعودی عرب کے ساتھ جنگ بندی کے لیے شرائط پیش کردیں
+M0725,M0939,0.7938,515,0,,0.0,,False,False,Modern Tech Leadership: Building Systems That Scale,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0725,M0991,0.7788,563,0,,0.0,,False,False,Modern Tech Leadership: Building Systems That Scale,امریکی فضائیہ کے کلاؤڈ کمپیوٹنگ سسٹم پر ہیکرز کا کامیاب حملہ
+M0725,M0442,0.7788,561,1,40,0.0,,False,False,Modern Tech Leadership: Building Systems That Scale,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0726,M0431,0.7995,707,1,10,0.083,karachi,False,False,Hurdles in materialization of GCC’s economic ventures in Pakistan,پاکستان کی اپنی تمام مصنوعات کو چینی منڈی میں ڈیوٹی فری رسائی دینے کی درخواست
+M0726,M0469,0.7878,685,1,30,0.154,kuwait;saudi_arabia,False,False,Hurdles in materialization of GCC’s economic ventures in Pakistan,سعودی عرب کے بعد چین اور کویت کی بھی 4.3 ارب ڈالر قرض رول اوور کی یقین دہانی
+M0726,M0454,0.7875,706,1,10,0.083,india,False,False,Hurdles in materialization of GCC’s economic ventures in Pakistan,کپاس اور گندم کی مقامی پیداوار میں مزید کمی کے خطرات
+M0727,M0473,0.8148,680,1,30,0.0,,False,False,"Schrödinger’s Cat and Pakistan’s Economy: Alive, dead, or both?",اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0727,M0475,0.8116,679,0,,0.0,,False,False,"Schrödinger’s Cat and Pakistan’s Economy: Alive, dead, or both?",اکتوبر میں مہنگائی کی شرح ساڑھے 10 فیصد رہنے کا امکان، معاشی بحالی کی توقع
+M0727,M0472,0.8109,664,0,,0.0,,False,False,"Schrödinger’s Cat and Pakistan’s Economy: Alive, dead, or both?",انٹربینک مارکیٹ میں ڈالر کی قدر میں اضافہ
+M0728,M0461,0.8087,217,0,,0.25,china,False,False,Breaking free from inertia,اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0728,M0402,0.8062,405,1,70,0.143,china,False,False,Breaking free from inertia,پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0728,M0473,0.8019,376,0,,0.25,china,False,False,Breaking free from inertia,اسٹاک ایکسچینج میں 60 فیصد حصص کی قیمتیں گرگئیں، ایک کھرب روپے ڈوب گئے
+M0729,M0402,0.8007,453,1,11,0.2,usa,False,False,"Disaster, destiny and our responsibility",پاکستان میں صحت کا نظام نہیں بلکہ بیماریوں کے علاج کا نظام چل رہا ہے، مصطفیٰ کمال
+M0729,M0442,0.7905,450,0,,0.0,,False,False,"Disaster, destiny and our responsibility",پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0729,M0454,0.786,451,0,,0.0,,False,False,"Disaster, destiny and our responsibility",کپاس اور گندم کی مقامی پیداوار میں مزید کمی کے خطرات
+M0730,M0398,0.7884,408,0,,0.0,,False,False,Gaza war - winning and losing,بڑوں نے غلطیاں کیں، پھر سیکھا، اب ہم ایک دوسرے کی حکومت گرانے کی سازش نہیں کرتے، بلاول بھٹو
+M0730,M0926,0.7871,409,0,,0.3,gaza;israel;usa,False,False,Gaza war - winning and losing,اسرائیل نے غزہ کے حق میں بنایا گیا اشتہار امریکی ٹی وی چینل سے ہٹوادیا؛ ویڈیو وائرل
+M0730,M0442,0.7857,405,0,,0.0,,False,False,Gaza war - winning and losing,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0731,M0880,0.8082,706,0,,0.143,usa,False,False,American strategic deception,’جنگ ہوئی تو امریکی معیشت کا دل نشانے پر ہوگا‘، ایران کی امریکا کو بڑی دھمکی
+M0731,M0442,0.7978,701,0,,0.167,china,False,False,American strategic deception,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0731,M0945,0.7978,694,0,,0.25,israel;usa,False,False,American strategic deception,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0732,M0442,0.8057,701,0,,0.0,,False,False,"Time to heal the wounds with Dhaka, and beyond",پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0732,M0879,0.8008,706,0,,0.0,,False,False,"Time to heal the wounds with Dhaka, and beyond",عمران خان سے 13 ماہ بعد ملاقات میں کیا باتیں ہوئیں؟ لطیف کھوسہ نے بتادیا
+M0732,M0881,0.7901,706,0,,0.2,india,False,False,"Time to heal the wounds with Dhaka, and beyond",’شروع ہم نے نہیں کیا، لیکن ختم ہم ہی کریں گے‘، جیمیسن کا بھارتی ٹیم کو سخت پیغام
+M0733,M0442,0.8939,4,1,24,0.25,china;zeeshan_ali,False,False,'My heart remains in the sky': Pakistani astronaut returns to Earth aboard Shenzhou-23,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0733,M0414,0.8499,1,2,24;400,0.75,asim_munir;china;islamabad;shehbaz_sharif;tiangong;zeeshan_ali,False,False,'My heart remains in the sky': Pakistani astronaut returns to Earth aboard Shenzhou-23,وزیراعظم اور فیلڈ مارشل کی چینی خلائی اسٹیشن پر موجود پہلے پاکستانی خلا نورد سے ویڈیو کال پر گفتگو
+M0733,M0479,0.8411,1,0,,0.222,china;zeeshan_ali,False,False,'My heart remains in the sky': Pakistani astronaut returns to Earth aboard Shenzhou-23,پاکستانی خلا باز ذیشان علی خلا سے کیا چیزیں ساتھ لائے ہیں؟
+M0734,M0913,0.8007,0,0,,0.5,china,False,False,"AI agents clock in at Chinese farms, factories, firms",فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی
+M0734,M0461,0.7931,189,0,,0.5,china,False,False,"AI agents clock in at Chinese farms, factories, firms",اقتصادی شراکت روشن مستقبل کی ضمانت ہے، وزیراعظم کا ’پاک چائنہ بزنس ٹو بزنس انویسٹمنٹ کانفرنس‘ سےخطاب
+M0734,M0442,0.7877,4,1,24,0.5,china,False,False,"AI agents clock in at Chinese farms, factories, firms",پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0735,M0900,0.7774,1,0,,0.0,,False,False,Samsung Electronics gears up for debut of its first humanoid robot,راولپنڈیز کے ٹرائلز میں ڈانسنگ اسپنر کے چرچے، ویڈیو وائرل
+M0735,M0892,0.7702,1,0,,0.0,,False,False,Samsung Electronics gears up for debut of its first humanoid robot,پاکستان نے اسنوکر ورلڈکپ میں نئی تاریخ رقم کردی، چیئرمین پی ایم یوتھ پروگرام کا بڑا اعلان
+M0735,M0945,0.7696,11,0,,0.167,usa,False,False,Samsung Electronics gears up for debut of its first humanoid robot,ایران کا امریکی ریڈار تباہ کرنے کا دعویٰ مسترد، بحرین میں ڈرون حملے ناکام بنانے کی تصدیق
+M0736,M0406,0.8732,0,0,,0.5,pta,True,False,PTA fixes submarine cable fault as internet connectivity returns to normal across Pakistan,زیرِ سمندر کیبل کی خرابی دور، ملک بھر میں انٹرنیٹ سروس معمول پر آگئی
+M0736,M0998,0.8104,16,0,,0.5,pta,False,False,PTA fixes submarine cable fault as internet connectivity returns to normal across Pakistan,موبائل نیٹ ورک یا انٹرنیٹ کا مسئلہ ہے؟ پی ٹی اے نے حل بتادیا
+M0736,M1000,0.8045,22,0,,1.0,pta,False,False,PTA fixes submarine cable fault as internet connectivity returns to normal across Pakistan,پی ٹی اے نے میٹا کے تعاون سے ایک لاکھ 76 ہزار واٹس ایپ اکاؤنٹس بلاک کردیا
+M0737,M0939,0.7819,49,0,,0.4,musk;spacex,False,False,Musk says Google is interested in renting more computing capacity from SpaceX,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0737,M0471,0.7809,29,0,,0.0,,False,False,Musk says Google is interested in renting more computing capacity from SpaceX,اوگرا نے اکتوبر کے لیے ایل این جی کی قیمتوں میں 15 فیصد تک اضافہ کردیا
+M0737,M0916,0.7765,1,0,,0.0,,False,False,Musk says Google is interested in renting more computing capacity from SpaceX,فری لانسرز کی برآمدات رواں مالی سال 760 ملین ڈالر تک پہنچ گئیں، وزیر خزانہ
+M0738,M0442,0.7957,4,1,40,0.333,china,False,False,China's ageing villages play host to AI talent hubs,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0738,M0989,0.7842,2,0,,0.0,,False,False,China's ageing villages play host to AI talent hubs,سائنس دانوں کی حیران کن ایجاد، اب بغیر بولے اے آئی سے بات کرنا ممکن
+M0738,M0379,0.7835,1,1,80,0.333,china,False,False,China's ageing villages play host to AI talent hubs,سندیپ مہیشوری نے 14 سال بعد یوٹیوب سے وقفہ لینے کی وجہ بتا دی
+M0739,M0442,0.8614,4,1,24,0.667,china;zeeshan_ali,False,False,Pakistani astronaut's first space experiment in China's space station,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0739,M0479,0.8416,1,0,,0.5,china;zeeshan_ali,False,False,Pakistani astronaut's first space experiment in China's space station,پاکستانی خلا باز ذیشان علی خلا سے کیا چیزیں ساتھ لائے ہیں؟
+M0739,M0914,0.8399,1,0,,0.667,china;zeeshan_ali,False,False,Pakistani astronaut's first space experiment in China's space station,پاکستانی خلاباز ذیشان علی کا خلا میں سائنسی تجربات کا آغاز، ویڈیو سامنے آگئی
+M0740,M0939,0.7953,47,0,,0.6,india;modi;musk,False,False,"Meta battles political storm in India as Congress party sues, stages protests",’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0740,M0376,0.7738,2,0,,0.4,india;modi,False,False,"Meta battles political storm in India as Congress party sues, stages protests",پاکستانی ڈراموں پر بھارت میں پابندی کی کوشش، مودی حکومت کے فیصلے مضحکہ خیز قرار
+M0740,M0393,0.768,2,1,100,0.0,,False,False,"Meta battles political storm in India as Congress party sues, stages protests",پیپلز پارٹی کھلم کھلا سندھو دیش بنانے اور اپنی پراکسیز کی سرپرستی کرنا چاہتی ہے، ایم کیو ایم
+M0741,M0499,0.8084,12,1,10,0.2,russia,True,False,'Grand Theft Auto' makes roaring comeback,جی ٹی اے 6 کا پی سی ورژن لیک ہو گیا؟ گیمنگ کی دنیا میں نئی ہلچل
+M0741,M0941,0.7709,21,2,19;27,0.0,,False,False,'Grand Theft Auto' makes roaring comeback,یورپ میں نئی احتجاجی لہر، جین زی کی ناراضی کی وجہ کیا ہے؟
+M0741,M0388,0.768,10,0,,0.0,,False,False,'Grand Theft Auto' makes roaring comeback,میکسیکو: ڈیلیوری ڈرائیور کی لاپرواہی، قیمتی پلے اسٹیشن دیوار کے پار پھینک دیا
+M0742,M0499,0.8021,13,1,10,0.0,,False,False,Grand Theft Auto VI heads to launch amid feverish anticipation,جی ٹی اے 6 کا پی سی ورژن لیک ہو گیا؟ گیمنگ کی دنیا میں نئی ہلچل
+M0742,M0941,0.7532,20,0,,0.0,,False,False,Grand Theft Auto VI heads to launch amid feverish anticipation,یورپ میں نئی احتجاجی لہر، جین زی کی ناراضی کی وجہ کیا ہے؟
+M0742,M0388,0.7528,11,0,,0.0,,False,False,Grand Theft Auto VI heads to launch amid feverish anticipation,میکسیکو: ڈیلیوری ڈرائیور کی لاپرواہی، قیمتی پلے اسٹیشن دیوار کے پار پھینک دیا
+M0743,M0462,0.7818,410,0,,0.0,,False,False,Kojima Productions comments on PlayStation relationship after PHYSINT split,پاک امریکا تجارتی معاہدہ کی اہم تفصیلات سامنے آ گئیں
+M0743,M0934,0.7718,69,0,,0.0,,False,False,Kojima Productions comments on PlayStation relationship after PHYSINT split,ہمارے پاس پیسے نہیں، پیٹرول اور روٹی پر سبسڈی ختم، لوڈشیڈنگ بھی ہوگی؛ ایرانی صدر
+M0743,M0394,0.7716,68,0,,0.0,,False,False,Kojima Productions comments on PlayStation relationship after PHYSINT split,فیکٹ چیک: کیا پاکستانی خلاباز زمین کو چپٹا ثابت کرنے خلا میں گئے؟ وائرل دعوے کی حقیقت جانیے
+M0744,M0457,0.7813,98,0,,0.0,,False,False,UK cinemas restricting Meta AI and other smart glasses over piracy concerns,ایف بی آر کا انکم ٹیکس اپیلوں کے لیے فیس لیس نظام متعارف کرانے کا فیصلہ
+M0744,M0997,0.7739,84,0,,0.0,,False,False,UK cinemas restricting Meta AI and other smart glasses over piracy concerns,واٹس ایپ میں ٹیکسٹ میسجز کےلیے نیا فیچر، صارفین کا دیرینہ مطالبہ پورا
+M0744,M0939,0.7734,51,0,,0.0,,False,False,UK cinemas restricting Meta AI and other smart glasses over piracy concerns,’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0745,M0997,0.7743,128,0,,0.0,,False,False,Meta expands generative AI tools with Muse Image rollout,واٹس ایپ میں ٹیکسٹ میسجز کےلیے نیا فیچر، صارفین کا دیرینہ مطالبہ پورا
+M0745,M0992,0.7668,142,0,,0.0,,False,False,Meta expands generative AI tools with Muse Image rollout,واٹس ایپ میں میسجز شیڈول کرنے کا فیچر متعارف، طریقہ جانیے
+M0745,M0386,0.7613,144,0,,0.0,,False,False,Meta expands generative AI tools with Muse Image rollout,میگھن مارکل کے مہنگے کرسمس کیلنڈر پر مصنوعی ذہانت کے استعمال کا الزام
+M0746,M0471,0.7759,262,0,,0.0,,False,False,Apple plans affordable iPhone 17e with upgraded chip,اوگرا نے اکتوبر کے لیے ایل این جی کی قیمتوں میں 15 فیصد تک اضافہ کردیا
+M0746,M0987,0.7743,291,0,,0.0,,False,False,Apple plans affordable iPhone 17e with upgraded chip,واٹس ایپ کا آئی فون صارفین کے لیے نیا ڈیزائن متعارف کرانے کا اعلان
+M0746,M0481,0.7635,293,0,,0.0,,False,False,Apple plans affordable iPhone 17e with upgraded chip,اوگرا نے نومبر کے لیے آر ایل این جی 10.08 فیصد تک مہنگی کر دی
+M0747,M0997,0.8162,770,0,,0.0,,True,False,WhatsApp rolls out fun filters and backgrounds for video calls,واٹس ایپ میں ٹیکسٹ میسجز کےلیے نیا فیچر، صارفین کا دیرینہ مطالبہ پورا
+M0747,M0992,0.8076,784,1,10,0.0,,False,False,WhatsApp rolls out fun filters and backgrounds for video calls,واٹس ایپ میں میسجز شیڈول کرنے کا فیچر متعارف، طریقہ جانیے
+M0747,M0987,0.7931,786,0,,0.0,,False,False,WhatsApp rolls out fun filters and backgrounds for video calls,واٹس ایپ کا آئی فون صارفین کے لیے نیا ڈیزائن متعارف کرانے کا اعلان
+M0748,M1000,0.7874,780,0,,0.0,,False,False,Meta bans Russian state media outlets over 'foreign interference',پی ٹی اے نے میٹا کے تعاون سے ایک لاکھ 76 ہزار واٹس ایپ اکاؤنٹس بلاک کردیا
+M0748,M0926,0.7832,803,0,,0.5,gaza;israel;usa,False,False,Meta bans Russian state media outlets over 'foreign interference',اسرائیل نے غزہ کے حق میں بنایا گیا اشتہار امریکی ٹی وی چینل سے ہٹوادیا؛ ویڈیو وائرل
+M0748,M0939,0.7824,753,0,,0.125,russia,False,False,Meta bans Russian state media outlets over 'foreign interference',’’ڈیئر پرائم منسٹر امبانی‘‘، ایلون مسک کی مکیش امبانی کےلیے طنزیہ پوسٹ وائرل
+M0749,M0442,0.7999,806,1,40,0.0,,False,False,Meet Noor Pakistan: The multilingual chatbot ready to assist at the defence exhibition,پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0749,M0377,0.7912,809,0,,0.0,,False,False,Meet Noor Pakistan: The multilingual chatbot ready to assist at the defence exhibition,مس یونیورس میں پاکستان کی نمائندگی کرنے والی مصباح ارشد کا جذباتی پیغام وائرل
+M0749,M0989,0.789,808,0,,0.0,,False,False,Meet Noor Pakistan: The multilingual chatbot ready to assist at the defence exhibition,سائنس دانوں کی حیران کن ایجاد، اب بغیر بولے اے آئی سے بات کرنا ممکن
+M0750,M0442,0.782,134,0,,0.5,china,False,False,"China's DeepSeek considers new fundraising after first round, FT reports",پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار
+M0750,M0450,0.7543,136,0,,0.0,,False,False,"China's DeepSeek considers new fundraising after first round, FT reports",ایشیائی ترقیاتی بینک کی پاکستان کو 468 ملین ڈالر کے دو رعایتی قرضوں کی منظوری
+M0750,M0913,0.7535,138,0,,0.5,china,False,False,"China's DeepSeek considers new fundraising after first round, FT reports",فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی

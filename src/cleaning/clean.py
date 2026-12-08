@@ -219,7 +219,7 @@ def main(use_embeddings=True, out_dir=None):
     out["proposed_event_id"] = None
     out["cleaning_version"] = C.CLEANING_VERSION
 
-    final = out[COLUMN_ORDER + ["summary_source"]]
+    final = out[COLUMN_ORDER]
     save_csv(final, clean_dir / "articles_clean_v2.csv")
     final.to_parquet(clean_dir / "articles_clean_v2.parquet", index=False)
     rej = pd.DataFrame(rejections, columns=["article_id", "url", "outlet", "language", "rejection_stage",

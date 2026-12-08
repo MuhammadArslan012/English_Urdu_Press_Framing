@@ -379,7 +379,8 @@ def main(offline=False, outlets=None):
     summary["stopped_outlets"] = fetcher.stopped
     summary["http_attempts"] = int((att["attempt"] > 0).sum()) if len(att) else 0
     summary["cache_hits"] = int((att["result"] == "cache_hit").sum()) if len(att) else 0
-    (C.OUTPUTS_DIR / "refetch_summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+    summary_name = "refetch_summary_offline.json" if offline else "refetch_summary.json"  # keep the live-run record
+    (C.OUTPUTS_DIR / summary_name).write_text(json.dumps(summary, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
     log.info(f"=== refetch run end: {json.dumps(tab, default=str)} stopped={fetcher.stopped} ===")
     print(json.dumps(summary, ensure_ascii=False, indent=1, default=str))
     return res, summary

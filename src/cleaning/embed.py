@@ -17,6 +17,7 @@ from . import config as C
 MODEL_NAME = "intfloat/multilingual-e5-base"
 EMBED_MAX_WORDS = 300
 CACHE_DIR = C.ROOT / "embeddings" / "e5"
+LOCAL_WEIGHTS_BYTES = 1112201288  # size of model.safetensors on the Hub (intfloat/multilingual-e5-base)
 
 
 def _input(title, text):
@@ -44,7 +45,12 @@ def embed_articles(df, text_col="text_clean", batch_size=16):
             print(f"[embed] sentence-transformers unavailable ({e}); embeddings skipped")
             return None
         torch.manual_seed(C.RANDOM_SEED)
-        model = SentenceTransformer(MODEL_NAME, device="cpu")
+        # Prefer a local copy (embeddings/models/, gitignored) - same files as the Hub model;
+        # downloaded with a resumable curl because the Hub transfer kept being reset.
+        local = C.ROOT / "embeddings" / "models" / "multilingual-e5-base"
+        weights = local / "model.safetensors"
+        src = str(local) if weights.exists() and weights.stat().st_size >= LOCAL_WEIGHTS_BYTES else MODEL_NAME
+        model = SentenceTransformer(src, device="cpu")
         vecs = model.encode([inputs[i] for i in todo], batch_size=batch_size, normalize_embeddings=True,
                             show_progress_bar=True, convert_to_numpy=True)
         for i, v in zip(todo, vecs):

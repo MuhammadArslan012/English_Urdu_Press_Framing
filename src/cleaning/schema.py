@@ -39,6 +39,7 @@ COLUMNS = [
     ("text_clean", "str", "Cleaned body: boilerplate removed (src/cleaning/boilerplate.py) and normalised (src/cleaning/normalize.py). Paragraphs separated by a blank line.",
      "free text", "derived (cleaning)"),
     ("text_source", "str", "Which body text_clean was built from.", "refetched | stored_cleaned", "derived (cleaning)"),
+    ("summary_source", "str", "Where `summary` came from.", "rss_summary_html_stripped | first_paragraph_of_text_clean", "derived (cleaning)"),
     ("text_refetched", "str", "Body extracted from the page re-fetched in Phase 1 (empty if not re-fetched / failed).", "free text or empty", "refetch"),
     ("refetch_status", "str", "Outcome of the Phase-1 re-fetch for this article.",
      "not_refetched | accepted | title_mismatch | date_inconsistent | fetch_failed | no_body | not_needed", "refetch"),

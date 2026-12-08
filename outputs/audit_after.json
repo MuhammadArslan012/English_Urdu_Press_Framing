@@ -1,0 +1,602 @@
+{
+  "n_rows": 1000,
+  "columns": [
+    "article_id",
+    "title",
+    "text",
+    "summary",
+    "language",
+    "outlet",
+    "publication_date",
+    "event_date",
+    "url",
+    "author",
+    "category",
+    "article_type",
+    "collection_method",
+    "collection_status",
+    "sampling_role",
+    "event_id",
+    "text_clean",
+    "text_source",
+    "summary_source",
+    "text_refetched",
+    "refetch_status",
+    "words_removed_vs_stored",
+    "word_count",
+    "char_count",
+    "length_flag",
+    "date_source",
+    "date_raw",
+    "publication_date_original",
+    "in_window",
+    "is_snippet",
+    "script_status",
+    "arabic_script_share",
+    "possible_translation_of",
+    "translation_cosine",
+    "duplicate_of",
+    "domain_original",
+    "domain_category",
+    "domain_source",
+    "event_id_original",
+    "proposed_event_id",
+    "cleaning_version"
+  ],
+  "dtypes": {
+    "article_id": "str",
+    "title": "str",
+    "text": "str",
+    "summary": "str",
+    "language": "str",
+    "outlet": "str",
+    "publication_date": "str",
+    "event_date": "str",
+    "url": "str",
+    "author": "str",
+    "category": "str",
+    "article_type": "str",
+    "collection_method": "str",
+    "collection_status": "str",
+    "sampling_role": "str",
+    "event_id": "str",
+    "text_clean": "str",
+    "text_source": "str",
+    "summary_source": "str",
+    "text_refetched": "str",
+    "refetch_status": "str",
+    "words_removed_vs_stored": "str",
+    "word_count": "str",
+    "char_count": "str",
+    "length_flag": "str",
+    "date_source": "str",
+    "date_raw": "str",
+    "publication_date_original": "str",
+    "in_window": "str",
+    "is_snippet": "str",
+    "script_status": "str",
+    "arabic_script_share": "str",
+    "possible_translation_of": "str",
+    "translation_cosine": "str",
+    "duplicate_of": "str",
+    "domain_original": "str",
+    "domain_category": "str",
+    "domain_source": "str",
+    "event_id_original": "str",
+    "proposed_event_id": "str",
+    "cleaning_version": "str"
+  },
+  "duplicate_article_ids": 0,
+  "duplicate_urls": 0,
+  "per_outlet_language": [
+    {
+      "outlet": "Daily Express",
+      "language": "Urdu",
+      "n": 250
+    },
+    {
+      "outlet": "Dawn",
+      "language": "English",
+      "n": 250
+    },
+    {
+      "outlet": "Jang",
+      "language": "Urdu",
+      "n": 250
+    },
+    {
+      "outlet": "The Express Tribune",
+      "language": "English",
+      "n": 250
+    }
+  ],
+  "per_language": {
+    "English": 500,
+    "Urdu": 500
+  },
+  "collection_method_by_outlet": {
+    "Daily Express": {
+      "rss_with_dom_fallback": 250
+    },
+    "Dawn": {
+      "rss_content_encoded": 250
+    },
+    "Jang": {
+      "archive_dom_scrape": 250
+    },
+    "The Express Tribune": {
+      "rss_dom_scrape": 250
+    }
+  },
+  "collection_status_values": {
+    "complete": 982,
+    "rejected": 18
+  },
+  "article_type_values": {
+    "News Report": 978,
+    "opinion": 22
+  },
+  "missing_by_outlet": {
+    "Daily Express": {
+      "event_date": 250,
+      "author": 1,
+      "event_id": 250,
+      "text_refetched": 202,
+      "possible_translation_of": 246,
+      "translation_cosine": 246,
+      "duplicate_of": 250,
+      "event_id_original": 123,
+      "proposed_event_id": 183
+    },
+    "Dawn": {
+      "event_date": 250,
+      "author": 13,
+      "sampling_role": 17,
+      "event_id": 250,
+      "text_refetched": 232,
+      "length_flag": 17,
+      "possible_translation_of": 250,
+      "translation_cosine": 250,
+      "duplicate_of": 233,
+      "event_id_original": 107,
+      "proposed_event_id": 149
+    },
+    "Jang": {
+      "publication_date": 2,
+      "event_date": 250,
+      "author": 250,
+      "sampling_role": 1,
+      "event_id": 250,
+      "text_refetched": 1,
+      "length_flag": 1,
+      "publication_date_original": 150,
+      "possible_translation_of": 250,
+      "translation_cosine": 250,
+      "duplicate_of": 249,
+      "event_id_original": 89,
+      "proposed_event_id": 162
+    },
+    "The Express Tribune": {
+      "event_date": 250,
+      "author": 5,
+      "event_id": 250,
+      "text_refetched": 232,
+      "possible_translation_of": 246,
+      "translation_cosine": 246,
+      "duplicate_of": 250,
+      "event_id_original": 155,
+      "proposed_event_id": 187
+    }
+  },
+  "dates": {
+    "Daily Express": {
+      "in_window": 240,
+      "out_of_window": 10,
+      "missing": 0,
+      "min": "2025-03-27 00:00:00",
+      "max": "2026-11-30 00:00:00",
+      "timestamps_with_microseconds": 0,
+      "distinct_minutes": 44,
+      "out_of_window_by_year_month": {
+        "2025-03": 1,
+        "2025-08": 1,
+        "2026-03": 2,
+        "2026-05": 1,
+        "2026-06": 1,
+        "2026-07": 1,
+        "2026-08": 3
+      },
+      "in_window_by_month": {
+        "2026-09": 6,
+        "2026-10": 13,
+        "2026-11": 221
+      }
+    },
+    "Dawn": {
+      "in_window": 250,
+      "out_of_window": 0,
+      "missing": 0,
+      "min": "2026-11-26 00:00:00",
+      "max": "2026-11-30 00:00:00",
+      "timestamps_with_microseconds": 0,
+      "distinct_minutes": 5,
+      "in_window_by_month": {
+        "2026-11": 250
+      }
+    },
+    "Jang": {
+      "in_window": 248,
+      "out_of_window": 0,
+      "missing": 2,
+      "min": "2026-11-24 00:00:00",
+      "max": "2026-11-30 00:00:00",
+      "timestamps_with_microseconds": 0,
+      "distinct_minutes": 7,
+      "in_window_by_month": {
+        "2026-11": 248
+      }
+    },
+    "The Express Tribune": {
+      "in_window": 206,
+      "out_of_window": 44,
+      "missing": 0,
+      "min": "2020-03-11 00:00:00",
+      "max": "2026-11-30 00:00:00",
+      "timestamps_with_microseconds": 0,
+      "distinct_minutes": 51,
+      "out_of_window_by_year_month": {
+        "2020-03": 2,
+        "2020-04": 1,
+        "2020-06": 21,
+        "2022-09": 1,
+        "2023-09": 2,
+        "2024-09": 3,
+        "2024-10": 2,
+        "2024-12": 4,
+        "2025-05": 1,
+        "2025-09": 1,
+        "2025-10": 2,
+        "2026-02": 1,
+        "2026-07": 2,
+        "2026-08": 1
+      },
+      "in_window_by_month": {
+        "2026-09": 6,
+        "2026-10": 3,
+        "2026-11": 197
+      }
+    }
+  },
+  "length": {
+    "Daily Express": {
+      "words": {
+        "mean": 296.7,
+        "median": 223.5,
+        "min": 56,
+        "max": 2332,
+        "p5": 108.4,
+        "p95": 677.6
+      },
+      "chars": {
+        "mean": 1449.3,
+        "median": 1081.5,
+        "min": 282,
+        "max": 11083,
+        "p5": 548.6,
+        "p95": 3331.3
+      }
+    },
+    "Dawn": {
+      "words": {
+        "mean": 515.4,
+        "median": 466.0,
+        "min": 43,
+        "max": 1929,
+        "p5": 172.4,
+        "p95": 1014.2
+      },
+      "chars": {
+        "mean": 3350.1,
+        "median": 3038.0,
+        "min": 267,
+        "max": 12270,
+        "p5": 1134.4,
+        "p95": 7108.4
+      }
+    },
+    "Jang": {
+      "words": {
+        "mean": 180.5,
+        "median": 148.5,
+        "min": 53,
+        "max": 1084,
+        "p5": 68.9,
+        "p95": 381.5
+      },
+      "chars": {
+        "mean": 864.2,
+        "median": 719.0,
+        "min": 272,
+        "max": 5304,
+        "p5": 351.4,
+        "p95": 1848.4
+      }
+    },
+    "The Express Tribune": {
+      "words": {
+        "mean": 466.0,
+        "median": 402.5,
+        "min": 51,
+        "max": 2642,
+        "p5": 133.9,
+        "p95": 1017.2
+      },
+      "chars": {
+        "mean": 3032.9,
+        "median": 2614.0,
+        "min": 366,
+        "max": 17010,
+        "p5": 932.8,
+        "p95": 6722.2
+      }
+    }
+  },
+  "boilerplate_indicators": {
+    "Daily Express": {
+      "articles_with_repeated_paragraphs": 0,
+      "mean_repeated_char_share": 0.0,
+      "text_ends_with_COMMENTS": 0,
+      "mentions_comments_faq": 0
+    },
+    "Dawn": {
+      "articles_with_repeated_paragraphs": 0,
+      "mean_repeated_char_share": 0.0,
+      "text_ends_with_COMMENTS": 0,
+      "mentions_comments_faq": 0
+    },
+    "Jang": {
+      "articles_with_repeated_paragraphs": 0,
+      "mean_repeated_char_share": 0.0,
+      "text_ends_with_COMMENTS": 0,
+      "mentions_comments_faq": 0
+    },
+    "The Express Tribune": {
+      "articles_with_repeated_paragraphs": 12,
+      "mean_repeated_char_share": 0.005,
+      "text_ends_with_COMMENTS": 0,
+      "mentions_comments_faq": 0
+    }
+  },
+  "snippet_check": {
+    "Daily Express": {
+      "summary_present": 250,
+      "text_near_identical_to_summary": 0,
+      "text_starts_with_summary": 3,
+      "text_below_120_words": 18,
+      "text_words_le_summary_words_x2": 0,
+      "collection_method_rss_fallback": 250
+    },
+    "Dawn": {
+      "summary_present": 250,
+      "text_near_identical_to_summary": 5,
+      "text_starts_with_summary": 250,
+      "text_below_120_words": 10,
+      "text_words_le_summary_words_x2": 8,
+      "collection_method_rss_fallback": 0
+    },
+    "Jang": {
+      "summary_present": 250,
+      "text_near_identical_to_summary": 0,
+      "text_starts_with_summary": 250,
+      "text_below_120_words": 83,
+      "text_words_le_summary_words_x2": 0,
+      "collection_method_rss_fallback": 0
+    },
+    "The Express Tribune": {
+      "summary_present": 250,
+      "text_near_identical_to_summary": 0,
+      "text_starts_with_summary": 2,
+      "text_below_120_words": 9,
+      "text_words_le_summary_words_x2": 0,
+      "collection_method_rss_fallback": 0
+    }
+  },
+  "script_check": {
+    "Daily Express": {
+      "language": "Urdu",
+      "arabic_share_min": 0.609,
+      "arabic_share_median": 1.0,
+      "arabic_share_max": 1.0,
+      "script_mismatches": 1,
+      "mismatch_ids": [
+        "M0442"
+      ]
+    },
+    "Dawn": {
+      "language": "English",
+      "arabic_share_min": 0.0,
+      "arabic_share_median": 0.0,
+      "arabic_share_max": 0.0,
+      "script_mismatches": 0,
+      "mismatch_ids": []
+    },
+    "Jang": {
+      "language": "Urdu",
+      "arabic_share_min": 0.967,
+      "arabic_share_median": 1.0,
+      "arabic_share_max": 1.0,
+      "script_mismatches": 0,
+      "mismatch_ids": []
+    },
+    "The Express Tribune": {
+      "language": "English",
+      "arabic_share_min": 0.0,
+      "arabic_share_median": 0.0,
+      "arabic_share_max": 0.163,
+      "script_mismatches": 4,
+      "mismatch_ids": [
+        "M0131",
+        "M0146",
+        "M0148",
+        "M0245"
+      ]
+    }
+  },
+  "exact_duplicate_texts": 2,
+  "exact_duplicate_titles": 6,
+  "near_duplicates": {
+    "threshold_cosine": 0.9,
+    "by_language": {
+      "English": {
+        "pairs_at_or_above_threshold": 17,
+        "articles_involved": 34,
+        "pairs": [
+          [
+            "M0003",
+            "M0024",
+            0.903
+          ],
+          [
+            "M0008",
+            "M0142",
+            0.911
+          ],
+          [
+            "M0025",
+            "M0082",
+            0.902
+          ],
+          [
+            "M0030",
+            "M0088",
+            0.997
+          ],
+          [
+            "M0039",
+            "M0087",
+            0.998
+          ],
+          [
+            "M0046",
+            "M0078",
+            0.955
+          ],
+          [
+            "M0050",
+            "M0080",
+            0.966
+          ],
+          [
+            "M0069",
+            "M0085",
+            0.959
+          ],
+          [
+            "M0117",
+            "M0512",
+            0.998
+          ],
+          [
+            "M0123",
+            "M0510",
+            0.975
+          ],
+          [
+            "M0124",
+            "M0513",
+            0.993
+          ],
+          [
+            "M0125",
+            "M0506",
+            0.998
+          ],
+          [
+            "M0133",
+            "M0578",
+            0.935
+          ],
+          [
+            "M0509",
+            "M0599",
+            1.0
+          ],
+          [
+            "M0511",
+            "M0588",
+            1.0
+          ],
+          [
+            "M0559",
+            "M0620",
+            0.991
+          ],
+          [
+            "M0565",
+            "M0626",
+            0.925
+          ]
+        ]
+      },
+      "Urdu": {
+        "pairs_at_or_above_threshold": 1,
+        "articles_involved": 2,
+        "pairs": [
+          [
+            "M0297",
+            "M0958",
+            0.908
+          ]
+        ]
+      }
+    }
+  },
+  "schema": {
+    "designed_fields": [
+      "article_id",
+      "title",
+      "text",
+      "summary",
+      "language",
+      "outlet",
+      "publication_date",
+      "event_date",
+      "url",
+      "author",
+      "category",
+      "article_type",
+      "collection_method",
+      "collection_status",
+      "sampling_role",
+      "event_id"
+    ],
+    "missing_from_csv": [],
+    "extra_in_csv": [
+      "text_clean",
+      "text_source",
+      "summary_source",
+      "text_refetched",
+      "refetch_status",
+      "words_removed_vs_stored",
+      "word_count",
+      "char_count",
+      "length_flag",
+      "date_source",
+      "date_raw",
+      "publication_date_original",
+      "in_window",
+      "is_snippet",
+      "script_status",
+      "arabic_script_share",
+      "possible_translation_of",
+      "translation_cosine",
+      "duplicate_of",
+      "domain_original",
+      "domain_category",
+      "domain_source",
+      "event_id_original",
+      "proposed_event_id",
+      "cleaning_version"
+    ]
+  }
+}
