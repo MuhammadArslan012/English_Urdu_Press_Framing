@@ -90,6 +90,11 @@ SUBEVENT_STRONG_COSINE = 0.88       # e5 cosine that suffices with only 1 shared
 SUBEVENT_LINK_THRESHOLD = 0.5       # average-linkage: merge groups whose mean link >= this
 CONFIRM_MIN_COSINE = 0.88           # member->event: proposed 'confirmed_same_event' needs this cosine ...
 CONFIRM_MIN_ANCHORS = 2             # ... and this many specific anchors shared with the event core
+# English-Urdu e5 cosines are systematically lower than same-language cosines (whole distribution
+# shifted down by ~0.04). Event-review thresholds are applied to cosines with this gap added back to
+# cross-lingual pairs; the gap is measured at run time (median same-language minus median EN-UR cosine)
+# and written to outputs/event_review_summary.json. Set False to use raw cosines everywhere.
+CROSS_LINGUAL_CALIBRATION = True
 BALANCE_MIN_ENGLISH = 2
 BALANCE_MIN_URDU = 2
 PAIR_SAMPLE_SIZE = 150

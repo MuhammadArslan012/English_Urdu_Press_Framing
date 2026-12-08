@@ -32,3 +32,16 @@ below follows the existing code, EVALUATION_GUIDE.md and the four decisions reco
 - Numbers: 982 included (483 EN / 499 UR); rejected 2 exact + 16 near duplicates; Jang text_source refetched 248 /
   stored_cleaned 2; Express 0/48 truncated -> stored text kept (refetch_status not_needed).
 - Next: Phase 3 review of event_review outputs (pair sample came out at 132, not ~150).
+
+### 2026-12-09: Phase 3 completed
+- Found: EN-UR e5 cosines sit ~0.04 below same-language cosines over the whole distribution (median 0.7395 vs 0.7783),
+  so one threshold split cross-lingual stories (e.g. Karachi collapse EN vs UR). Added `CROSS_LINGUAL_CALIBRATION`
+  (config.py): measured gap (0.0388) added to EN-UR cosines before thresholds; raw cosine still reported.
+  Effect: proposed events 87 -> 85; cross-lingual 16 -> 40; meeting balance rule 2 -> 15.
+- Pair sample: unfilled stratum quota now carries forward -> 150 pairs (A 60, B 45, C 22, D 23); blind copy
+  `event_pair_sample_blind.csv` (no proposal/scores); compute_agreement accepts `--pairs-blind-1/2`.
+- Outputs: `data/cleaned/{proposed_events,event_review_sheet,event_pair_sample,event_pair_sample_blind}.csv`,
+  `outputs/{event_cluster_review.csv,event_review_summary.json,event_balance_report.md}`, audit_after regenerated.
+- Numbers: 27/28 original clusters topic-like; 515 candidates; 334 in proposed events; sheet 151 confirmed /
+  183 uncertain / 181 different_events; sampling_role background 575, event_candidate 334, control 73, empty 18 (rejected).
+- pytest: 47 passed. Next: Phase 4 notebook.

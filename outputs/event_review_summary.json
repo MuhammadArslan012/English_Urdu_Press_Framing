@@ -1,0 +1,101 @@
+{
+  "signal": "e5_cosine+anchors",
+  "cross_lingual_calibration": {
+    "applied": true,
+    "median_same_language": 0.7783,
+    "median_cross_lingual": 0.7395,
+    "gap_added_to_cross_lingual": 0.0388
+  },
+  "n_included": 982,
+  "n_candidates_from_clusters": 515,
+  "clusters_topic_like": 27,
+  "clusters_total": 28,
+  "topic_reason_counts": {
+    "date_span>3d": 21,
+    "size>20": 16,
+    "multi_cluster_share>0.4": 16,
+    "anchor_jaccard<0.1": 18,
+    "mean_cosine<0.85": 21
+  },
+  "proposed_events": 85,
+  "proposed_events_cross_lingual": 40,
+  "proposed_events_meeting_balance_rule": 15,
+  "balance_breakdown": {
+    "meets rule": 15,
+    "cross-lingual, one side short": 25,
+    "English only": 18,
+    "Urdu only": 27
+  },
+  "articles_in_proposed_events": 334,
+  "cluster_members_not_placed": 181,
+  "review_sheet_rows": 515,
+  "review_status_counts": {
+    "uncertain_needs_review": 183,
+    "different_events": 181,
+    "confirmed_same_event": 151
+  },
+  "pair_sample_total": 150,
+  "pair_sample": [
+    {
+      "stratum": "A_proposed_match",
+      "proposed_label": "same_event",
+      "n": 60
+    },
+    {
+      "stratum": "B_same_cluster_hard_negative",
+      "proposed_label": "different_event",
+      "n": 45
+    },
+    {
+      "stratum": "C_high_similarity_unlinked",
+      "proposed_label": "different_event",
+      "n": 22
+    },
+    {
+      "stratum": "D_random_negative",
+      "proposed_label": "different_event",
+      "n": 23
+    }
+  ],
+  "sampling_role": {
+    "background": 575,
+    "event_candidate": 334,
+    "control": 73,
+    "NaN": 18
+  },
+  "thresholds": {
+    "BALANCE_MIN_ENGLISH": 2,
+    "BALANCE_MIN_URDU": 2,
+    "CONFIRM_MIN_ANCHORS": 2,
+    "CONFIRM_MIN_COSINE": 0.88,
+    "PAIR_SAMPLE_SIZE": 150,
+    "SUBEVENT_LINK_THRESHOLD": 0.5,
+    "SUBEVENT_MAX_DAY_GAP": 2,
+    "SUBEVENT_MIN_COSINE": 0.84,
+    "SUBEVENT_MIN_SHARED_ANCHORS": 2,
+    "SUBEVENT_STRONG_COSINE": 0.88,
+    "TOPIC_MAX_ARTICLES": 20,
+    "TOPIC_MAX_DATE_SPAN_DAYS": 3,
+    "TOPIC_MAX_MULTI_CLUSTER_SHARE": 0.4,
+    "TOPIC_MIN_MEAN_COSINE": 0.85,
+    "TOPIC_MIN_MEAN_ENTITY_JACCARD": 0.1
+  },
+  "cosine_distribution": {
+    "all_en_ur_pairs": {
+      "0.05": 0.699,
+      "0.25": 0.7227,
+      "0.5": 0.7395,
+      "0.75": 0.7564,
+      "0.95": 0.7825,
+      "0.99": 0.8048
+    },
+    "same_proposed_event_en_ur": {
+      "0.05": 0.7833,
+      "0.25": 0.8127,
+      "0.5": 0.8285,
+      "0.75": 0.8482,
+      "0.95": 0.8706,
+      "0.99": 0.8849
+    }
+  }
+}

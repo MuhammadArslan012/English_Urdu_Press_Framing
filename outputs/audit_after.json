@@ -146,7 +146,7 @@
       "translation_cosine": 246,
       "duplicate_of": 250,
       "event_id_original": 123,
-      "proposed_event_id": 183
+      "proposed_event_id": 180
     },
     "Dawn": {
       "event_date": 250,
@@ -174,7 +174,7 @@
       "translation_cosine": 250,
       "duplicate_of": 249,
       "event_id_original": 89,
-      "proposed_event_id": 162
+      "proposed_event_id": 153
     },
     "The Express Tribune": {
       "event_date": 250,
@@ -185,7 +185,7 @@
       "translation_cosine": 246,
       "duplicate_of": 250,
       "event_id_original": 155,
-      "proposed_event_id": 187
+      "proposed_event_id": 184
     }
   },
   "dates": {

@@ -18,10 +18,10 @@ Collection method by outlet: Daily Express: {'rss_with_dom_fallback': 250}; Dawn
 - `article_type` values: {'News Report': 978, 'opinion': 22}
 
 ## Missing / blank values per outlet
-- **Daily Express**: {'event_date': 250, 'author': 1, 'event_id': 250, 'text_refetched': 202, 'possible_translation_of': 246, 'translation_cosine': 246, 'duplicate_of': 250, 'event_id_original': 123, 'proposed_event_id': 183}
+- **Daily Express**: {'event_date': 250, 'author': 1, 'event_id': 250, 'text_refetched': 202, 'possible_translation_of': 246, 'translation_cosine': 246, 'duplicate_of': 250, 'event_id_original': 123, 'proposed_event_id': 180}
 - **Dawn**: {'event_date': 250, 'author': 13, 'sampling_role': 17, 'event_id': 250, 'text_refetched': 232, 'length_flag': 17, 'possible_translation_of': 250, 'translation_cosine': 250, 'duplicate_of': 233, 'event_id_original': 107, 'proposed_event_id': 149}
-- **Jang**: {'publication_date': 2, 'event_date': 250, 'author': 250, 'sampling_role': 1, 'event_id': 250, 'text_refetched': 1, 'length_flag': 1, 'publication_date_original': 150, 'possible_translation_of': 250, 'translation_cosine': 250, 'duplicate_of': 249, 'event_id_original': 89, 'proposed_event_id': 162}
-- **The Express Tribune**: {'event_date': 250, 'author': 5, 'event_id': 250, 'text_refetched': 232, 'possible_translation_of': 246, 'translation_cosine': 246, 'duplicate_of': 250, 'event_id_original': 155, 'proposed_event_id': 187}
+- **Jang**: {'publication_date': 2, 'event_date': 250, 'author': 250, 'sampling_role': 1, 'event_id': 250, 'text_refetched': 1, 'length_flag': 1, 'publication_date_original': 150, 'possible_translation_of': 250, 'translation_cosine': 250, 'duplicate_of': 249, 'event_id_original': 89, 'proposed_event_id': 153}
+- **The Express Tribune**: {'event_date': 250, 'author': 5, 'event_id': 250, 'text_refetched': 232, 'possible_translation_of': 246, 'translation_cosine': 246, 'duplicate_of': 250, 'event_id_original': 155, 'proposed_event_id': 184}
 
 ## Publication-date coverage (window 2026-09-01 – 2026-11-30)
 | outlet | in_window | out_of_window | missing | min | max | timestamps_with_microseconds | distinct_minutes |

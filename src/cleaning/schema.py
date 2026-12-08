@@ -31,7 +31,7 @@ COLUMNS = [
     ("collection_method", "str", "Collection channel as stored.", "rss_content_encoded | rss_dom_scrape | archive_dom_scrape | rss_with_dom_fallback", "original"),
     ("collection_status", "str", "complete = usable full body; partial = body could not be confirmed complete (is_snippet); rejected = excluded, reason in data/cleaned/rejected_articles.csv.",
      "complete | partial | rejected", "derived (cleaning)"),
-    ("sampling_role", "str", "event_candidate = member of a proposed (not yet human-verified) cross-lingual event; background = not linked to any proposed event; control = selected as a different-event comparison (negative) in event_pair_sample.csv; event_verified = confirmed member after human review (set only by compute_agreement.py). Empty for rejected rows.",
+    ("sampling_role", "str", "event_candidate = member of a proposed (not yet human-verified) event, single- or cross-lingual; background = not linked to any proposed event; control = selected as a different-event comparison (negative) in event_pair_sample.csv; event_verified = confirmed member after human review (set only by compute_agreement.py). Empty for rejected rows.",
      "event_candidate | background | control | event_verified | empty", "derived (event_review / compute_agreement)"),
     ("event_id", "str", "FINAL verified event ID. Empty until the team's review is processed by compute_agreement.py; never assigned automatically.",
      "EV_### or empty", "human verification"),
