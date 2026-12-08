@@ -231,11 +231,17 @@ def title_similarity(a, b):
 
 
 def choose_date(cands):
-    """First candidate in priority order + agreement check across candidates."""
+    """First candidate in priority order + agreement check across candidates.
+
+    `image_path` (the og:image upload folder) is a last-resort source only: images
+    are often reused from earlier stories, so it neither overrides nor vetoes a
+    date the page states itself (meta / JSON-LD / visible / URL)."""
     if not cands:
         return None, None, None, None
-    src, raw, iso = cands[0]
-    spread = max(days_between(iso, c[2]) or 0 for c in cands)
+    primary = [c for c in cands if c[0] != "image_path"]
+    pool = primary or cands
+    src, raw, iso = pool[0]
+    spread = max(days_between(iso, c[2]) or 0 for c in pool)
     return src, raw, iso, spread
 
 

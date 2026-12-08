@@ -385,9 +385,7 @@ def main(after: bool = False):
         df = load_csv(C.MAIN_CSV)
         batches = [load_csv(p) for p in C.BATCH_CSVS]
         clusters = load_csv(C.CLUSTERS_CSV)
-        a = audit(df, clusters, batches, event_specs_path=C.ROOT / "refine_and_link_1000_events.py"
-                  if (C.ROOT / "refine_and_link_1000_events.py").exists()
-                  else C.ROOT / "scripts" / "refine_and_link_1000_events.py")
+        a = audit(df, clusters, batches, event_specs_path=C.ROOT / "scripts" / "refine_and_link_1000_events.py")
         name, title = "audit_before", "Baseline audit (before cleaning)"
     a.pop("_per_article_script").to_csv(C.OUTPUTS_DIR / f"{name}_script_per_article.csv", index=False, encoding="utf-8-sig")
     (C.OUTPUTS_DIR / f"{name}.json").write_text(json.dumps(a, ensure_ascii=False, indent=2, default=_json_default), encoding="utf-8")

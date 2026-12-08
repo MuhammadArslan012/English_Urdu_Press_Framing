@@ -46,7 +46,7 @@ SNIPPET_MAX_WORDS = 120             # body below this many words is a snippet su
 SNIPPET_SUMMARY_SIMILARITY = 0.85   # char-3gram Jaccard between text and RSS summary
 
 # ── Length / relevance ────────────────────────────────────────────────────────
-MIN_BODY_WORDS = 60               # below this after cleaning -> rejected (too_short_body)
+MIN_BODY_WORDS = 40               # below this after cleaning -> rejected (too_short_body); all 11 items at 43-57 words were inspected and are genuine briefs
 IQR_MULTIPLIER = 1.5              # per-outlet length_flag fences on log(word_count)
 
 # ── Deduplication ─────────────────────────────────────────────────────────────
