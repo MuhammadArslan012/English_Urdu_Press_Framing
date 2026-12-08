@@ -45,3 +45,12 @@ below follows the existing code, EVALUATION_GUIDE.md and the four decisions reco
 - Numbers: 27/28 original clusters topic-like; 515 candidates; 334 in proposed events; sheet 151 confirmed /
   183 uncertain / 181 different_events; sampling_role background 575, event_candidate 334, control 73, empty 18 (rejected).
 - pytest: 47 passed. Next: Phase 4 notebook.
+
+### 2026-12-09: Phase 4 completed
+- `notebooks/02_eda_cleaned.ipynb` built by `scripts/build_eda_notebook.py` (interpretations in
+  `scripts/eda_interpretations.md`, each number printed by the cell above it) and executed top to bottom with nbconvert.
+- 12 figures in `outputs/figures/` (01_articles_per_outlet … 12_funnel).
+- Fixes: notebook imports `src` (sys.path); Urdu tokenizer treated "،" as a letter, so keyword plot showed function words;
+  tokenizer limited to Arabic letters + extended stopwords.
+- Findings recorded: 92.4% of in-window articles 24–30 Nov; Urdu-first lag mostly Dawn coverage (26–30 Nov only).
+- Next: Phase 5 tidy-up, then Phase 6 docs.
