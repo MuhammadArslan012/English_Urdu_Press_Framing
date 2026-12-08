@@ -1,0 +1,1194 @@
+{
+  "n_rows": 1000,
+  "columns": [
+    "article_id",
+    "title",
+    "text",
+    "summary",
+    "language",
+    "outlet",
+    "publication_date",
+    "event_date",
+    "url",
+    "author",
+    "category",
+    "article_type",
+    "collection_method",
+    "collection_status",
+    "event_id"
+  ],
+  "dtypes": {
+    "article_id": "str",
+    "title": "str",
+    "text": "str",
+    "summary": "str",
+    "language": "str",
+    "outlet": "str",
+    "publication_date": "str",
+    "event_date": "str",
+    "url": "str",
+    "author": "str",
+    "category": "str",
+    "article_type": "str",
+    "collection_method": "str",
+    "collection_status": "str",
+    "event_id": "str"
+  },
+  "duplicate_article_ids": 0,
+  "duplicate_urls": 0,
+  "batches": {
+    "rows_per_batch": [
+      500,
+      500
+    ],
+    "sum_rows": 1000,
+    "batch_url_overlap": 0,
+    "batch_urls_found_in_main": 1000,
+    "main_urls_found_in_batches": 1000,
+    "same_article_id_as_main": 76,
+    "batch_id_ranges": [
+      [
+        "M0001",
+        "M0725"
+      ],
+      [
+        "M0426",
+        "M1150"
+      ]
+    ],
+    "batch_duplicate_ids_across_batches": 0
+  },
+  "per_outlet_language": [
+    {
+      "outlet": "Daily Express",
+      "language": "Urdu",
+      "n": 250
+    },
+    {
+      "outlet": "Dawn",
+      "language": "English",
+      "n": 250
+    },
+    {
+      "outlet": "Jang",
+      "language": "Urdu",
+      "n": 250
+    },
+    {
+      "outlet": "The Express Tribune",
+      "language": "English",
+      "n": 250
+    }
+  ],
+  "per_language": {
+    "English": 500,
+    "Urdu": 500
+  },
+  "collection_method_by_outlet": {
+    "Daily Express": {
+      "rss_with_dom_fallback": 250
+    },
+    "Dawn": {
+      "rss_content_encoded": 250
+    },
+    "Jang": {
+      "archive_dom_scrape": 250
+    },
+    "The Express Tribune": {
+      "rss_dom_scrape": 250
+    }
+  },
+  "collection_status_values": {
+    "full_text": 1000
+  },
+  "article_type_values": {
+    "News Report": 1000
+  },
+  "missing_by_outlet": {
+    "Daily Express": {
+      "author": 1,
+      "event_id": 123
+    },
+    "Dawn": {
+      "summary": 15,
+      "event_id": 107
+    },
+    "Jang": {
+      "summary": 250,
+      "publication_date": 150,
+      "event_date": 150,
+      "author": 250,
+      "event_id": 89
+    },
+    "The Express Tribune": {
+      "author": 5,
+      "event_id": 155
+    }
+  },
+  "dates": {
+    "Daily Express": {
+      "in_window": 240,
+      "out_of_window": 10,
+      "missing": 0,
+      "min": "2025-03-27 14:48:36",
+      "max": "2026-11-30 06:30:12",
+      "timestamps_with_microseconds": 0,
+      "distinct_minutes": 236,
+      "out_of_window_by_year_month": {
+        "2025-03": 1,
+        "2025-08": 1,
+        "2026-03": 2,
+        "2026-05": 1,
+        "2026-06": 1,
+        "2026-07": 1,
+        "2026-08": 3
+      },
+      "in_window_by_month": {
+        "2026-09": 6,
+        "2026-10": 13,
+        "2026-11": 221
+      }
+    },
+    "Dawn": {
+      "in_window": 250,
+      "out_of_window": 0,
+      "missing": 0,
+      "min": "2026-11-26 01:55:28",
+      "max": "2026-11-30 11:35:34",
+      "timestamps_with_microseconds": 0,
+      "distinct_minutes": 178,
+      "in_window_by_month": {
+        "2026-11": 250
+      }
+    },
+    "Jang": {
+      "in_window": 100,
+      "out_of_window": 0,
+      "missing": 150,
+      "min": "2026-11-28 13:01:09.387857",
+      "max": "2026-11-28 13:01:09.388463",
+      "timestamps_with_microseconds": 100,
+      "distinct_minutes": 1,
+      "in_window_by_month": {
+        "2026-11": 100
+      }
+    },
+    "The Express Tribune": {
+      "in_window": 206,
+      "out_of_window": 44,
+      "missing": 0,
+      "min": "2020-03-11 04:27:47",
+      "max": "2026-11-30 05:31:53",
+      "timestamps_with_microseconds": 0,
+      "distinct_minutes": 174,
+      "out_of_window_by_year_month": {
+        "2020-03": 2,
+        "2020-04": 1,
+        "2020-06": 21,
+        "2022-09": 1,
+        "2023-09": 2,
+        "2024-09": 3,
+        "2024-10": 2,
+        "2024-12": 4,
+        "2025-05": 1,
+        "2025-09": 1,
+        "2025-10": 2,
+        "2026-02": 1,
+        "2026-07": 2,
+        "2026-08": 1
+      },
+      "in_window_by_month": {
+        "2026-09": 6,
+        "2026-10": 3,
+        "2026-11": 197
+      }
+    }
+  },
+  "length": {
+    "Daily Express": {
+      "words": {
+        "mean": 296.7,
+        "median": 223.5,
+        "min": 56,
+        "max": 2332,
+        "p5": 108.4,
+        "p95": 677.6
+      },
+      "chars": {
+        "mean": 1450.8,
+        "median": 1082.0,
+        "min": 282,
+        "max": 11096,
+        "p5": 549.0,
+        "p95": 3339.2
+      }
+    },
+    "Dawn": {
+      "words": {
+        "mean": 520.0,
+        "median": 469.0,
+        "min": 49,
+        "max": 1929,
+        "p5": 175.0,
+        "p95": 1022.9
+      },
+      "chars": {
+        "mean": 3384.2,
+        "median": 3068.0,
+        "min": 307,
+        "max": 12312,
+        "p5": 1173.6,
+        "p95": 7157.7
+      }
+    },
+    "Jang": {
+      "words": {
+        "mean": 1850.7,
+        "median": 1787.5,
+        "min": 405,
+        "max": 3994,
+        "p5": 1412.4,
+        "p95": 2456.4
+      },
+      "chars": {
+        "mean": 9122.8,
+        "median": 8874.5,
+        "min": 2041,
+        "max": 19888,
+        "p5": 6860.3,
+        "p95": 12009.3
+      }
+    },
+    "The Express Tribune": {
+      "words": {
+        "mean": 470.0,
+        "median": 407.0,
+        "min": 60,
+        "max": 2659,
+        "p5": 135.4,
+        "p95": 1019.2
+      },
+      "chars": {
+        "mean": 3046.1,
+        "median": 2638.5,
+        "min": 424,
+        "max": 17016,
+        "p5": 937.0,
+        "p95": 6716.6
+      }
+    }
+  },
+  "boilerplate_indicators": {
+    "Daily Express": {
+      "articles_with_repeated_paragraphs": 0,
+      "mean_repeated_char_share": 0.0,
+      "text_ends_with_COMMENTS": 0,
+      "mentions_comments_faq": 0
+    },
+    "Dawn": {
+      "articles_with_repeated_paragraphs": 14,
+      "mean_repeated_char_share": 0.0,
+      "text_ends_with_COMMENTS": 0,
+      "mentions_comments_faq": 0
+    },
+    "Jang": {
+      "articles_with_repeated_paragraphs": 250,
+      "mean_repeated_char_share": 0.622,
+      "text_ends_with_COMMENTS": 0,
+      "mentions_comments_faq": 0
+    },
+    "The Express Tribune": {
+      "articles_with_repeated_paragraphs": 0,
+      "mean_repeated_char_share": 0.0,
+      "text_ends_with_COMMENTS": 214,
+      "mentions_comments_faq": 0
+    }
+  },
+  "snippet_check": {
+    "Daily Express": {
+      "summary_present": 250,
+      "text_near_identical_to_summary": 0,
+      "text_starts_with_summary": 3,
+      "text_below_120_words": 18,
+      "text_words_le_summary_words_x2": 0,
+      "collection_method_rss_fallback": 250
+    },
+    "Dawn": {
+      "summary_present": 235,
+      "text_near_identical_to_summary": 235,
+      "text_starts_with_summary": 209,
+      "text_below_120_words": 8,
+      "text_words_le_summary_words_x2": 235,
+      "collection_method_rss_fallback": 0
+    },
+    "Jang": {
+      "summary_present": 0,
+      "text_near_identical_to_summary": 0,
+      "text_starts_with_summary": 0,
+      "text_below_120_words": 0,
+      "text_words_le_summary_words_x2": 0,
+      "collection_method_rss_fallback": 0
+    },
+    "The Express Tribune": {
+      "summary_present": 250,
+      "text_near_identical_to_summary": 0,
+      "text_starts_with_summary": 2,
+      "text_below_120_words": 8,
+      "text_words_le_summary_words_x2": 0,
+      "collection_method_rss_fallback": 0
+    }
+  },
+  "script_check": {
+    "Daily Express": {
+      "language": "Urdu",
+      "arabic_share_min": 0.609,
+      "arabic_share_median": 1.0,
+      "arabic_share_max": 1.0,
+      "script_mismatches": 1,
+      "mismatch_ids": [
+        "M0442"
+      ]
+    },
+    "Dawn": {
+      "language": "English",
+      "arabic_share_min": 0.0,
+      "arabic_share_median": 0.0,
+      "arabic_share_max": 0.0,
+      "script_mismatches": 0,
+      "mismatch_ids": []
+    },
+    "Jang": {
+      "language": "Urdu",
+      "arabic_share_min": 0.986,
+      "arabic_share_median": 1.0,
+      "arabic_share_max": 1.0,
+      "script_mismatches": 0,
+      "mismatch_ids": []
+    },
+    "The Express Tribune": {
+      "language": "English",
+      "arabic_share_min": 0.0,
+      "arabic_share_median": 0.0,
+      "arabic_share_max": 0.158,
+      "script_mismatches": 4,
+      "mismatch_ids": [
+        "M0131",
+        "M0146",
+        "M0148",
+        "M0245"
+      ]
+    }
+  },
+  "exact_duplicate_texts": 2,
+  "exact_duplicate_titles": 6,
+  "near_duplicates": {
+    "threshold_cosine": 0.9,
+    "by_language": {
+      "English": {
+        "pairs_at_or_above_threshold": 16,
+        "articles_involved": 32,
+        "pairs": [
+          [
+            "M0003",
+            "M0024",
+            0.901
+          ],
+          [
+            "M0025",
+            "M0082",
+            0.901
+          ],
+          [
+            "M0030",
+            "M0088",
+            0.997
+          ],
+          [
+            "M0039",
+            "M0087",
+            0.996
+          ],
+          [
+            "M0046",
+            "M0078",
+            0.953
+          ],
+          [
+            "M0050",
+            "M0080",
+            0.963
+          ],
+          [
+            "M0069",
+            "M0085",
+            0.957
+          ],
+          [
+            "M0117",
+            "M0512",
+            0.998
+          ],
+          [
+            "M0123",
+            "M0510",
+            0.976
+          ],
+          [
+            "M0124",
+            "M0513",
+            0.993
+          ],
+          [
+            "M0125",
+            "M0506",
+            0.998
+          ],
+          [
+            "M0133",
+            "M0578",
+            0.921
+          ],
+          [
+            "M0509",
+            "M0599",
+            1.0
+          ],
+          [
+            "M0511",
+            "M0588",
+            1.0
+          ],
+          [
+            "M0559",
+            "M0620",
+            0.99
+          ],
+          [
+            "M0565",
+            "M0626",
+            0.925
+          ]
+        ]
+      },
+      "Urdu": {
+        "pairs_at_or_above_threshold": 87,
+        "articles_involved": 32,
+        "pairs": [
+          [
+            "M0274",
+            "M0308",
+            0.908
+          ],
+          [
+            "M0276",
+            "M0329",
+            0.926
+          ],
+          [
+            "M0276",
+            "M0350",
+            0.903
+          ],
+          [
+            "M0277",
+            "M0329",
+            0.902
+          ],
+          [
+            "M0288",
+            "M0314",
+            0.914
+          ],
+          [
+            "M0298",
+            "M0303",
+            0.914
+          ],
+          [
+            "M0298",
+            "M0306",
+            0.931
+          ],
+          [
+            "M0298",
+            "M0308",
+            0.937
+          ],
+          [
+            "M0298",
+            "M0309",
+            0.932
+          ],
+          [
+            "M0298",
+            "M0313",
+            0.92
+          ],
+          [
+            "M0303",
+            "M0306",
+            0.908
+          ],
+          [
+            "M0303",
+            "M0308",
+            0.917
+          ],
+          [
+            "M0303",
+            "M0309",
+            0.909
+          ],
+          [
+            "M0306",
+            "M0308",
+            0.942
+          ],
+          [
+            "M0306",
+            "M0309",
+            0.932
+          ],
+          [
+            "M0306",
+            "M0313",
+            0.925
+          ],
+          [
+            "M0308",
+            "M0309",
+            0.943
+          ],
+          [
+            "M0308",
+            "M0313",
+            0.931
+          ],
+          [
+            "M0309",
+            "M0313",
+            0.923
+          ],
+          [
+            "M0328",
+            "M0330",
+            0.909
+          ],
+          [
+            "M0329",
+            "M0350",
+            0.915
+          ],
+          [
+            "M0836",
+            "M0837",
+            0.902
+          ],
+          [
+            "M0837",
+            "M0841",
+            0.9
+          ],
+          [
+            "M0837",
+            "M0854",
+            0.915
+          ],
+          [
+            "M0859",
+            "M0860",
+            0.936
+          ],
+          [
+            "M0859",
+            "M0861",
+            0.948
+          ],
+          [
+            "M0859",
+            "M0862",
+            0.911
+          ],
+          [
+            "M0859",
+            "M0863",
+            0.924
+          ],
+          [
+            "M0859",
+            "M0864",
+            0.925
+          ],
+          [
+            "M0859",
+            "M0865",
+            0.9
+          ],
+          [
+            "M0859",
+            "M0866",
+            0.937
+          ],
+          [
+            "M0859",
+            "M0867",
+            0.914
+          ],
+          [
+            "M0859",
+            "M0869",
+            0.903
+          ],
+          [
+            "M0859",
+            "M0872",
+            0.925
+          ],
+          [
+            "M0859",
+            "M0874",
+            0.914
+          ],
+          [
+            "M0860",
+            "M0861",
+            0.956
+          ],
+          [
+            "M0860",
+            "M0862",
+            0.922
+          ],
+          [
+            "M0860",
+            "M0863",
+            0.94
+          ],
+          [
+            "M0860",
+            "M0864",
+            0.939
+          ],
+          [
+            "M0860",
+            "M0865",
+            0.904
+          ],
+          [
+            "M0860",
+            "M0866",
+            0.944
+          ],
+          [
+            "M0860",
+            "M0867",
+            0.926
+          ],
+          [
+            "M0860",
+            "M0869",
+            0.918
+          ],
+          [
+            "M0860",
+            "M0872",
+            0.93
+          ],
+          [
+            "M0860",
+            "M0874",
+            0.93
+          ],
+          [
+            "M0861",
+            "M0862",
+            0.93
+          ],
+          [
+            "M0861",
+            "M0863",
+            0.952
+          ],
+          [
+            "M0861",
+            "M0864",
+            0.943
+          ],
+          [
+            "M0861",
+            "M0865",
+            0.923
+          ],
+          [
+            "M0861",
+            "M0866",
+            0.965
+          ]
+        ]
+      }
+    }
+  },
+  "schema": {
+    "designed_fields": [
+      "article_id",
+      "title",
+      "text",
+      "summary",
+      "language",
+      "outlet",
+      "publication_date",
+      "event_date",
+      "url",
+      "author",
+      "category",
+      "article_type",
+      "collection_method",
+      "collection_status",
+      "sampling_role",
+      "event_id"
+    ],
+    "missing_from_csv": [
+      "sampling_role"
+    ],
+    "extra_in_csv": []
+  },
+  "clusters": {
+    "n_clusters": 28,
+    "assignments_in_cluster_file": 789,
+    "unique_articles_in_cluster_file": 526,
+    "sum_total_articles_column": 789,
+    "ids_not_found_in_main": 0,
+    "articles_in_more_than_one_cluster": 179,
+    "clusters_per_article_distribution": {
+      "1": 347,
+      "2": 118,
+      "3": 45,
+      "4": 10,
+      "5": 5,
+      "6": 1
+    },
+    "extra_assignments_from_multi_membership": 263,
+    "main_csv_articles_with_event_id": 526,
+    "main_csv_event_id_assignments": 789,
+    "per_cluster": [
+      {
+        "event_id": "EVT_01",
+        "event_title": "Pakistani Astronaut Muhammad Zeeshan Ali Tiangong Space Station Mission",
+        "domain_category": "Science, technology, and AI",
+        "n_articles": 27,
+        "english": 11,
+        "urdu": 16,
+        "n_outlets": 4,
+        "date_min": "2026-11-25",
+        "date_max": "2026-11-30",
+        "date_span_days": 5,
+        "n_missing_dates": 5,
+        "members_in_other_clusters": 12
+      },
+      {
+        "event_id": "EVT_02",
+        "event_title": "Baloch Colony Karachi Multi-Storey Building Collapse & Rescue Operations",
+        "domain_category": "Crime and courts / Disaster",
+        "n_articles": 24,
+        "english": 8,
+        "urdu": 16,
+        "n_outlets": 4,
+        "date_min": "2026-11-27",
+        "date_max": "2026-11-30",
+        "date_span_days": 2,
+        "n_missing_dates": 7,
+        "members_in_other_clusters": 7
+      },
+      {
+        "event_id": "EVT_03",
+        "event_title": "Tripartite Makkah Joint Defence Pact Ratification & Security Architecture",
+        "domain_category": "Politics and government / Diplomacy",
+        "n_articles": 20,
+        "english": 14,
+        "urdu": 6,
+        "n_outlets": 3,
+        "date_min": "2026-11-26",
+        "date_max": "2026-11-30",
+        "date_span_days": 3,
+        "n_missing_dates": 1,
+        "members_in_other_clusters": 16
+      },
+      {
+        "event_id": "EVT_04",
+        "event_title": "Petroleum Price Revisions, Fuel Levy Adjustments & OGRA RLNG Tariff Notification",
+        "domain_category": "Business, finance, and markets",
+        "n_articles": 46,
+        "english": 12,
+        "urdu": 34,
+        "n_outlets": 4,
+        "date_min": "2026-07-16",
+        "date_max": "2026-11-30",
+        "date_span_days": 136,
+        "n_missing_dates": 17,
+        "members_in_other_clusters": 15
+      },
+      {
+        "event_id": "EVT_05",
+        "event_title": "CDA Sealing of Maulana Fazlur Rehman Islamabad Residence & IHC Legal Challenge",
+        "domain_category": "Politics and government / Courts",
+        "n_articles": 34,
+        "english": 11,
+        "urdu": 23,
+        "n_outlets": 4,
+        "date_min": "2020-06-27",
+        "date_max": "2026-11-30",
+        "date_span_days": 2347,
+        "n_missing_dates": 9,
+        "members_in_other_clusters": 16
+      },
+      {
+        "event_id": "EVT_06",
+        "event_title": "Lahore Toxic AQI Smog Emergency & Green Lockdown Anti-Pollution Clampdown",
+        "domain_category": "Environment, climate, and weather",
+        "n_articles": 4,
+        "english": 3,
+        "urdu": 1,
+        "n_outlets": 3,
+        "date_min": "2026-11-28",
+        "date_max": "2026-11-30",
+        "date_span_days": 1,
+        "n_missing_dates": 1,
+        "members_in_other_clusters": 0
+      },
+      {
+        "event_id": "EVT_07",
+        "event_title": "Economic Coordination Committee (ECC) Wheat Import Ceiling Increase to 2.5m Tonnes",
+        "domain_category": "Business, finance, and markets",
+        "n_articles": 23,
+        "english": 12,
+        "urdu": 11,
+        "n_outlets": 4,
+        "date_min": "2026-11-26",
+        "date_max": "2026-11-30",
+        "date_span_days": 4,
+        "n_missing_dates": 4,
+        "members_in_other_clusters": 9
+      },
+      {
+        "event_id": "EVT_08",
+        "event_title": "Domestic Gold Bullion Rate Collapse by Rs11,500 Per Tola Following Global Fluctuations",
+        "domain_category": "Business, finance, and markets",
+        "n_articles": 13,
+        "english": 4,
+        "urdu": 9,
+        "n_outlets": 4,
+        "date_min": "2026-11-25",
+        "date_max": "2026-11-30",
+        "date_span_days": 4,
+        "n_missing_dates": 4,
+        "members_in_other_clusters": 4
+      },
+      {
+        "event_id": "EVT_09",
+        "event_title": "Asia Cup Rising Stars: Pakistan Shaheens vs Sri Lanka A in Doha",
+        "domain_category": "Sports",
+        "n_articles": 14,
+        "english": 8,
+        "urdu": 6,
+        "n_outlets": 4,
+        "date_min": "2026-11-25",
+        "date_max": "2026-11-30",
+        "date_span_days": 4,
+        "n_missing_dates": 1,
+        "members_in_other_clusters": 5
+      },
+      {
+        "event_id": "EVT_10",
+        "event_title": "Asian Development Bank (ADB) Approves $468 Million Loans for KP & Punjab Water Management",
+        "domain_category": "Business, finance, and markets",
+        "n_articles": 16,
+        "english": 12,
+        "urdu": 4,
+        "n_outlets": 4,
+        "date_min": "2026-11-26",
+        "date_max": "2026-11-30",
+        "date_span_days": 3,
+        "n_missing_dates": 1,
+        "members_in_other_clusters": 11
+      },
+      {
+        "event_id": "EVT_11",
+        "event_title": "Pakistan Army Contingent Deployment to Saudi Arabia for Bilateral Security Coordination",
+        "domain_category": "Politics and government / Defence",
+        "n_articles": 43,
+        "english": 26,
+        "urdu": 17,
+        "n_outlets": 4,
+        "date_min": "2020-06-27",
+        "date_max": "2026-11-30",
+        "date_span_days": 2346,
+        "n_missing_dates": 5,
+        "members_in_other_clusters": 32
+      },
+      {
+        "event_id": "EVT_12",
+        "event_title": "Charsadda Student Bus Ambush & Counter-Terrorist Investigation",
+        "domain_category": "Crime and courts",
+        "n_articles": 25,
+        "english": 10,
+        "urdu": 15,
+        "n_outlets": 4,
+        "date_min": "2026-11-14",
+        "date_max": "2026-11-30",
+        "date_span_days": 15,
+        "n_missing_dates": 10,
+        "members_in_other_clusters": 14
+      },
+      {
+        "event_id": "EVT_13",
+        "event_title": "Afghanistan Kunar Middle School IED Explosion & Civilian Casualties",
+        "domain_category": "Crime and courts / International",
+        "n_articles": 17,
+        "english": 6,
+        "urdu": 11,
+        "n_outlets": 4,
+        "date_min": "2026-11-28",
+        "date_max": "2026-11-30",
+        "date_span_days": 2,
+        "n_missing_dates": 4,
+        "members_in_other_clusters": 6
+      },
+      {
+        "event_id": "EVT_14",
+        "event_title": "IHC Rejection of Imran Khan & Bushra Bibi £190m Al-Qadir Trust Live Streaming Request",
+        "domain_category": "Crime and courts",
+        "n_articles": 21,
+        "english": 8,
+        "urdu": 13,
+        "n_outlets": 4,
+        "date_min": "2020-06-27",
+        "date_max": "2026-11-30",
+        "date_span_days": 2346,
+        "n_missing_dates": 10,
+        "members_in_other_clusters": 10
+      },
+      {
+        "event_id": "EVT_15",
+        "event_title": "US Air Force Flagship Cloud One System Cybersecurity Breach Reports",
+        "domain_category": "Science, technology, and AI",
+        "n_articles": 17,
+        "english": 9,
+        "urdu": 8,
+        "n_outlets": 4,
+        "date_min": "2026-11-24",
+        "date_max": "2026-11-30",
+        "date_span_days": 5,
+        "n_missing_dates": 2,
+        "members_in_other_clusters": 8
+      },
+      {
+        "event_id": "EVT_16",
+        "event_title": "India Cultural Controversy & Ban on Pakistani Drama Series on Netflix",
+        "domain_category": "Entertainment, arts, and culture",
+        "n_articles": 10,
+        "english": 7,
+        "urdu": 3,
+        "n_outlets": 3,
+        "date_min": "2026-11-28",
+        "date_max": "2026-11-30",
+        "date_span_days": 2,
+        "n_missing_dates": 1,
+        "members_in_other_clusters": 0
+      },
+      {
+        "event_id": "EVT_17",
+        "event_title": "PIA Fleet Procurement Strategy: Historic 50+ Modern Aircraft Expansion",
+        "domain_category": "Business, finance, and markets",
+        "n_articles": 14,
+        "english": 13,
+        "urdu": 1,
+        "n_outlets": 3,
+        "date_min": "2026-09-30",
+        "date_max": "2026-11-30",
+        "date_span_days": 60,
+        "n_missing_dates": 0,
+        "members_in_other_clusters": 4
+      },
+      {
+        "event_id": "EVT_18",
+        "event_title": "IBSF Snooker World Cup Championship Final: Rana Irfan Wins Silver",
+        "domain_category": "Sports",
+        "n_articles": 14,
+        "english": 11,
+        "urdu": 3,
+        "n_outlets": 4,
+        "date_min": "2026-11-24",
+        "date_max": "2026-11-30",
+        "date_span_days": 5,
+        "n_missing_dates": 1,
+        "members_in_other_clusters": 4
+      },
+      {
+        "event_id": "EVT_19",
+        "event_title": "PTA Restoration of Submarine Cable SMW-5 Following Major Internet Slowdowns",
+        "domain_category": "Science, technology, and AI",
+        "n_articles": 36,
+        "english": 32,
+        "urdu": 4,
+        "n_outlets": 4,
+        "date_min": "2025-05-13",
+        "date_max": "2026-11-30",
+        "date_span_days": 565,
+        "n_missing_dates": 0,
+        "members_in_other_clusters": 10
+      },
+      {
+        "event_id": "EVT_20",
+        "event_title": "PM Shehbaz Sharif High-Level Bilateral Delegation Visit to Moscow, Russia",
+        "domain_category": "Politics and government / Diplomacy",
+        "n_articles": 75,
+        "english": 44,
+        "urdu": 31,
+        "n_outlets": 4,
+        "date_min": "2020-06-27",
+        "date_max": "2026-11-30",
+        "date_span_days": 2346,
+        "n_missing_dates": 13,
+        "members_in_other_clusters": 69
+      },
+      {
+        "event_id": "EVT_21",
+        "event_title": "PM Shehbaz Condemns Kuwait Drone Attack & Extends Support to Injured Pakistani Workers",
+        "domain_category": "Politics and government / Foreign Affairs",
+        "n_articles": 71,
+        "english": 39,
+        "urdu": 32,
+        "n_outlets": 4,
+        "date_min": "2020-06-27",
+        "date_max": "2026-11-30",
+        "date_span_days": 2346,
+        "n_missing_dates": 13,
+        "members_in_other_clusters": 68
+      },
+      {
+        "event_id": "EVT_22",
+        "event_title": "Security Forces Counter-Terrorism Operations in Bannu & Basima: Neutralization of Terrorists",
+        "domain_category": "Crime and courts / National Security",
+        "n_articles": 21,
+        "english": 11,
+        "urdu": 10,
+        "n_outlets": 4,
+        "date_min": "2026-11-27",
+        "date_max": "2026-11-30",
+        "date_span_days": 2,
+        "n_missing_dates": 5,
+        "members_in_other_clusters": 14
+      },
+      {
+        "event_id": "EVT_23",
+        "event_title": "Gaza Humanitarian Crisis: Israeli Airstrike Kills Doctors Without Borders (MSF) Personnel",
+        "domain_category": "Crime and courts / International",
+        "n_articles": 20,
+        "english": 12,
+        "urdu": 8,
+        "n_outlets": 4,
+        "date_min": "2025-10-16",
+        "date_max": "2026-11-30",
+        "date_span_days": 409,
+        "n_missing_dates": 3,
+        "members_in_other_clusters": 6
+      },
+      {
+        "event_id": "EVT_24",
+        "event_title": "Azad Jammu & Kashmir (AJK) Rawalakot Protests & Government Reconciliation Initiative",
+        "domain_category": "Politics and government",
+        "n_articles": 23,
+        "english": 2,
+        "urdu": 21,
+        "n_outlets": 3,
+        "date_min": "2026-10-06",
+        "date_max": "2026-11-30",
+        "date_span_days": 54,
+        "n_missing_dates": 9,
+        "members_in_other_clusters": 14
+      },
+      {
+        "event_id": "EVT_25",
+        "event_title": "OpenAI Counter-Claims & Legal Action Against Apple Over Trade Secrets & Tech Monopolies",
+        "domain_category": "Science, technology, and AI",
+        "n_articles": 44,
+        "english": 5,
+        "urdu": 39,
+        "n_outlets": 4,
+        "date_min": "2026-02-10",
+        "date_max": "2026-11-30",
+        "date_span_days": 293,
+        "n_missing_dates": 16,
+        "members_in_other_clusters": 25
+      },
+      {
+        "event_id": "EVT_26",
+        "event_title": "Maryam Nawaz Talagang Visit & Launch of Rural Healthcare and Infrastructure Projects",
+        "domain_category": "Health and education / Governance",
+        "n_articles": 19,
+        "english": 6,
+        "urdu": 13,
+        "n_outlets": 4,
+        "date_min": "2026-11-27",
+        "date_max": "2026-11-29",
+        "date_span_days": 2,
+        "n_missing_dates": 4,
+        "members_in_other_clusters": 9
+      },
+      {
+        "event_id": "EVT_27",
+        "event_title": "President Asif Ali Zardari & Interior Minister Mohsin Naqvi Review Law and Order",
+        "domain_category": "Politics and government",
+        "n_articles": 48,
+        "english": 23,
+        "urdu": 25,
+        "n_outlets": 4,
+        "date_min": "2024-10-16",
+        "date_max": "2026-11-30",
+        "date_span_days": 774,
+        "n_missing_dates": 9,
+        "members_in_other_clusters": 26
+      },
+      {
+        "event_id": "EVT_28",
+        "event_title": "Pakistan Railways Action Over Unauthorized Pet Dog Transport in Passenger Train",
+        "domain_category": "Crime and courts / Governance",
+        "n_articles": 50,
+        "english": 3,
+        "urdu": 47,
+        "n_outlets": 4,
+        "date_min": "2026-05-24",
+        "date_max": "2026-11-30",
+        "date_span_days": 189,
+        "n_missing_dates": 13,
+        "members_in_other_clusters": 28
+      }
+    ],
+    "domain_labels": {
+      "Business, finance, and markets": 5,
+      "Science, technology, and AI": 4,
+      "Politics and government / Diplomacy": 2,
+      "Sports": 2,
+      "Crime and courts": 2,
+      "Crime and courts / International": 2,
+      "Politics and government": 2,
+      "Crime and courts / Disaster": 1,
+      "Politics and government / Courts": 1,
+      "Environment, climate, and weather": 1,
+      "Politics and government / Defence": 1,
+      "Entertainment, arts, and culture": 1,
+      "Politics and government / Foreign Affairs": 1,
+      "Crime and courts / National Security": 1,
+      "Health and education / Governance": 1,
+      "Crime and courts / Governance": 1
+    },
+    "reproduction": {
+      "method": "re-ran the EVENT_SPECS keyword matching from refine_and_link_1000_events.py on data/main_1000_articles.csv",
+      "reproduced_assignments": 789,
+      "reproduced_unique_articles": 526,
+      "clusters_with_identical_membership": 28,
+      "report_claim_assignments": 787,
+      "report_claim_unique": 526
+    }
+  }
+}

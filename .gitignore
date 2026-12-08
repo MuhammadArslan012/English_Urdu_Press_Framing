@@ -30,3 +30,11 @@ embeddings/similarity/*
 # Secrets / Environment
 .env
 .env.*
+
+# Cleaning stage
+data/raw_html/
+data/interim/
+.pytest_cache/
+.cache/
+*.npy
+embeddings/
