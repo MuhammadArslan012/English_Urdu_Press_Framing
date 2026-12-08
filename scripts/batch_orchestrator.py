@@ -13,6 +13,13 @@ Executes balanced batched harvesting:
 import os
 import sys
 import logging
+from pathlib import Path
+
+# Moved to scripts/ in the cleaning phase: make `src` importable and keep the
+# original repo-root-relative paths (data/, logs/) working from any directory.
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+os.chdir(ROOT)
 from typing import Set
 import pandas as pd
 

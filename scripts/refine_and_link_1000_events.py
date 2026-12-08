@@ -6,9 +6,20 @@ Maps 1,000 articles (500 English, 500 Urdu; 250 Dawn, 250 Tribune, 250 Jang, 250
 across the 8 domains to rigorous cross-lingual event clusters.
 """
 
+import os
+import sys
+from pathlib import Path
+
 import pandas as pd
 import numpy as np
 import re
+
+# WARNING: running this script OVERWRITES data/main_1000_articles.csv and both batch
+# files (it rewrites their event_id column). It is kept only for provenance of the
+# original 28 keyword clusters; the cleaning stage reads its EVENT_SPECS via
+# src/cleaning/audit.py without executing it. Moved to scripts/ in the cleaning phase.
+ROOT = Path(__file__).resolve().parents[1]
+os.chdir(ROOT)
 from typing import List, Dict
 
 # Load the dataset
