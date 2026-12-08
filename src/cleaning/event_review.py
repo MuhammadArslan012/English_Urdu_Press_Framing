@@ -47,6 +47,12 @@ def anchors(row):
     return (ents - GENERIC_ENTITIES), set(numbers(row["text_clean"])), ents
 
 
+def _top(counter, n=None):
+    """Counter.most_common with ties broken by name, so outputs do not depend on set iteration order
+    (which changes between runs with Python's string-hash randomisation)."""
+    return sorted(counter.items(), key=lambda kv: (-kv[1], str(kv[0])))[:n]
+
+
 def _span(dates):
     d = pd.to_datetime(pd.Series(dates), errors="coerce").dropna()
     if d.empty:
@@ -142,8 +148,8 @@ def cluster_report(df, clusters, M):
             outlets=", ".join(sorted(g["outlet"].unique())), n_outlets=int(g["outlet"].nunique()),
             date_min=dmin, date_max=dmax, date_span_days=span,
             n_missing_dates=int(g["publication_date"].isna().sum()),
-            top_entities="; ".join(f"{e}({k})" for e, k in ent_c.most_common(6)),
-            top_shared_numbers="; ".join(f"{x}({k})" for x, k in num_c.most_common(6) if k >= 2),
+            top_entities="; ".join(f"{e}({k})" for e, k in _top(ent_c, 6)),
+            top_shared_numbers="; ".join(f"{x}({k})" for x, k in _top(num_c, 6) if k >= 2),
             mean_pairwise_cosine=None if mean_cos is None else round(mean_cos, 4),
             mean_pairwise_anchor_jaccard=None if mean_jac is None else round(mean_jac, 4),
             members_in_other_clusters=int(sum(multi[a] > 1 for a in mem)),
@@ -173,7 +179,7 @@ def describe(df, M, g):
     dmin, dmax, _ = _span(df.iloc[g]["publication_date"])
     span = dmin if dmin == dmax else f"{dmin} to {dmax}"
     cnt = Counter(a for i in g for a in M["spec"][i])
-    key = [a for a, k in cnt.most_common(5) if k >= 2]
+    key = [a for a, k in _top(cnt, 5) if k >= 2]
     return f"{df.iloc[rep]['title'].strip()} | {span} | anchors: {', '.join(key) if key else 'none shared'}", rep, key
 
 
@@ -214,7 +220,7 @@ def main():
         src = Counter(e for i in g for e in orig_of.get(df.iloc[i]["article_id"], []))
         events.append(dict(proposed_event_id=pe, proposed_event_description=desc, n_articles=len(g), english=en, urdu=ur,
                            outlets=", ".join(sorted(sub["outlet"].unique())), date_min=dmin, date_max=dmax,
-                           date_span_days=span, source_clusters="; ".join(f"{e}({n})" for e, n in src.most_common()),
+                           date_span_days=span, source_clusters="; ".join(f"{e}({n})" for e, n in _top(src)),
                            meets_balance_rule=en >= C.BALANCE_MIN_ENGLISH and ur >= C.BALANCE_MIN_URDU,
                            cross_lingual=en > 0 and ur > 0))
         for i in g:

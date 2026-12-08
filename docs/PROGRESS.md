@@ -54,3 +54,11 @@ below follows the existing code, EVALUATION_GUIDE.md and the four decisions reco
   tokenizer limited to Arabic letters + extended stopwords.
 - Findings recorded: 92.4% of in-window articles 24–30 Nov; Urdu-first lag mostly Dawn coverage (26–30 Nov only).
 - Next: Phase 5 tidy-up, then Phase 6 docs.
+
+### 2026-12-09: Phase 5 completed
+- `run_all.py`: `--offline` now also sets HF_HUB_OFFLINE / TRANSFORMERS_OFFLINE; `--notebook` rebuilds and executes
+  notebook 02. Full run `python -m src.cleaning.run_all --offline --notebook` passed (exit 0).
+- Found + fixed nondeterminism: tied counts in event_review (Counter.most_common over sets) changed anchor order between
+  runs, and the top-5 anchors feed the proposed `confirmed_same_event` status. Ties now broken by name (`_top`); same for
+  keyword plot. Verified byte-identical outputs under PYTHONHASHSEED=1 and 2. Headline numbers unchanged.
+- pytest: 48 passed. Next: Phase 6 docs.

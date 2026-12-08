@@ -316,7 +316,7 @@ fig, axes = plt.subplots(1, 4, figsize=(14, 4.2))
 for ax, o in zip(axes, OUTLETS):
     g = clean[clean.outlet == o]; lang = g.language.iloc[0]
     df_ = Counter(w for t in g.text_clean for w in set(tok(t, lang)))   # document frequency
-    top = pd.Series(df_).sort_values(ascending=False).head(15)[::-1]
+    top = pd.Series(df_).sort_index().sort_values(ascending=False, kind="stable").head(15)[::-1]  # ties by word
     ax.barh(top.index, top.values / len(g), color=OC[o], edgecolor="white", linewidth=1); ax.grid(axis="y", visible=False)
     ax.set_title(o, fontsize=10); ax.set_xlabel("share of articles")
 fig.suptitle("Most widespread content words per outlet (document frequency, stopwords removed)", fontweight="bold")

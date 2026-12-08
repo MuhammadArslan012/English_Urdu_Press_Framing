@@ -82,3 +82,9 @@ def test_balance_report_categories():
     r = ER.balance_report(ev)
     assert r["counts"] == {"meets rule": 1, "cross-lingual, one side short": 1, "English only": 1, "Urdu only": 1}
     assert "PE_001" in r["markdown"]
+
+
+def test_top_breaks_ties_by_name():
+    from collections import Counter
+    assert ER._top(Counter({"b": 2, "a": 2, "c": 3})) == [("c", 3), ("a", 2), ("b", 2)]
+    assert ER._top(Counter({"b": 1, "a": 1}), 1) == [("a", 1)]
