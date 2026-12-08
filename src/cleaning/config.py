@@ -55,8 +55,9 @@ CHAR_NGRAM_RANGE = (3, 5)
 
 # ── Cross-language translation flags (Tribune <-> Daily Express) ─────────────
 TRANSLATION_MAX_DAY_GAP = 1         # publication dates at most this many days apart
-TRANSLATION_MIN_SHARED_NUMBERS = 2  # distinct shared numbers (>= 2 digits)
-TRANSLATION_MIN_SCORE = 0.5         # combined score threshold (see dedup.py)
+TRANSLATION_MIN_SHARED_NUMBERS = 2  # distinct shared numbers (>= 2 digits, years excluded)
+TRANSLATION_MIN_COSINE = 0.88       # multilingual-e5 cosine (calibrated on the score distribution; see report)
+TRANSLATION_MIN_ENTITY_JACCARD = 0.5  # used only when neither article contains 2+ numbers
 
 # ── Urdu normalisation ────────────────────────────────────────────────────────
 URDU_STRIP_DIACRITICS = True
@@ -67,15 +68,28 @@ REFETCH_MAX_RETRIES = 3
 REFETCH_BACKOFF = 2.0
 REFETCH_TIMEOUT = 20
 REFETCH_MAX_CONSECUTIVE_FAILURES = 8  # stop an outlet after this many failures in a row
-REFETCH_SAMPLE_PER_ENGLISH_OUTLET = 25  # Dawn/Tribune broken-body check sample size
+REFETCH_SAMPLE_PER_ENGLISH_OUTLET = 10  # Dawn/Tribune validation sample (plus all "clearly broken")
+EXPRESS_VALIDATION_SAMPLE = 30      # unflagged Express articles re-fetched to validate the snippet detector
+TRUNCATION_RATIO = 1.25             # refetched body >= ratio * stored words ...
+TRUNCATION_MIN_EXTRA_WORDS = 25     # ... and at least this many extra words => stored text was truncated
+TITLE_MATCH_MIN = 0.85              # difflib ratio between normalised stored and refetched titles
+DATE_CONSISTENCY_MAX_DAYS = 1       # date candidates / stored date must agree within this many days
+REFETCH_MIN_BODY_WORDS = 20         # a refetched body shorter than this is treated as extraction failure
+COLLECTION_END_DATE = "2026-11-30"  # last collection day; a recovered date after this is inconsistent
 
 # ── Event review (topic-vs-event rules) ───────────────────────────────────────
 TOPIC_MAX_DATE_SPAN_DAYS = 3        # a single occurrence rarely spans more
 TOPIC_MAX_ARTICLES = 20             # more members than this suggests a topic
 TOPIC_MIN_MEAN_ENTITY_JACCARD = 0.10
 TOPIC_MAX_MULTI_CLUSTER_SHARE = 0.40
-SUBEVENT_MAX_DAY_GAP = 2
-SUBEVENT_MIN_SHARED_ANCHORS = 2     # specific anchors (entities/numbers) shared
+TOPIC_MIN_MEAN_COSINE = 0.85        # mean pairwise e5 cosine below this suggests a topic
+SUBEVENT_MAX_DAY_GAP = 2            # two reports of one occurrence are at most this many days apart
+SUBEVENT_MIN_SHARED_ANCHORS = 2     # specific anchors (non-generic entities + numbers) shared
+SUBEVENT_MIN_COSINE = 0.84          # e5 cosine needed together with >= SUBEVENT_MIN_SHARED_ANCHORS
+SUBEVENT_STRONG_COSINE = 0.88       # e5 cosine that suffices with only 1 shared specific anchor
+SUBEVENT_LINK_THRESHOLD = 0.5       # average-linkage: merge groups whose mean link >= this
+CONFIRM_MIN_COSINE = 0.88           # member->event: proposed 'confirmed_same_event' needs this cosine ...
+CONFIRM_MIN_ANCHORS = 2             # ... and this many specific anchors shared with the event core
 BALANCE_MIN_ENGLISH = 2
 BALANCE_MIN_URDU = 2
 PAIR_SAMPLE_SIZE = 150
