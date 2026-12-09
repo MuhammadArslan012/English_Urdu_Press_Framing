@@ -71,3 +71,13 @@ below follows the existing code, EVALUATION_GUIDE.md and the four decisions reco
   `compute_agreement.py --merges` (applies agreed merges before the balance rule; follows chains).
 - pytest: 51 passed. Notebook re-executed. Next: Phase 6 docs.
 - Note: `docs/collection_and_eda_guide.md` appeared at 00:42, not written by this session; left untouched, not committed.
+
+### 2026-12-09: Phase 6 completed
+- `review_priority` column in the review sheet (1 = proposal can still meet the balance rule: 288 rows / 37 events; 2 = 227).
+- Docs: `outputs/event_annotation_guidelines.md` (new, step by step with real examples), `outputs/data_cleaning_report.md`
+  (§7 event verification, §8 translation flags, limitations, thresholds filled), `README.md` (rewritten, now UTF-8; was
+  UTF-16), `CHANGELOG.md` (corrected: it listed files that did not exist yet), `EVALUATION_GUIDE.md` (all PENDING filled),
+  `outputs/data_dictionary.md` regenerated.
+- pytest: 52 passed. Original CSVs unchanged.
+- **Next (human work):** event review + pair labelling per `outputs/event_annotation_guidelines.md`, then
+  `python -m src.cleaning.compute_agreement ...`.

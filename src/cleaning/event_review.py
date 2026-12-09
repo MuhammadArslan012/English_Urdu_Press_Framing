@@ -259,6 +259,8 @@ def main():
     save_csv(blind_pairs(pairs), C.CLEAN_DIR / "event_pair_sample_blind.csv")
     merges = merge_suggestions(df, M, ev_df, {e: [i for i, x in member_event.items() if x == e] for e in ev_df["proposed_event_id"]}, keys)
     save_csv(merges, C.CLEAN_DIR / "proposed_event_merges.csv")
+    sheet_df = add_review_priority(sheet_df, merges)
+    save_csv(sheet_df, C.CLEAN_DIR / "event_review_sheet.csv")
     balance = balance_report(ev_df)
     (C.OUTPUTS_DIR / "event_balance_report.md").write_text(balance["markdown"], encoding="utf-8")
 
@@ -287,6 +289,8 @@ def main():
         "cluster_members_not_placed": len(cand) - len(member_event),
         "review_sheet_rows": len(sheet_df),
         "review_status_counts": sheet_df["proposed_status"].value_counts().to_dict(),
+        "review_priority_rows": sheet_df["review_priority"].value_counts().sort_index().to_dict(),
+        "review_priority_1_events": int(sheet_df.loc[sheet_df["review_priority"] == 1, "proposed_event_id"].nunique()),
         "pair_sample_total": len(pairs),
         "pair_sample": pairs.groupby(["stratum", "proposed_label"]).size().reset_index(name="n").to_dict("records"),
         "sampling_role": full["sampling_role"].value_counts(dropna=False).to_dict(),
@@ -318,6 +322,21 @@ def cosine_distribution(df, M, member_event):
     q = [0.05, 0.25, 0.5, 0.75, 0.95, 0.99]
     return {"all_en_ur_pairs": {str(k): round(float(v), 4) for k, v in zip(q, np.quantile(C_, q))},
             "same_proposed_event_en_ur": {str(k): round(float(v), 4) for k, v in zip(q, np.quantile(same, q))} if same else {}}
+
+
+def add_review_priority(sheet, merges):
+    """review_priority 1 = the row's proposed event can still meet the balance rule: its sheet rows (any proposed
+    status) include >= BALANCE_MIN_ENGLISH English and >= BALANCE_MIN_URDU Urdu articles, or it is in a merge
+    suggestion. 2 = it cannot become a verified event whatever the labels, so label these last."""
+    cnt = sheet.groupby("proposed_event_id")["language"].value_counts().unstack(fill_value=0)
+    en = cnt["English"] if "English" in cnt else 0
+    ur = cnt["Urdu"] if "Urdu" in cnt else 0
+    ok = set(cnt.index[(en >= C.BALANCE_MIN_ENGLISH) & (ur >= C.BALANCE_MIN_URDU)])
+    ok |= set(merges["proposed_event_id"]) | set(merges["merge_into"])
+    out = sheet.copy()
+    out.insert(out.columns.get_loc("proposed_status") + 1, "review_priority",
+               out["proposed_event_id"].isin(ok).map({True: 1, False: 2}))
+    return out
 
 
 MERGE_COLUMNS = ["proposed_event_id", "merge_into", "english_a", "urdu_a", "english_b", "urdu_b", "merged_meets_balance_rule",

@@ -101,3 +101,12 @@ def test_merge_suggestions_need_language_complement_and_entity_evidence():
     # PE_002 shares an entity -> suggested; PE_003 shares only one number -> not; PE_002/PE_003 both Urdu -> not
     assert out[["proposed_event_id", "merge_into"]].values.tolist() == [["PE_002", "PE_001"]]
     assert bool(out["merged_meets_balance_rule"].iloc[0])
+
+
+def test_review_priority_marks_events_that_can_meet_balance_rule():
+    sheet = pd.DataFrame(dict(proposed_event_id=["PE_001"] * 4 + ["PE_002"] * 2 + ["PE_003"] * 2,
+                              language=["English", "English", "Urdu", "Urdu", "English", "English", "Urdu", "Urdu"],
+                              proposed_status="uncertain_needs_review"))
+    merges = pd.DataFrame(dict(proposed_event_id=["PE_003"], merge_into=["PE_009"]))
+    out = ER.add_review_priority(sheet, merges)
+    assert out.groupby("proposed_event_id")["review_priority"].first().to_dict() == {"PE_001": 1, "PE_002": 2, "PE_003": 1}

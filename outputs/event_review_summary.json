@@ -36,6 +36,11 @@
     "different_events": 181,
     "confirmed_same_event": 151
   },
+  "review_priority_rows": {
+    "1": 288,
+    "2": 227
+  },
+  "review_priority_1_events": 37,
   "pair_sample_total": 150,
   "pair_sample": [
     {
