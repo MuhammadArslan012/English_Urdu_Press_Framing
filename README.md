@@ -55,7 +55,6 @@ outputs/
   audit_before.* / audit_after.*    automated audits
   cleaning_examples.md              before/after examples per outlet
   figures/                          EDA figures (PNG)
-docs/PROGRESS.md                    running log of the cleaning-stage work (read first when resuming)
 tests/                              pytest unit tests
 embeddings/                         e5 vectors (e5/) and model weights (models/), gitignored
 ```

@@ -27,7 +27,6 @@
   script detection, non-article rules, dedup, cross-lingual anchors, calibration, pair sampling, merges,
   agreement/verification logic).
 - `requirements.txt` with pinned versions (CPU-only torch 2.15.0, sentence-transformers 6.3.0, transformers 5.27.0).
-- `docs/PROGRESS.md`: running log of this stage.
 - `EVALUATION_GUIDE.md`: one-page map of the project for the evaluations.
 
 ### Changed

@@ -66,7 +66,7 @@ event verification for human review. No new bulk scraping was done; the original
 | P8 | Inconsistent labels | 34 distinct `category` values (sections such as Pakistan/World/قومی, not domains); 16 cluster domain labels | Fixed taxonomy (§5.6) |
 | P9 | Mixed scripts | 5 articles outside the script thresholds: Arabic tweets embedded in Tribune M0131, M0146, M0148, M0245; an English tweet in Express M0442 | Flagged `mixed_script`, kept |
 | P10 | Out-of-window articles | 54 (above), mostly Tribune sitemap archive items | Flagged `in_window = False`, kept |
-| P11 | Report inconsistency | `main_collection_report.md` says 787 assignments; the cluster file and a re-run give 789 | Documented |
+| P11 | Report inconsistency | The original collection report (`outputs/main_collection_report.md`, since removed from the repo; it remains in git history at commit 1af0bc4) said 787 assignments and a "strictly filtered" date window; the cluster file and a re-run give 789, and 54 articles are outside the window | Documented |
 | P12 | Dawn `summary` = full body | Dawn summary near-identical to text in 235 of 250 rows | `summary` = first paragraph of `text_clean` (`summary_source`) |
 
 ## 4. Collection fixes (Phase 1, `src/cleaning/refetch.py`)

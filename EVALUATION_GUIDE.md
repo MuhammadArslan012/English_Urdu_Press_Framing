@@ -282,7 +282,6 @@ human labels, the frame codebook, and 2–3 worked examples of the same event in
 | `outputs/event_annotation_guidelines.md` | how to judge "same event", with real examples, step by step |
 | `outputs/event_balance_report.md` | which proposals meet / can meet the ≥ 2 EN, ≥ 2 UR rule |
 | `outputs/refetch_summary.json` | re-fetch results per outlet |
-| `outputs/main_collection_report.md` | original collection report (contains the 787 vs 789 typo) |
 | `README.md`, `CHANGELOG.md` | how to run; what changed in this phase |
 
 ### 5.3 Notebooks and figures
