@@ -45,6 +45,7 @@ scripts/
   build_eda_notebook.py             generates notebooks/02_eda_cleaned.ipynb (+ eda_interpretations.md)
 notebooks/
   01_eda_initial.ipynb              EDA of the raw collection
+  01b_eda_initial_fixed.ipynb       teammates' revised version of 01 (cleaner code, rewritten explanations)
   02_eda_cleaned.ipynb              EDA of the cleaned corpus
 outputs/
   data_cleaning_report.md           main report of this stage
