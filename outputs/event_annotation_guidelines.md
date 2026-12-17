@@ -9,7 +9,7 @@ or LibreOffice / Google Sheets), and `data/cleaned/articles_clean_v2.csv` open i
 **When saving in Excel choose "CSV UTF-8 (Comma delimited)"**; plain "CSV" destroys the Urdu text (it becomes `???`).
 Do not change, add or delete rows, and do not rename columns.
 
-**Time:** about 1 minute per row or pair once you are used to it. Priority-1 rows (288) + pairs (150) ≈ 7–8 hours each.
+**Time:** about 1 minute per row or pair once you are used to it. Priority-1 rows (300) + pairs (150) ≈ 7–8 hours each.
 
 ---
 
@@ -39,14 +39,14 @@ If after reading the article you still cannot decide → `uncertain_needs_review
 
 | Proposed event | Article | Your label | Why |
 |---|---|---|---|
-| PE_011 Afghan school blast (28 Nov) | M0006 (EN) "Afghanistan school blast kills 7 students, injures up to 99" | `confirmed_same_event` | the occurrence itself |
-| PE_011 | M0267 (UR) "افغانستان: اسکول کے قریب دھماکا، 7 طلبہ جاں بحق، 97 افراد زخمی" | `confirmed_same_event` | same blast, same figures, Urdu report |
-| PE_011 | M0107 (EN) "2 children killed, man injured in Bannu blast targeting police vehicle" | `different_events` | another blast, other place (Bannu, Pakistan) |
-| PE_010 Karachi Baloch Colony building collapse | M0198 (EN) "FIR over Karachi building collapse omits government officials…" | `confirmed_same_event` | direct consequence of this collapse |
-| PE_010 | M0645 (EN) "JI blames PPP govt for Karachi's illegal construction boom" | read it: `confirmed_same_event` if the collapse is the main subject; `different_events` if it is a general attack on construction policy | reaction vs. general topic |
-| PE_008 wheat import ceiling raised (ECC, 26–28 Nov) | M0868 (UR) "محکمہ خوراک سندھ نے آٹے کی قیمت مقرر کرنے کا نوٹیفکیشن جاری کردیا" | `different_events` | same topic (wheat/flour), different decision by a different body |
-| PE_008 | M0052 (EN) "Makers step up rollout of electric bikes" | `different_events` | unrelated; similar economic vocabulary only |
-| PE_028 Rana Irfan wins IBSF World Cup (snooker) | M0442 (UR) "پاکستانی خلا باز ذیشان علی کے تاریخی خلائی مشن پر عوام خوشی سے سرشار" | `different_events` | about the astronaut, not snooker |
+| PE_010 Afghan school blast (28 Nov) | M0006 (EN) "Afghanistan school blast kills 7 students, injures up to 99" | `confirmed_same_event` | the occurrence itself |
+| PE_010 | M0267 (UR) "افغانستان: اسکول کے قریب دھماکا، 7 طلبہ جاں بحق، 97 افراد زخمی" | `confirmed_same_event` | same blast, same figures, Urdu report |
+| PE_010 | M0107 (EN) "2 children killed, man injured in Bannu blast targeting police vehicle" | `different_events` | another blast, other place (Bannu, Pakistan) |
+| PE_009 Karachi Baloch Colony building collapse | M0198 (EN) "FIR over Karachi building collapse omits government officials…" | `confirmed_same_event` | direct consequence of this collapse |
+| PE_009 | M0645 (EN) "JI blames PPP govt for Karachi's illegal construction boom" | read it: `confirmed_same_event` if the collapse is the main subject; `different_events` if it is a general attack on construction policy | reaction vs. general topic |
+| PE_007 wheat import ceiling raised (ECC, 26–28 Nov) | M0868 (UR) "محکمہ خوراک سندھ نے آٹے کی قیمت مقرر کرنے کا نوٹیفکیشن جاری کردیا" | `different_events` | same topic (wheat/flour), different decision by a different body |
+| PE_007 | M0052 (EN) "Makers step up rollout of electric bikes" | `different_events` | unrelated; similar economic vocabulary only |
+| PE_020 IBSF snooker World Cup, Pakistan's run (24–26 Nov) | M0978 (UR) "پاکستان کے رانا عرفان نے اسنوکر ورلڈکپ کا فائنل جیت لیا" | team decision, see §5 | the *final*, while other members report the quarter-finals: is the event the tournament or the final? |
 | PE_003 Fazl's Islamabad residence sealed (28 Nov) | M0602 (EN) "Fazl taken to hospital after govt denies 'detention' claims" (30 Nov) | team decision, see §5 | a linked but separate development |
 
 ## 3. The files
@@ -55,7 +55,7 @@ If after reading the article you still cannot decide → `uncertain_needs_review
 |---|---|---|
 | `data/cleaned/event_pair_sample_blind.csv` | 150 English–Urdu article pairs. No proposal shown. | each annotator, own copy |
 | `data/cleaned/event_review_sheet.csv` | 515 rows: one per (proposed event, article). | each annotator, own copy |
-| `data/cleaned/proposed_event_merges.csv` | 10 suggested merges of proposals that look like one story split by language | the team together |
+| `data/cleaned/proposed_event_merges.csv` | 11 suggested merges of proposals that look like one story split by language | the team together |
 | `data/cleaned/proposed_events.csv` | one row per proposed event (read only) | nobody |
 | `outputs/event_balance_report.md` | which proposals can meet the balance rule (read only) | nobody |
 
@@ -84,7 +84,7 @@ the machine's proposals cannot influence you. Do not discuss pairs with the othe
 
 **Step 3: label the review sheet, alone (≈ 5 h for priority 1).**
 1. Hide the column `proposed_status` (right-click → Hide) so the guess does not anchor you.
-2. Sort by `review_priority`, then `proposed_event_id`. Label **all priority-1 rows** (288). Priority-2 rows (227)
+2. Sort by `review_priority`, then `proposed_event_id`. Label **all priority-1 rows** (300). Priority-2 rows (215)
    belong to proposals that cannot meet the balance rule whatever you decide; label them if time allows.
 3. For each `proposed_event_id`, first read the 2–3 articles with the highest `mean_cosine_to_event` to fix in your
    mind *which occurrence* the event is. Write it in one line in `notes` of the first row (e.g. "Baloch Colony
@@ -108,7 +108,7 @@ where the definitions in §1 were read differently, write the clarification into
 
 **Step 6: decide merges together (≈ 20 min).** Open `proposed_event_merges.csv`. Each row says that
 `proposed_event_id` may be the same story as `merge_into` (e.g. PE_044, three Urdu reports of the Karachi collapse,
-into PE_010, the English reports). Read both descriptions and a few articles; set `decision` to `merge` or
+into PE_009, the English reports). Read both descriptions and a few articles; set `decision` to `merge` or
 `keep_separate`. Leave no row empty.
 
 **Step 7: final run.**
@@ -133,11 +133,20 @@ with the outputs, so the result can be reproduced.
   labelling*, whether the event is "the sealing of the residence" (then hospital and court items are
   `different_events`) or "the government action against Fazl, 27–30 Nov" (then they are the same). Write the decision
   here. Default if you have not decided: the narrower occurrence.
-- **Political statements** (PE_004 new-provinces referendum debate, PE_015 PM speeches). A debate carried out through
+- **Political statements** (PE_004 new-provinces referendum debate, PE_016 PM speeches). A debate carried out through
   many separate statements over several days is a topic. The event is one statement, meeting or press conference;
   other people's statements on the same issue are `different_events`.
+- **Tournaments with several stages** (PE_020: Pakistan's players reaching the knockouts (24 Nov) and the
+  quarter-finals (25 Nov), and Rana Irfan winning the final (26 Nov) of the IBSF snooker World Cup; the semi-finals
+  are a separate proposal, PE_041). Decide *as a team* whether the event is the whole
+  tournament run or only the final, and write it here. Default: the whole run of one tournament counts as one event;
+  a *different* tournament is a different event.
 - **Dates.** Dawn print-edition items ("Newspaper") are dated the morning after the event, and Jang dates were
   recovered from the page. A one-day difference is normal and is not a reason for `different_events`.
 - **Wire copies and translations.** If two outlets carry nearly the same text, they are still the same event (label
   normally). Possible Tribune ↔ Daily Express translations are listed in `data/cleaned/translation_candidates.csv`.
 - **Unclear headline, clear body.** Always judge from the body text, not the headline alone.
+- **Multi-story columns.** Dawn "DATA POINTS" (M0592) and "COMPANY NEWS" (M0597) bundle several unrelated items in one
+  row. Label `confirmed_same_event` only if the item about this event is the column's main subject.
+- **Event-date candidates.** `event_date_candidate` in the article table is an automatic guess (68% right on a full
+  check). Use it as a hint only.

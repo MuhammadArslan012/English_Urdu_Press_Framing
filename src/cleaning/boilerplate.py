@@ -10,6 +10,7 @@ Paragraphs are separated by a blank line ("\n\n") throughout.
 """
 
 import re
+import unicodedata
 from collections import Counter
 
 _WS = re.compile(r"\s+")
@@ -43,8 +44,28 @@ GENERIC_LINE_RULES = [
 GENERIC_MAX_WORDS = 30  # a line longer than this is never removed by a generic rule
 
 
-def generic_rules(text):
+# Embedded tweets: keep the quoted tweet text, drop the link and the signature line.
+INLINE_RULES = [
+    ("tweet_signature", re.compile(r"[—–-]\s*[^\n—–]{0,80}\(@\w+\)\s*"
+                                   r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+                                   r"\s+\d{1,2},\s+\d{4}")),
+    ("inline_tweet_link", re.compile(r"\bpic\.twitter\.com/\S+")),
+    ("inline_url", re.compile(r"https?://\S+")),
+]
+
+
+def inline_rules(text):
     hits = Counter()
+    for name, rx in INLINE_RULES:
+        text, n = rx.subn(" ", text)
+        if n:
+            hits[name] += n
+    text = "\n\n".join(re.sub(r"[ \t]{2,}", " ", p).strip() for p in re.split(r"\n+", text))
+    return text, hits
+
+
+def generic_rules(text):
+    text, hits = inline_rules(text)
     keep = []
     for p in split_paras(text):
         rule = None
@@ -205,11 +226,49 @@ def express(text):
 OUTLET_RULES = {"Dawn": dawn, "The Express Tribune": tribune, "Daily Express": express}
 
 
-def clean_boilerplate(text, outlet, source="stored"):
-    """Apply outlet rules then generic rules. `source` is 'stored' or 'refetched'."""
+# Old Tribune archive pages (2020-2024) put a header in the body: a bare date, "N min read", "PHOTO: ...".
+TRIBUNE_ARCHIVE_HEADER = re.compile(
+    r"^((January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}"
+    r"|\d+ min read|(PHOTO|DESIGN|ILLUSTRATION|FILE PHOTO)\s*:.{0,60})$", re.I)
+
+
+def _key(s):
+    return re.sub(r"\W+", "", unicodedata.normalize("NFKC", s or "")).lower()
+
+
+def drop_title_repeat(text, title):
+    """Remove the first paragraph when it repeats the headline exactly (punctuation/spacing ignored).
+    The Express Tribune extractor scraped the headline into the body for 249 of 250 articles."""
+    ps = split_paras(text)
+    if title and ps and _key(ps[0]) and _key(ps[0]) == _key(title):
+        return join_paras(ps[1:]), Counter({"title_repeated_in_body": 1})
+    return text, Counter()
+
+
+def tribune_archive_header(text, max_lead=6):
+    hits = Counter()
+    ps = split_paras(text)
+    keep = []
+    for i, p in enumerate(ps):
+        if i < max_lead and TRIBUNE_ARCHIVE_HEADER.match(p):
+            hits["tribune_archive_header_line"] += 1
+        else:
+            keep.append(p)
+    return join_paras(keep), hits
+
+
+def clean_boilerplate(text, outlet, source="stored", title=None):
+    """Apply outlet rules then generic rules. `source` is 'stored' or 'refetched'.
+    With `title`, a first paragraph that only repeats the headline is removed too."""
     if outlet == "Jang":
         text, hits = (jang_refetched if source == "refetched" else jang_stored)(text)
     else:
         text, hits = OUTLET_RULES.get(outlet, express)(text)
+    if outlet == "The Express Tribune":
+        text, h = tribune_archive_header(text)
+        hits += h
+    if title:
+        text, h = drop_title_repeat(text, title)
+        hits += h
     text, h2 = generic_rules(text)
     return text, hits + h2

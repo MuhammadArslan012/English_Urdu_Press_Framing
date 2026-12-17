@@ -104,6 +104,12 @@ save = lambda fig, name: fig.savefig(FIG / f"{name}.png", dpi=150, bbox_inches="
 print(len(full), "rows;", len(clean), "included;", len(rej), "rejection records")
 """)
 
+md("""
+# Part A · Can we trust the data?
+
+Sections 1–11 check what cleaning changed and whether the cleaned corpus is fit for comparison.
+""")
+
 md("## 1. Before / after cleaning")
 code(r"""
 orig["w"] = orig.text.str.split().str.len()
@@ -341,6 +347,150 @@ display(rej.groupby(["outlet", "rejection_reason"]).size().unstack(fill_value=0)
 display(pd.DataFrame(refetch["per_outlet"]).set_index("outlet"))
 """)
 interp("funnel")
+
+# ─────────────────────────────────────────────────────────────────────────────
+md("""
+# Part B · Towards the research question
+
+Part A checked that the data can be trusted. Part B asks what the clean data already says about
+**English vs Urdu coverage**, as preparation for frame analysis. Everything here is descriptive and based on
+**proposed** events (pending the team's review), so it is a first look, not a finding.
+""")
+
+md("## 12. What each language covers: domain shares (%)")
+code(r"""
+known = clean[clean.domain_category != "Unassigned"]
+share = (pd.crosstab(known.domain_category, known.language, normalize="columns") * 100).round(1)
+share = share.loc[share.mean(axis=1).sort_values().index]
+fig, ax = plt.subplots(figsize=(8, 4.5)); y = np.arange(len(share)); h = 0.38
+ax.barh(y + h / 2, share["English"], h, color=LC["English"], label="English", edgecolor="white", linewidth=1)
+ax.barh(y - h / 2, share["Urdu"], h, color=LC["Urdu"], label="Urdu", edgecolor="white", linewidth=1)
+ax.set_yticks(y); ax.set_yticklabels(share.index); ax.grid(axis="y", visible=False)
+ax.set_xlabel("% of the language's articles with an assigned domain"); ax.legend(frameon=False, loc="lower right")
+ax.set_title("Domain mix as a share of each language (Unassigned excluded)")
+save(fig, "13_domain_share_by_language"); plt.show()
+share["Urdu_minus_English_pp"] = (share.Urdu - share.English).round(1); display(share.iloc[::-1])
+print("Unassigned excluded:", clean.domain_category.eq("Unassigned").groupby(clean.language).sum().to_dict())
+""")
+interp("domain_share")
+
+md("## 13. Who wrote it: news agency, desk, or named reporter")
+code(r"""
+WIRE = re.compile(r"\b(afp|reuters|ap|app|agencies|agency|anadolu|xinhua|bloomberg|associated press|irna|nni|inp|online)\b", re.I)
+DESK = re.compile(r"(desk|correspondent|staff reporter|our staff|dawn report|dawn sport|from the newspaper|newspaper|"
+                  r"ڈیسک|اسٹاف رپورٹر|بزنس رپورٹر|نمائندہ|مانیٹرنگ)", re.I)
+OPIN = re.compile(r"\beditorial\b|اداریہ", re.I)
+def source_type(a):
+    if not isinstance(a, str) or not a.strip(): return "no byline"
+    a = a.replace("​", "").strip()
+    if OPIN.search(a): return "editorial"
+    if WIRE.search(a): return "news agency"
+    if DESK.search(a): return "desk / staff (unnamed)"
+    return "named reporter"
+clean["source_type"] = clean.author.map(source_type)
+ORDER = ["news agency", "desk / staff (unnamed)", "named reporter", "editorial", "no byline"]
+st = pd.crosstab(clean.outlet, clean.source_type, normalize="index").reindex(index=OUTLETS, columns=ORDER, fill_value=0) * 100
+SC = dict(zip(ORDER, ["#257de0", "#f47230", "#00b894", "#6a4ce2", "#bdbdbd"]))
+fig, ax = plt.subplots(figsize=(9, 3.4)); left = np.zeros(len(st))
+for c in ORDER:
+    ax.barh(st.index[::-1], st[c].values[::-1], left=left[::-1], color=SC[c], label=c, edgecolor="white", linewidth=2)
+    left = left + st[c].values
+ax.set_xlim(0, 100); ax.set_xlabel("% of the outlet's articles"); ax.grid(axis="y", visible=False)
+ax.legend(frameon=False, ncol=5, loc="upper center", bbox_to_anchor=(0.5, -0.22), fontsize=8)
+ax.set_title("Byline type per outlet"); save(fig, "14_byline_type"); plt.show()
+display(pd.crosstab(clean.outlet, clean.source_type).reindex(index=OUTLETS, columns=ORDER, fill_value=0))
+""")
+interp("bylines")
+
+md("## 14. The same event in both languages: how much space does each side give it?")
+code(r"""
+bal = events[events.meets_balance_rule == "True"].copy()
+mem = sheet[(sheet.proposed_status != "different_events") & sheet.proposed_event_id.isin(bal.proposed_event_id)]
+mem = mem.merge(clean[["article_id", "word_count"]], on="article_id")
+per = mem.groupby(["proposed_event_id", "language"]).word_count.median().unstack()
+per = per.dropna().sort_values("English")
+labels = {r.proposed_event_id: r.proposed_event_description.split(" | ")[0][:55] for r in bal.itertuples()}
+fig, ax = plt.subplots(figsize=(9, 0.42 * len(per) + 1.2))
+yy = np.arange(len(per))
+ax.hlines(yy, per.min(axis=1), per.max(axis=1), color="#cccccc", lw=2)
+ax.plot(per.English, yy, "o", color=LC["English"], ms=8, label="English (median words)")
+ax.plot(per.Urdu, yy, "o", color=LC["Urdu"], ms=8, label="Urdu (median words)")
+ax.set_yticks(yy); ax.set_yticklabels([f"{i}  {labels[i]}" for i in per.index], fontsize=8)
+ax.set_xlabel("median words per article"); ax.grid(axis="y", visible=False); ax.legend(frameon=False, loc="lower right")
+ax.set_title("Balanced proposed events: English vs Urdu article length"); save(fig, "15_same_event_length"); plt.show()
+per["ratio_EN_to_UR"] = (per.English / per.Urdu).round(2); display(per)
+print("events where English articles are longer:", int((per.English > per.Urdu).sum()), "of", len(per),
+      "| median EN/UR ratio:", per.ratio_EN_to_UR.median())
+""")
+interp("same_event_length")
+
+md("## 15. Same events, two outlets of the same language: what does each emphasise?")
+code(r"""
+# Distinctive words with a log-odds ratio and an informative Dirichlet prior (Monroe, Colaresi & Quinn 2008,
+# "Fightin' Words"): z-scores; positive = more typical of the first outlet. Only articles in balanced events,
+# so both outlets describe the same occurrences.
+def log_odds(c1, c2, prior):
+    a0, n1, n2 = sum(prior.values()), sum(c1.values()), sum(c2.values()); out = {}
+    for w in set(c1) | set(c2):
+        a = prior.get(w, 0.01); y1, y2 = c1.get(w, 0), c2.get(w, 0)
+        d = np.log((y1 + a) / (n1 + a0 - y1 - a)) - np.log((y2 + a) / (n2 + a0 - y2 - a))
+        out[w] = d / np.sqrt(1 / (y1 + a) + 1 / (y2 + a))
+    return pd.Series(out)
+ids = set(mem.article_id)
+pairs = [("Dawn", "The Express Tribune", "English"), ("Jang", "Daily Express", "Urdu")]
+fig, axes = plt.subplots(1, 2, figsize=(13, 4.8))
+for ax, (o1, o2, lang) in zip(axes, pairs):
+    g = clean[clean.article_id.isin(ids)]
+    lang_all = clean[clean.language == lang]
+    prior = Counter(w for t in lang_all.text_clean for w in tok(t, lang))
+    c1 = Counter(w for t in g[g.outlet == o1].text_clean for w in tok(t, lang))
+    c2 = Counter(w for t in g[g.outlet == o2].text_clean for w in tok(t, lang))
+    z = log_odds(c1, c2, prior).sort_index().sort_values(kind="stable")
+    top = pd.concat([z.head(10), z.tail(10)])
+    ax.barh(top.index, top.values, color=[OC[o2] if v < 0 else OC[o1] for v in top.values], edgecolor="white")
+    ax.axvline(0, color="#999999"); ax.grid(axis="y", visible=False)
+    ax.set_title(f"{o1} (right)  vs  {o2} (left)", fontsize=10); ax.set_xlabel("log-odds z-score")
+    print(f"{o1}: {g[g.outlet == o1].shape[0]} articles, {o2}: {g[g.outlet == o2].shape[0]} articles")
+fig.suptitle("Words each outlet uses more when covering the same balanced events", fontweight="bold")
+fig.tight_layout(); save(fig, "16_distinctive_words_same_events"); plt.show()
+""")
+interp("distinctive_words")
+
+md("## 16. Does each headline match its own body? (headline-vs-body check)")
+code(r"""
+from src.cleaning import config as CFG
+hb = clean.dropna(subset=["headline_body_cosine"]).copy()
+hb["headline_body_cosine"] = hb.headline_body_cosine.astype(float); hb["headline_body_rank"] = hb.headline_body_rank.astype(float).astype(int)
+stats = json.loads((ROOT / "outputs/cleaning_stats.json").read_text(encoding="utf-8"))["headline_body_check"]
+fig, axes = plt.subplots(1, 2, figsize=(12, 3.4), sharey=False)
+for ax, lang in zip(axes, ["English", "Urdu"]):
+    g = hb[hb.language == lang]
+    ax.hist(g.headline_body_cosine, bins=30, color=LC[lang], edgecolor="white", linewidth=1)
+    ax.axvline(stats[lang]["mismatched_cosine_p99"], color="#191919", ls="--", lw=1.5,
+               label=f"99th pct of mismatched pairs ({stats[lang]['mismatched_cosine_p99']:.3f})")
+    ax.set_title(f"{lang}: headline vs its own body"); ax.set_xlabel("e5 cosine"); ax.legend(frameon=False, fontsize=8)
+    ax.grid(axis="x", visible=False)
+save(fig, "17_headline_body_check"); plt.show()
+display(pd.DataFrame(stats).T)
+flag = hb[hb.headline_body_flag == "True"]
+print("flagged for human check:", len(flag))
+display(flag[["article_id", "outlet", "title", "headline_body_cosine", "headline_body_rank"]])
+""")
+interp("headline_body")
+
+md("## 17. Candidate event dates stated in the text (unverified)")
+code(r"""
+ed = clean.dropna(subset=["event_date_candidate"]).copy()
+ed["lag"] = (pd.to_datetime(ed.publication_date) - pd.to_datetime(ed.event_date_candidate)).dt.days
+fig, ax = plt.subplots(figsize=(7, 3))
+vc = ed.lag.value_counts().sort_index()
+ax.bar(vc.index.astype(str), vc.values, color="#00b894", width=.7, edgecolor="white", linewidth=2)
+ax.set_xlabel("publication date − candidate event date (days)"); ax.set_ylabel("articles"); ax.grid(axis="x", visible=False)
+ax.set_title("Articles whose lead states an explicit date (event-date candidates)"); save(fig, "18_event_date_lag"); plt.show()
+print("found:", len(ed), "of", len(clean), "| by outlet:", ed.groupby("outlet").size().reindex(OUTLETS, fill_value=0).to_dict())
+display(ed[["article_id", "outlet", "event_date_candidate_raw", "event_date_candidate", "publication_date"]].head(10))
+""")
+interp("event_dates")
 
 nb = nbf.v4.new_notebook(cells=cells, metadata={"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
                                                "language_info": {"name": "python"}})

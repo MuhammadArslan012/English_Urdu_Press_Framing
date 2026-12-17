@@ -26,12 +26,12 @@ event verification for human review. No new bulk scraping was done; the original
 - **Jang publication dates: all 250 were unreliable, not 150.** 248 were recovered from the article pages;
   2 remain unrecoverable (documented below).
 - **The Jang/Daily Express length gap was ticker contamination in Jang, not Express snippets.**
-  Jang mean length fell from 1,850.7 to 180.5 words over all 250 rows (180.2 for the 249 included; 90.3% of stored
+  Jang mean length fell from 1,850.7 to 180.5 words over all 250 rows (180.1 for the 249 included; 90.4% of stored
   words removed on average).
   Daily Express was not truncated (0 of 30 validation articles).
 - The 28 original "event" clusters are keyword topics (27 of 28 fail at least one single-event check). Their 515
-  included members were re-grouped into **85 proposed events** for human review; **15** already have ≥ 2 English and
-  ≥ 2 Urdu articles, 40 are cross-lingual, and 10 suggested merges could add up to 8 more. **No final event IDs were
+  included members were re-grouped into **80 proposed events** for human review; **15** already have ≥ 2 English and
+  ≥ 2 Urdu articles, 37 are cross-lingual, and 11 suggested merges could add up to 8 more. **No final event IDs were
   assigned**: that happens only after two annotators agree (`outputs/event_annotation_guidelines.md`).
 - 4 Tribune ↔ Daily Express pairs (same media group) are flagged as possible translations; none was removed.
 
@@ -68,6 +68,8 @@ event verification for human review. No new bulk scraping was done; the original
 | P10 | Out-of-window articles | 54 (above), mostly Tribune sitemap archive items | Flagged `in_window = False`, kept |
 | P11 | Report inconsistency | The original collection report (`outputs/main_collection_report.md`, since removed from the repo; it remains in git history at commit 1af0bc4) said 787 assignments and a "strictly filtered" date window; the cluster file and a re-run give 789, and 54 articles are outside the window | Documented |
 | P12 | Dawn `summary` = full body | Dawn summary near-identical to text in 235 of 250 rows | `summary` = first paragraph of `text_clean` (`summary_source`) |
+| P13 | Tribune headline inside the body | Found by the gap check: 249 of 250 Tribune bodies began with the headline repeated as a paragraph (and 3 old archive pages with "June 28, 2020 / 1 min read / PHOTO: FILE" lines). This inflated Tribune lengths, double-counted headline words, and made Tribune headlines match their own bodies trivially. | Removed (§5.1); event proposals recomputed (§7) |
+| P14 | Embedded-tweet leftovers | Found by the EDA: 62 inline `pic.twitter.com/…` links in 34 articles, 21 other URLs and 60 tweet signatures ("— Name (@handle) date") in 21 Tribune articles | Links and signatures removed, tweet text kept as a quotation (§5.1) |
 
 ## 4. Collection fixes (Phase 1, `src/cleaning/refetch.py`)
 
@@ -143,6 +145,11 @@ similarity 0.992. The short Express articles are genuinely short; `is_snippet` i
 | "Also read / Read more / یہ بھی پڑھیں" lines (≤ 30 words) | all | 42 |
 | Lone punctuation lines | all | 14 |
 | Social "follow us" lines | all | 1 |
+| First paragraph repeating the headline | all (Tribune 249 of 250) | 252 |
+| Archive header lines (date, "N min read", "PHOTO: …") | Tribune | 7 |
+| Inline `pic.twitter.com/…` links | all | 62 |
+| Tweet signatures "— Name (@handle) date" | all | 60 |
+| Other inline URLs | all | 21 |
 
 Daily Express: no outlet-specific boilerplate was found (no repeated lines across articles; endings are article text).
 
@@ -200,8 +207,9 @@ then longer, then lower ID); the others are rejected with `duplicate_of`.
 
 `publication_date` is an ISO date in Pakistan time (Asia/Karachi): Jang from the page, the others from the
 stored RSS timestamp converted from UTC. `in_window` ∈ True/False/unknown. Out-of-window articles are kept and
-flagged. `event_date` is left **empty** for all rows: the stored values were copies of the publication date,
-and no explicit event-date extraction was run in this phase.
+flagged. `event_date` is left **empty** for all rows: the stored values were copies of the publication date.
+An extraction of explicit dates was added (§5.9), but it is only 68% accurate, so its output is kept as unverified
+`event_date_candidate` values and `event_date` is filled only after human confirmation.
 
 | Final rows | in window | out of window | unknown |
 |---|---|---|---|
@@ -229,22 +237,22 @@ Cluster labels (16 variants) map one-to-one, e.g. "Politics and government / Dip
 "… / Foreign Affairs" → Diplomacy & Foreign Affairs; "Crime and courts / National Security" → Defence & Security;
 "Crime and courts / Disaster" → Environment & Disaster (full table in `taxonomy.CLUSTER_LABEL_MAP`).
 
-Result (final rows): label_map 275, keyword_rules 541, **unassigned 166**.
+Result (final rows): label_map 275, keyword_rules 539, **unassigned 168**.
 `article_type`: 22 set to `opinion` (Tribune Editorial/Opinion 21, Express بلاگ 1).
 
 | Domain | English | Urdu |
 |---|---|---|
 | Business & Economy | 85 | 79 |
 | Courts & Crime | 38 | 78 |
-| Defence & Security | 30 | 25 |
+| Defence & Security | 31 | 25 |
 | Diplomacy & Foreign Affairs | 7 | 12 |
 | Entertainment & Culture | 5 | 25 |
 | Environment & Disaster | 14 | 12 |
-| Health & Education | 36 | 24 |
+| Health & Education | 33 | 24 |
 | Politics & Government | 70 | 67 |
 | Science & Technology | 30 | 42 |
 | Sports | 82 | 55 |
-| Unassigned | 86 | 80 |
+| Unassigned | 88 | 80 |
 
 ### 5.7 Length flags
 
@@ -253,9 +261,36 @@ Per outlet, IQR fences (×1.5) on log(word_count) of included rows:
 | Outlet | low fence (words) | high fence | too_short | too_long |
 |---|---|---|---|---|
 | Dawn | 108.9 | 1,912.5 | 6 | 1 |
-| The Express Tribune | 84.1 | 1,917.6 | 2 | 1 |
+| The Express Tribune | 80.7 | 1,914.0 | 2 | 1 |
 | Jang | 31.7 | 734.5 | 0 | 1 |
 | Daily Express | 54.3 | 973.3 | 0 | 5 |
+
+### 5.8 Headline-vs-body check (`src/cleaning/headline_check.py`; flags only)
+
+Each headline (`query: `) is compared with its own body without the headline (`passage: `, first 300 words) using
+multilingual-e5, and the own body is ranked among all bodies of the same language. An article is flagged when its own
+body ranks outside the top 10 **and** its cosine is below the 99th percentile of mismatched headline–body pairs.
+
+| | English | Urdu |
+|---|---|---|
+| Own body is the single best match | 75.8% | 87.0% |
+| Own body in the top 10 | 96.9% | 99.8% |
+| Median cosine: own pair / mismatched pairs | 0.857 / 0.738 | 0.867 / 0.755 |
+| Flagged | 12 | 1 |
+
+All 13 flagged articles were read: **every one has the correct body.** The flags come from figurative headlines
+("Deep breath", "Loose talk", "Beyond the classroom"), Dawn multi-story columns ("DATA POINTS", "COMPANY NEWS", which
+bundle several items in one row), and headlines that pick one angle of a broad story. Conclusion: no headline–body
+mismatches in the corpus. The columns `headline_body_cosine`, `headline_body_rank` and `headline_body_flag` are kept.
+
+### 5.9 Event-date candidates (`src/cleaning/dates.py`)
+
+The lead (first 3 paragraphs) is searched for an explicit day and month (e.g. "Nov 26", "22 نومبر"; Urdu digits
+handled) that is 0–14 days before publication; a missing year is taken from the publication date. Weekday-only and
+relative dates are ignored, and later dates are skipped as announcements. **47 of 982** articles contain such a date.
+A manual check of all 47 found **32 (68%)** to be the date of the article's main occurrence; the other 15 are
+background dates (e.g. M0005: the cable fault was *reported* on 18 Nov, the article is about it being *fixed*).
+The values are stored as `event_date_candidate` / `event_date_candidate_raw` for the reviewers; `event_date` stays empty.
 
 ## 6. Rejection summary
 
@@ -299,31 +334,32 @@ numbers. Embedding similarity and anchor overlap are separate signals and both a
 average-linkage clustering on the 0/1 link matrix (merge while mean link ≥ 0.5), which avoids chaining.
 
 **Cross-lingual calibration.** e5 cosines between an English and an Urdu article are systematically lower than
-between two articles in the same language: median 0.7395 for all English–Urdu pairs against 0.7783 for same-language
-pairs, and the shift holds across the distribution (99th percentile 0.8048 vs 0.8571 / 0.8556). With one threshold,
+between two articles in the same language: median 0.7392 for all English–Urdu pairs against 0.7782 for same-language
+pairs, and the shift holds across the distribution. With one threshold,
 cross-lingual reports of one story were split; e.g. the Karachi building collapse had English–English cosine 0.902 but
-English–Urdu 0.79–0.85. The measured gap (**0.0388**, computed at run time from all pairs, not tuned) is added to
+English–Urdu 0.79–0.85. The measured gap (**0.039**, computed at run time from all pairs, not tuned) is added to
 English–Urdu cosines before the thresholds (`CROSS_LINGUAL_CALIBRATION` in `config.py`; raw cosines are still
-reported). Effect on the same data: proposed events 87 → 85, cross-lingual 16 → 40, meeting the balance rule 2 → 15.
+reported). When it was introduced (on the earlier cleaning output) it changed proposed events 87 → 85, cross-lingual
+16 → 40 and balanced proposals 2 → 15.
 
 | | Result |
 |---|---|
-| Proposed events | **85** (334 articles; mean 3.93, max 17) |
-| Cross-lingual (≥ 1 English and ≥ 1 Urdu) | 40 |
-| Meet the balance rule (≥ 2 English and ≥ 2 Urdu) | **15** (121 articles) |
-| Cross-lingual but one side short | 25 (85 articles) |
-| English only / Urdu only | 18 (52) / 27 (76) |
-| Candidates not placed in any proposal | 181 (listed in the review sheet as `different_events` under the most similar proposal) |
-| Suggested merges of language-split proposals | 10 (8 would meet the balance rule if merged) |
+| Proposed events | **80** (330 articles; mean 4.12, max 18) |
+| Cross-lingual (≥ 1 English and ≥ 1 Urdu) | 37 |
+| Meet the balance rule (≥ 2 English and ≥ 2 Urdu) | **15** (126 articles) |
+| Cross-lingual but one side short | 22 (80 articles) |
+| English only / Urdu only | 17 (53) / 26 (71) |
+| Candidates not placed in any proposal | 185 (listed in the review sheet as `different_events` under the most similar proposal) |
+| Suggested merges of language-split proposals | 11 (8 would meet the balance rule if merged) |
 
-The 15 balanced proposals include the Pakistani astronaut's space-station mission (6 EN / 11 UR), the Asia Cup Rising
+The 15 balanced proposals include the Pakistani astronaut's space-station mission (7 EN / 11 UR), the Asia Cup Rising
 Stars final (4 / 6), the Afghan school blast (5 / 2), ADB's $468m loan (2 / 2), the PTA submarine-cable repair (2 / 2), the
 PM's Russia visit (2 / 2) and Israel's approval of a Gaza stabilisation force (2 / 2); the full list is in
-`outputs/event_balance_report.md`. Two are broader than one occurrence (PE_004 new-provinces referendum debate, PE_015 PM
+`outputs/event_balance_report.md`. Two are broader than one occurrence (PE_004 new-provinces referendum debate, PE_016 PM
 speeches) and need a team decision (guidelines §5).
 
 **Split stories.** Some stories were proposed as separate one-language events, most importantly the Karachi Baloch
-Colony collapse (PE_010: 6 EN / 1 UR; PE_044: 0 EN / 3 UR). Row-level review cannot join them, so
+Colony collapse (PE_009: 6 EN / 1 UR; PE_044: 0 EN / 3 UR). Row-level review cannot join them, so
 `data/cleaned/proposed_event_merges.csv` lists pairs of proposals whose union has both languages, whose dates are within
 2 days, whose mean calibrated cosine is ≥ 0.84 and whose key anchors share a named entity or ≥ 2 anchors. The team
 decides each (`merge` / `keep_separate`); `compute_agreement.py --merges` applies agreed merges before the balance rule.
@@ -331,17 +367,17 @@ decides each (`merge` / `keep_separate`); `compute_agreement.py --merges` applie
 ### 7.3 Review sheet and pair sample
 
 - `data/cleaned/event_review_sheet.csv`: 515 rows (one per proposed event × candidate article) with evidence
-  (shared anchors, mean cosine to the event, original clusters). Machine guess `proposed_status`: 151
-  `confirmed_same_event` (mean calibrated cosine ≥ 0.88 and ≥ 2 shared key anchors), 183 `uncertain_needs_review`,
-  181 `different_events`. `proposed_by = auto_e5_anchors` (automatic; no LLM). `review_priority` = 1 for the 288 rows in
-  the 37 proposals that can still meet the balance rule (alone or through a merge), 2 for the other 227.
+  (shared anchors, mean cosine to the event, original clusters). Machine guess `proposed_status`: 153
+  `confirmed_same_event` (mean calibrated cosine ≥ 0.88 and ≥ 2 shared key anchors), 177 `uncertain_needs_review`,
+  185 `different_events`. `proposed_by = auto_e5_anchors` (automatic; no LLM). `review_priority` = 1 for the 300 rows in
+  the 37 proposals that can still meet the balance rule (alone or through a merge), 2 for the other 215.
 - `data/cleaned/event_pair_sample.csv`: **150** English–Urdu pairs for Cohen's kappa, stratified: A proposed match 60,
   B same original cluster but different proposal (hard negative) 45, C high similarity but not linked 22, D random 23
-  (a stratum's unfilled quota passes to the next; at most 3 pairs per article; 106 English and 112 Urdu articles).
-  Median raw cosine: A 0.824, B 0.762, C 0.839, D 0.743, so similarity alone cannot separate A from C.
+  (a stratum's unfilled quota passes to the next; at most 3 pairs per article; 105 English and 107 Urdu articles).
+  Median raw cosine: A 0.830, B 0.763, C 0.838, D 0.743, so similarity alone cannot separate A from C.
   Annotators label the **blind copy** `event_pair_sample_blind.csv` (no stratum, proposal or scores).
-- `sampling_role` (included rows): `event_candidate` 334 (167 English / 167 Urdu), `control` 73 (articles used only as
-  different-event comparisons in the pair sample), `background` 575; empty for the 18 rejected rows.
+- `sampling_role` (included rows): `event_candidate` 330 (166 English / 164 Urdu), `control` 76 (articles used only as
+  different-event comparisons in the pair sample), `background` 576; empty for the 18 rejected rows.
 
 ### 7.4 After review
 
@@ -362,10 +398,10 @@ other's best match.
 
 | Tribune | Daily Express | Cosine | Day gap | Shared numbers | Story |
 |---|---|---|---|---|---|
-| M0131 | M0414 | 0.939 | 0 | 24, 400, 7.9 | PM and CDF speak to astronaut Zeeshan Ali |
+| M0131 | M0414 | 0.937 | 0 | 24, 400, 7.9 | PM and CDF speak to astronaut Zeeshan Ali |
 | M0167 | M0450 | 0.888 | 1 | 208, 260, 468 | ADB approves $468m |
 | M0631 | M0907 | 0.885 | 1 | 150 (+ entities) | Balochistan heart hospital completed |
-| M0684 | M0962 | 0.885 | 0 | 10, 100, 15, 78, 90 | Arthur on Babar Azam |
+| M0684 | M0962 | 0.886 | 0 | 10, 100, 15, 78, 90 | Arthur on Babar Azam |
 
 They are **kept**: each is a separate publication by its outlet, and translation choices are themselves framing
 evidence. Analyses that need independent coverage can drop one side using these columns. For a typical Tribune article
@@ -379,13 +415,15 @@ the best Express match has cosine 0.813 (median); 6 of 250 reach 0.88 and 2 of t
 | English / Urdu | 500 / 500 | 483 / 499 |
 | Jang articles with a reliable date | 0 | 247 (+ 2 unknown) |
 | Rows with missing `publication_date` | 150 | 2 |
-| Mean words: Dawn / Tribune / Jang / Express | 520.0 / 470.0 / 1,850.7 / 296.7 | 507.6 / 466.0 / 180.2 / 296.7 |
-| Median words: Dawn / Tribune / Jang / Express | 469 / 407 / 1,787.5 / 223.5 | 462 / 402.5 / 148 / 223.5 |
+| Mean words: Dawn / Tribune / Jang / Express | 520.0 / 470.0 / 1,850.7 / 296.7 | 507.6 / 455.9 / 180.1 / 296.6 |
+| Median words: Dawn / Tribune / Jang / Express | 469 / 407 / 1,787.5 / 223.5 | 462 / 394.5 / 148 / 223.5 |
 | Jang ÷ Express mean length | 6.24 | 0.61 |
 | Mixed-script articles | n/a | 5 (flagged) |
-| `sampling_role` | missing | event_candidate 334, control 73, background 575 (rejected: empty) |
-| Proposed events (not verified) | 28 keyword clusters | 85 proposals, 15 meeting the balance rule |
+| `sampling_role` | missing | event_candidate 330, control 76, background 576 (rejected: empty) |
+| Proposed events (not verified) | 28 keyword clusters | 80 proposals, 15 meeting the balance rule |
 | Possible Tribune ↔ Express translations | n/a | 4 pairs (flagged, kept) |
+| Headline–body mismatches | not checked | 0 (13 flagged, all read and correct) |
+| Event-date candidates | n/a | 47 (68% correct on a full check; unverified) |
 
 ## 10. Known limitations
 
@@ -395,18 +433,19 @@ the best Express match has cosine 0.813 (median); 6 of 250 reach 0.88 and 2 of t
 - **Jang bodies come from pages re-fetched on 2026-12-08**, ten days after collection. Pages can be edited;
   the title check (≥ 0.85) catches rewritten headlines (2 cases), but silent body edits cannot be detected.
 - **2 Jang dates unrecoverable** (M0254, M0353); `in_window = unknown`.
-- **Domain labels for 541 articles come from keyword rules** and 166 are Unassigned. These are heuristic and
+- **Domain labels for 539 articles come from keyword rules** and 168 are Unassigned. These are heuristic and
   were not hand-checked; use `domain_source` to filter.
 - **Entity overlap uses a curated bilingual gazetteer** (`src/cleaning/entities.py`) built from the most frequent
   English entities in this corpus; entities outside it are invisible to the anchor signal.
-- `event_date` is empty for every row (not extracted).
+- `event_date` is empty for every row; 47 unverified candidates (68% correct) are in `event_date_candidate`.
+- Two Dawn rows (M0592 "DATA POINTS", M0597 "COMPANY NEWS") are multi-story columns: one row holds several unrelated items.
 - 4 cross-outlet wire copies were rejected as duplicates (see §5.4); the choice is reversible from the log.
 - Dawn's 250 articles all come from 26–30 Nov 2026 RSS; Tribune's 44 out-of-window items are archive pieces
   that are unlikely to match any current event.
 - `scripts/refine_and_link_1000_events.py` still overwrites `data/` when executed; it was not run.
 - **Event proposals come only from the 515 members of the original clusters.** The other 467 included articles were
   never proposed; events that the keyword linker missed are not in the review sheet.
-- **Cross-lingual calibration is a single global shift** (0.0388). It is measured, not tuned, but it assumes the
+- **Cross-lingual calibration is a single global shift** (0.039). It is measured, not tuned, but it assumes the
   language gap is the same for related and unrelated pairs.
 - The anchor signal and topic-like checks depend on the curated gazetteer; the 0/1 thresholds (0.84 / 0.88, 2 days,
   2 anchors) were set by inspection of this corpus, not learned. The pair sample's kappa and proposal accuracy will
@@ -421,7 +460,7 @@ pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 # model weights: embeddings/models/multilingual-e5-base/ (gitignored) or downloaded from the Hugging Face Hub
 python -m src.cleaning.run_all --offline --notebook   # cache only; drop --offline to fetch missing pages
-python -m pytest -q                                    # 52 tests
+python -m pytest -q                                    # 63 tests
 ```
 
 Key configuration (`src/cleaning/config.py`): window 2026-09-01 – 2026-11-30; RANDOM_SEED 42;
@@ -435,5 +474,7 @@ SUBEVENT_MIN_COSINE 0.84; SUBEVENT_STRONG_COSINE 0.88; SUBEVENT_LINK_THRESHOLD 0
 CONFIRM_MIN_ANCHORS 2; BALANCE_MIN_ENGLISH 2; BALANCE_MIN_URDU 2; PAIR_SAMPLE_SIZE 150; CROSS_LINGUAL_CALIBRATION True.
 Translation flags: TRANSLATION_MAX_DAY_GAP 1; TRANSLATION_MIN_SHARED_NUMBERS 2; TRANSLATION_MIN_COSINE 0.88;
 TRANSLATION_MIN_ENTITY_JACCARD 0.5.
+Headline check and dates: HEADLINE_BODY_WORDS 300; HEADLINE_BODY_MAX_RANK 10; EVENT_DATE_LEAD_PARAGRAPHS 3;
+EVENT_DATE_MAX_DAYS_BEFORE 14.
 Versions: pandas 3.0.3, numpy 2.4.6, scikit-learn 1.9.0, torch 2.15.0+cpu, sentence-transformers 6.3.0,
 transformers 5.27.0, model `intfloat/multilingual-e5-base` (input prefix `passage: `).

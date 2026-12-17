@@ -11,7 +11,7 @@ team's human event review; modelling has not started.**
 |---|---|
 | Collection (1,000 articles, 250 per outlet) | done (`src/data_collection/`, `scripts/batch_orchestrator.py`) |
 | Data cleaning, collection fixes, EDA | done: `outputs/data_cleaning_report.md`, `notebooks/02_eda_cleaned.ipynb` |
-| Event verification | 85 proposals ready (15 already balanced); **human review pending**: `outputs/event_annotation_guidelines.md` |
+| Event verification | 80 proposals ready (15 already balanced); **human review pending**: `outputs/event_annotation_guidelines.md` |
 | Frame detection, quote attribution, fact comparison | not started |
 
 **Clean corpus:** 982 included articles (483 English, 499 Urdu); 18 duplicates rejected and logged. Jang dates and
@@ -29,8 +29,8 @@ data/
     articles_clean_v2.csv / .parquet   all 1,000 rows, 41 columns (rejected rows flagged, not dropped)
     rejected_articles.csv              every exclusion with stage, reason and details
     translation_candidates.csv         Tribune <-> Daily Express similarity evidence (4 flagged pairs)
-    proposed_events.csv                85 proposed events (pending human review)
-    proposed_event_merges.csv          10 suggested merges of language-split proposals (team decides)
+    proposed_events.csv                80 proposed events (pending human review)
+    proposed_event_merges.csv          11 suggested merges of language-split proposals (team decides)
     event_review_sheet.csv             515 rows (proposed event x article) for the team to label
     event_pair_sample.csv              150 English-Urdu pairs for Cohen's kappa (with stratum / proposal)
     event_pair_sample_blind.csv        the same pairs without proposal or scores: annotators label this

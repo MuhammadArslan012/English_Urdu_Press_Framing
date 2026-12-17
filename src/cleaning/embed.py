@@ -28,8 +28,13 @@ def _input(title, text):
 def embed_articles(df, text_col="text_clean", batch_size=16):
     """Return an (n, 768) float32 array aligned with df rows, or None if the
     model cannot be loaded (caller must then fall back to entity overlap)."""
+    return embed_texts([_input(t, x) for t, x in zip(df["title"], df[text_col])], batch_size)
+
+
+def embed_texts(inputs, batch_size=16):
+    """Embed already-prefixed strings ("query: ..." / "passage: ...") with the shared cache.
+    Returns an (n, 768) float32 array or None if the model is unavailable."""
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    inputs = [_input(t, x) for t, x in zip(df["title"], df[text_col])]
     keys = [hashlib.md5((MODEL_NAME + s).encode("utf-8")).hexdigest() for s in inputs]
     cache_file = CACHE_DIR / "vectors.npz"
     cache = {}

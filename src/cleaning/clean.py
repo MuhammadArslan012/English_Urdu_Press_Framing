@@ -17,7 +17,9 @@ import pandas as pd
 from . import config as C
 from .boilerplate import clean_boilerplate, split_paras
 from .dedup import find_duplicates, translation_candidates
+from .dates import event_date_from_text
 from .embed import embed_articles
+from .headline_check import check as headline_body_check
 from .language import non_article_reason, script_shares, script_status
 from .normalize import normalize_text
 from .schema import COLUMN_ORDER
@@ -98,10 +100,10 @@ def main(use_embeddings=True, out_dir=None):
 
         # text_clean
         if use_ref:
-            body, hits = clean_boilerplate(ref["text_refetched"], row["outlet"], source="refetched")
+            body, hits = clean_boilerplate(ref["text_refetched"], row["outlet"], source="refetched", title=row["title"])
             src = "refetched"
         else:
-            body, hits = clean_boilerplate(row["text"], row["outlet"], source="stored")
+            body, hits = clean_boilerplate(row["text"], row["outlet"], source="stored", title=row["title"])
             src = "stored_cleaned"
         rule_hits += hits
         rule_hits_by_outlet.setdefault(row["outlet"], Counter()).update(hits)
@@ -124,7 +126,11 @@ def main(use_embeddings=True, out_dir=None):
             rec.update(publication_date=to_pkt_date(row["publication_date"]), date_source="rss_pubdate",
                        date_raw=row["publication_date"])
         rec["in_window"] = window_status(pd.Timestamp(rec["publication_date"]) if rec["publication_date"] else None)
-        rec["event_date"] = None
+        # event_date stays empty: an automatic extraction was only 68% right on a full check of its 47 hits,
+        # so the dates are offered as unverified CANDIDATES for the team's review (see dates.event_date_from_text)
+        ev_iso, ev_raw = event_date_from_text(tc, row["language"], rec["publication_date"],
+                                              C.EVENT_DATE_MAX_DAYS_BEFORE)
+        rec.update(event_date=None, event_date_candidate=ev_iso, event_date_candidate_raw=ev_raw)
 
         # snippet status
         flagged = ref is not None and str(ref.get("selection_reason", "")).startswith(("snippet_flag", "broken_flag"))
@@ -209,6 +215,20 @@ def main(use_embeddings=True, out_dir=None):
                 i = out.index[out["article_id"] == a][0]
                 out.at[i, "possible_translation_of"] = b
                 out.at[i, "translation_cosine"] = p.cosine
+    # headline-vs-body consistency (flag only)
+    out["headline_body_cosine"] = None
+    out["headline_body_rank"] = None
+    out["headline_body_flag"] = None
+    hb_stats = {}
+    if use_embeddings:
+        hb, hb_stats = headline_body_check(inc)
+        if hb is not None:
+            hb_map = hb.set_index("article_id")
+            for col in ["headline_body_cosine", "headline_body_rank", "headline_body_flag"]:
+                out[col] = out["article_id"].map(hb_map[col])
+            save_csv(hb.merge(inc[["article_id", "outlet", "language", "title"]], on="article_id")
+                     .sort_values(["headline_body_flag", "headline_body_rank"], ascending=[False, False]),
+                     C.INTERIM_DIR / "headline_body_check.csv")
     if emb is not None and out_dir is None:
         np.save(C.ROOT / "embeddings" / "e5" / "included_article_vectors.npy", emb)
         inc[["article_id"]].to_csv(C.ROOT / "embeddings" / "e5" / "included_article_ids.csv", index=False)
@@ -227,6 +247,13 @@ def main(use_embeddings=True, out_dir=None):
     save_csv(rej, clean_dir / "rejected_articles.csv")
 
     stats = build_stats(df, out, rej, rule_hits, rule_hits_by_outlet, fences, dups, tc_df, refs)
+    stats["headline_body_check"] = hb_stats
+    stats["headline_body_flagged_ids"] = out.loc[out["headline_body_flag"].eq(True), "article_id"].tolist()
+    ii = out[~out["_rejected"]]
+    stats["event_date_candidate"] = {"found": int(ii["event_date_candidate"].notna().sum()), "of_included": int(len(ii)),
+                           "by_outlet": ii.groupby("outlet")["event_date_candidate"].apply(lambda s: int(s.notna().sum())).to_dict(),
+                           "lag_days_publication_minus_candidate": (pd.to_datetime(ii["publication_date"]) -
+                               pd.to_datetime(ii["event_date_candidate"])).dt.days.dropna().astype(int).value_counts().sort_index().to_dict()}
     (rep_dir / "cleaning_stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
     write_examples(df, out, rep_dir)
     print(json.dumps({k: stats[k] for k in ["final_rows_by_outlet", "rejections_by_reason", "text_source_by_outlet",

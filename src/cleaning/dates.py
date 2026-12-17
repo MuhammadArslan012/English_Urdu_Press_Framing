@@ -138,3 +138,51 @@ def days_between(a, b):
     if not a or not b:
         return None
     return abs((pd.Timestamp(a) - pd.Timestamp(b)).days)
+
+
+# ── explicit event dates stated in the article text ───────────────────────────
+
+_MON_EN = "|".join(sorted(EN_MONTHS, key=len, reverse=True))
+_MON_UR = "|".join(sorted(URDU_MONTHS, key=len, reverse=True))
+_EV_EN_MD = re.compile(rf"\b({_MON_EN})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?\b(?:,?\s+(\d{{4}}))?", re.I)
+_EV_EN_DM = re.compile(rf"\b(\d{{1,2}})(?:st|nd|rd|th)?\s+(?:of\s+)?({_MON_EN})\b\.?(?:,?\s+(\d{{4}}))?", re.I)
+_EV_UR = re.compile(rf"(\d{{1,2}})\s*({_MON_UR})(?:\s*[،,]?\s*(\d{{4}}))?")
+
+
+def explicit_dates(text: str, language: str, publication_date: str, lead_paragraphs: int = 3):
+    """All explicit day+month mentions in the first `lead_paragraphs` paragraphs, as
+    [(position, raw_string, iso_date)]. A missing year is taken from the publication
+    date (the previous year if the month lies after the publication month).
+    Weekday-only phrases ('on Saturday') and relative dates ('yesterday') are NOT used."""
+    if not isinstance(text, str) or not publication_date:
+        return []
+    pub = pd.Timestamp(publication_date)
+    lead = " ".join([p for p in text.split("\n\n") if p.strip()][:lead_paragraphs])
+    t = to_ascii_digits(lead)
+    pats = [(_EV_EN_MD, 1, 0, 2), (_EV_EN_DM, 0, 1, 2)] if language == "English" else [(_EV_UR, 0, 1, 2)]
+    out = []
+    for rx, di, mi, yi in pats:
+        for m in rx.finditer(t):
+            g = m.groups()
+            mnum = EN_MONTHS.get(g[mi].lower().rstrip(".")) if language == "English" else URDU_MONTHS.get(g[mi])
+            if not mnum:
+                continue
+            year = int(g[yi]) if g[yi] else pub.year - (1 if mnum > pub.month else 0)
+            iso = _safe_date(year, mnum, g[di])
+            if iso:
+                out.append((m.start(), m.group(0), iso))
+    return sorted(out)
+
+
+def event_date_from_text(text: str, language: str, publication_date: str, max_days_before: int = 14):
+    """First explicit date in the lead that is on, or at most `max_days_before` days
+    before, the publication date. Later dates are usually announcements of future
+    events and are skipped. Returns (iso_date, raw_string) or (None, None)."""
+    if not publication_date:
+        return None, None
+    pub = pd.Timestamp(publication_date)
+    for _, raw, iso in explicit_dates(text, language, publication_date):
+        lag = (pub - pd.Timestamp(iso)).days
+        if 0 <= lag <= max_days_before:
+            return iso, raw
+    return None, None

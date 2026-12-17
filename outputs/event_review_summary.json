@@ -2,9 +2,9 @@
   "signal": "e5_cosine+anchors",
   "cross_lingual_calibration": {
     "applied": true,
-    "median_same_language": 0.7783,
-    "median_cross_lingual": 0.7395,
-    "gap_added_to_cross_lingual": 0.0388
+    "median_same_language": 0.7782,
+    "median_cross_lingual": 0.7392,
+    "gap_added_to_cross_lingual": 0.039
   },
   "n_included": 982,
   "n_candidates_from_clusters": 515,
@@ -17,28 +17,28 @@
     "anchor_jaccard<0.1": 18,
     "mean_cosine<0.85": 21
   },
-  "proposed_events": 85,
-  "proposed_events_cross_lingual": 40,
+  "proposed_events": 80,
+  "proposed_events_cross_lingual": 37,
   "proposed_events_meeting_balance_rule": 15,
   "balance_breakdown": {
     "meets rule": 15,
-    "cross-lingual, one side short": 25,
-    "English only": 18,
-    "Urdu only": 27
+    "cross-lingual, one side short": 22,
+    "English only": 17,
+    "Urdu only": 26
   },
-  "merge_suggestions": 10,
+  "merge_suggestions": 11,
   "merge_suggestions_that_would_meet_balance_rule": 8,
-  "articles_in_proposed_events": 334,
-  "cluster_members_not_placed": 181,
+  "articles_in_proposed_events": 330,
+  "cluster_members_not_placed": 185,
   "review_sheet_rows": 515,
   "review_status_counts": {
-    "uncertain_needs_review": 183,
-    "different_events": 181,
-    "confirmed_same_event": 151
+    "different_events": 185,
+    "uncertain_needs_review": 177,
+    "confirmed_same_event": 153
   },
   "review_priority_rows": {
-    "1": 288,
-    "2": 227
+    "1": 300,
+    "2": 215
   },
   "review_priority_1_events": 37,
   "pair_sample_total": 150,
@@ -65,9 +65,9 @@
     }
   ],
   "sampling_role": {
-    "background": 575,
-    "event_candidate": 334,
-    "control": 73,
+    "background": 576,
+    "event_candidate": 330,
+    "control": 76,
     "NaN": 18
   },
   "thresholds": {
@@ -89,20 +89,20 @@
   },
   "cosine_distribution": {
     "all_en_ur_pairs": {
-      "0.05": 0.699,
-      "0.25": 0.7227,
-      "0.5": 0.7395,
-      "0.75": 0.7564,
-      "0.95": 0.7825,
+      "0.05": 0.6988,
+      "0.25": 0.7224,
+      "0.5": 0.7392,
+      "0.75": 0.7562,
+      "0.95": 0.7824,
       "0.99": 0.8048
     },
     "same_proposed_event_en_ur": {
-      "0.05": 0.7833,
-      "0.25": 0.8127,
-      "0.5": 0.8285,
-      "0.75": 0.8482,
-      "0.95": 0.8706,
-      "0.99": 0.8849
+      "0.05": 0.7895,
+      "0.25": 0.8138,
+      "0.5": 0.83,
+      "0.75": 0.8494,
+      "0.95": 0.876,
+      "0.99": 0.8967
     }
   }
 }

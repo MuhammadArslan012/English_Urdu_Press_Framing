@@ -13,7 +13,7 @@ Rows: every one of the 1,000 original articles is present. Rows with `collection
 | 5 | `language` | str | Language of the outlet. | English | Urdu | original |
 | 6 | `outlet` | str | Newspaper. | Dawn | The Express Tribune | Jang | Daily Express | original |
 | 7 | `publication_date` | str (YYYY-MM-DD) | Publication date in Pakistan time (Asia/Karachi). Jang: recovered from the article page (see date_source); others: RSS timestamp converted from UTC. Empty when unrecoverable. | ISO date or empty | derived (refetch / original) |
-| 8 | `event_date` | str (YYYY-MM-DD) | Date of the reported occurrence. Left EMPTY in this phase: the original values were copies of publication_date, not stated event dates, and no explicit-date extraction was run. | empty | not yet populated |
+| 8 | `event_date` | str (YYYY-MM-DD) | Date of the reported occurrence. Left EMPTY: it is filled only from a date the text states explicitly AND that a human has confirmed. Automatic candidates are in event_date_candidate. | empty (until confirmed) | human review |
 | 9 | `url` | str | Canonical article URL. | URL | original |
 | 10 | `author` | str | Byline as stored; the placeholder e-mail 'none@none.com' is removed (e.g. 'none@none.com (AFP)' -> 'AFP'). | free text or empty | original (light cleanup) |
 | 11 | `category` | str | Outlet section label as stored (same as domain_original). | free text | original |
@@ -34,19 +34,24 @@ Rows: every one of the 1,000 original articles is present. Rows with `collection
 | 26 | `date_source` | str | Where publication_date came from. | meta | json_ld | visible | url | image_path | rss_pubdate | unrecoverable | derived (refetch) |
 | 27 | `date_raw` | str | The raw date string exactly as found at date_source. | free text | derived (refetch) |
 | 28 | `publication_date_original` | str | publication_date as stored in the original CSV (for Jang this was the collection timestamp, not a publication date). | ISO timestamp or empty | original |
-| 29 | `in_window` | str | Whether publication_date falls in 2026-09-01 – 2026-11-30. | True | False | unknown | derived |
-| 30 | `is_snippet` | bool | Body is a suspected RSS snippet/truncated text that could not be replaced by a confirmed full body. | True | False | derived |
-| 31 | `script_status` | str | Script check of text_clean vs language. | ok | mixed_script | wrong_language | no_letters | derived |
-| 32 | `arabic_script_share` | float | Arabic-script letters / (Arabic + Latin letters) in text_clean. | 0–1 | derived |
-| 33 | `possible_translation_of` | str | For Tribune/Daily Express: article_id of the likely translated counterpart in the other language (flag only, nothing is removed). | article_id or empty | derived (dedup.py) |
-| 34 | `translation_cosine` | float | multilingual-e5 cosine to possible_translation_of. | 0–1 or empty | derived |
-| 35 | `duplicate_of` | str | For rejected duplicates: the article_id of the copy that was kept. | article_id or empty | derived (dedup.py) |
-| 36 | `domain_original` | str | Original outlet category label. | free text | original |
-| 37 | `domain_category` | str | Fixed taxonomy category. | Politics & Government | Diplomacy & Foreign Affairs | Defence & Security | Courts & Crime | Business & Economy | Science & Technology | Health & Education | Sports | Entertainment & Culture | Environment & Disaster | Unassigned | derived (taxonomy.py) |
-| 38 | `domain_source` | str | How domain_category was obtained. | label_map | keyword_rules | unassigned | derived |
-| 39 | `event_id_original` | str | Semicolon-separated topic-cluster IDs from the original keyword linker (EVT_01–EVT_28). Kept for traceability; these are NOT verified events. | EVT_xx[;EVT_yy] or empty | original event_id |
-| 40 | `proposed_event_id` | str | Proposed sub-event from event_review.py (pending human verification). | PE_### or empty | derived (event_review.py) |
-| 41 | `cleaning_version` | str | Version of this cleaning stage. | v2.0 | config |
+| 29 | `event_date_candidate` | str (YYYY-MM-DD) | UNVERIFIED candidate event date: the first explicit day+month in the lead (first 3 paragraphs) that is 0–14 days before publication; year from the publication date when not written. Weekday-only and relative dates are not used. A full manual check of all 47 hits found 32 (68%) to be the date of the article's main occurrence; the other 15 are background dates (e.g. when a fault was first reported rather than fixed). Confirm before use. | ISO date or empty | derived (dates.event_date_from_text) |
+| 30 | `event_date_candidate_raw` | str | The date phrase exactly as written (e.g. 'Nov 26', '22 نومبر'). | free text or empty | derived |
+| 31 | `in_window` | str | Whether publication_date falls in 2026-09-01 – 2026-11-30. | True | False | unknown | derived |
+| 32 | `is_snippet` | bool | Body is a suspected RSS snippet/truncated text that could not be replaced by a confirmed full body. | True | False | derived |
+| 33 | `script_status` | str | Script check of text_clean vs language. | ok | mixed_script | wrong_language | no_letters | derived |
+| 34 | `arabic_script_share` | float | Arabic-script letters / (Arabic + Latin letters) in text_clean. | 0–1 | derived |
+| 35 | `headline_body_cosine` | float | multilingual-e5 cosine between the headline ('query: ') and the body without the headline ('passage: ', first 300 words). | about 0.6–0.95 or empty | derived (headline_check.py) |
+| 36 | `headline_body_rank` | int | Rank of the article's own body among all same-language bodies by similarity to its headline (1 = own body is the best match). | >= 1 or empty | derived (headline_check.py) |
+| 37 | `headline_body_flag` | bool | True when the own body ranks outside the top 10 AND its cosine is below the 99th percentile of mismatched headline-body pairs: a possible headline/body mismatch for a human to check. Never used to reject. | True | False | empty for rejected | derived (headline_check.py) |
+| 38 | `possible_translation_of` | str | For Tribune/Daily Express: article_id of the likely translated counterpart in the other language (flag only, nothing is removed). | article_id or empty | derived (dedup.py) |
+| 39 | `translation_cosine` | float | multilingual-e5 cosine to possible_translation_of. | 0–1 or empty | derived |
+| 40 | `duplicate_of` | str | For rejected duplicates: the article_id of the copy that was kept. | article_id or empty | derived (dedup.py) |
+| 41 | `domain_original` | str | Original outlet category label. | free text | original |
+| 42 | `domain_category` | str | Fixed taxonomy category. | Politics & Government | Diplomacy & Foreign Affairs | Defence & Security | Courts & Crime | Business & Economy | Science & Technology | Health & Education | Sports | Entertainment & Culture | Environment & Disaster | Unassigned | derived (taxonomy.py) |
+| 43 | `domain_source` | str | How domain_category was obtained. | label_map | keyword_rules | unassigned | derived |
+| 44 | `event_id_original` | str | Semicolon-separated topic-cluster IDs from the original keyword linker (EVT_01–EVT_28). Kept for traceability; these are NOT verified events. | EVT_xx[;EVT_yy] or empty | original event_id |
+| 45 | `proposed_event_id` | str | Proposed sub-event from event_review.py (pending human verification). | PE_### or empty | derived (event_review.py) |
+| 46 | `cleaning_version` | str | Version of this cleaning stage. | v2.0 | config |
 
 ## `sampling_role` life-cycle
 

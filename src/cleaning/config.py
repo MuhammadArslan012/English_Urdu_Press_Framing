@@ -98,3 +98,12 @@ CROSS_LINGUAL_CALIBRATION = True
 BALANCE_MIN_ENGLISH = 2
 BALANCE_MIN_URDU = 2
 PAIR_SAMPLE_SIZE = 150
+
+# ── Headline-vs-body check (flag only) ────────────────────────────────────────
+HEADLINE_BODY_WORDS = 300           # body words compared with the headline (title excluded)
+HEADLINE_BODY_MAX_RANK = 10         # flag if own body is not among the 10 best-matching bodies ...
+                                    # ... AND own cosine < 99th pct of mismatched headline-body pairs
+
+# ── Explicit event dates (event_date) ─────────────────────────────────────────
+EVENT_DATE_LEAD_PARAGRAPHS = 3      # only the lead states the occurrence date reliably
+EVENT_DATE_MAX_DAYS_BEFORE = 14     # accept dates 0..14 days before publication (later = announcements)

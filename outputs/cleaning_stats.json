@@ -31,7 +31,11 @@
       "event_id"
     ],
     "ENGLISH_MAX_ARABIC_SHARE": 0.05,
+    "EVENT_DATE_LEAD_PARAGRAPHS": 3,
+    "EVENT_DATE_MAX_DAYS_BEFORE": 14,
     "EXPRESS_VALIDATION_SAMPLE": 30,
+    "HEADLINE_BODY_MAX_RANK": 10,
+    "HEADLINE_BODY_WORDS": 300,
     "IQR_MULTIPLIER": 1.5,
     "MIN_BODY_WORDS": 40,
     "NEAR_DUP_COSINE": 0.9,
@@ -133,10 +137,15 @@
     "dawn_split_link_rejoined": 742,
     "dawn_print_edition_line": 160,
     "tribune_comments_widget": 239,
+    "title_repeated_in_body": 252,
     "also_read": 42,
+    "tweet_signature": 60,
+    "inline_tweet_link": 62,
+    "inline_url": 21,
     "social_follow": 1,
     "lone_punctuation": 14,
     "tribune_print_edition_line": 15,
+    "tribune_archive_header_line": 7,
     "tribune_oped_social": 2,
     "jang_ticker_cut_at_section_marker": 2,
     "jang_ticker_paragraphs_removed": 98,
@@ -151,10 +160,15 @@
     },
     "The Express Tribune": {
       "tribune_comments_widget": 239,
+      "title_repeated_in_body": 249,
       "also_read": 42,
+      "tweet_signature": 60,
+      "inline_tweet_link": 46,
+      "inline_url": 17,
       "social_follow": 1,
       "lone_punctuation": 14,
       "tribune_print_edition_line": 15,
+      "tribune_archive_header_line": 7,
       "tribune_oped_social": 2
     },
     "Jang": {
@@ -162,9 +176,14 @@
       "jang_ticker_paragraphs_removed": 98,
       "jang_runon_first_paragraph_removed": 2,
       "jang_inline_card_paragraph_removed": 4,
-      "jang_photo_caption": 1
+      "jang_photo_caption": 1,
+      "title_repeated_in_body": 1
     },
-    "Daily Express": {}
+    "Daily Express": {
+      "inline_tweet_link": 16,
+      "inline_url": 4,
+      "title_repeated_in_body": 2
+    }
   },
   "text_source_by_outlet": {
     "Daily Express": {
@@ -255,7 +274,7 @@
     "clean_mean_words": 180.5,
     "removed_mean": 1670.2,
     "removed_median": 1653.0,
-    "removed_share_mean": 0.903
+    "removed_share_mean": 0.904
   },
   "jang_fallback_vs_refetched_char3_jaccard": {
     "n": 249,
@@ -266,7 +285,7 @@
   "length_by_outlet_final": {
     "Daily Express": {
       "count": 250.0,
-      "mean": 296.7,
+      "mean": 296.6,
       "std": 258.6,
       "min": 56.0,
       "25%": 160.2,
@@ -286,7 +305,7 @@
     },
     "Jang": {
       "count": 249.0,
-      "mean": 180.2,
+      "mean": 180.1,
       "std": 110.9,
       "min": 53.0,
       "25%": 103.0,
@@ -296,13 +315,13 @@
     },
     "The Express Tribune": {
       "count": 250.0,
-      "mean": 466.0,
-      "std": 298.6,
-      "min": 51.0,
-      "25%": 271.8,
-      "50%": 402.5,
-      "75%": 593.8,
-      "max": 2642.0
+      "mean": 455.9,
+      "std": 293.3,
+      "min": 45.0,
+      "25%": 263.2,
+      "50%": 394.5,
+      "75%": 583.8,
+      "max": 2570.0
     }
   },
   "length_by_outlet_stored": {
@@ -361,8 +380,8 @@
       "high_words": 734.5
     },
     "The Express Tribune": {
-      "low_words": 84.1,
-      "high_words": 1917.6
+      "low_words": 79.7,
+      "high_words": 1927.6
     }
   },
   "length_flag_by_outlet": {
@@ -406,16 +425,16 @@
   },
   "translation_flags": 4,
   "translation_cosine_quantiles_top1": {
-    "0.5": 0.8134,
+    "0.5": 0.8129,
     "0.75": 0.83,
-    "0.9": 0.8531,
-    "0.95": 0.8634,
-    "0.99": 0.8889
+    "0.9": 0.851,
+    "0.95": 0.865,
+    "0.99": 0.887
   },
   "domain_by_source": {
-    "keyword_rules": 541,
+    "keyword_rules": 539,
     "label_map": 275,
-    "unassigned": 166
+    "unassigned": 168
   },
   "domain_by_language": {
     "Business & Economy": {
@@ -427,7 +446,7 @@
       "Urdu": 78
     },
     "Defence & Security": {
-      "English": 30,
+      "English": 31,
       "Urdu": 25
     },
     "Diplomacy & Foreign Affairs": {
@@ -443,7 +462,7 @@
       "Urdu": 12
     },
     "Health & Education": {
-      "English": 36,
+      "English": 33,
       "Urdu": 24
     },
     "Politics & Government": {
@@ -459,7 +478,7 @@
       "Urdu": 55
     },
     "Unassigned": {
-      "English": 86,
+      "English": 88,
       "Urdu": 80
     }
   },
@@ -500,6 +519,69 @@
       "stored_truncated": 1,
       "date_agrees_with_stored_within_1d": 18,
       "title_similarity_mean": 0.94
+    }
+  },
+  "headline_body_check": {
+    "English": {
+      "n": 483,
+      "own_cosine_median": 0.8565,
+      "own_cosine_p5": 0.7983,
+      "mismatched_cosine_median": 0.7381,
+      "mismatched_cosine_p99": 0.8017,
+      "own_rank_1_share": 0.7578,
+      "own_rank_le_10_share": 0.9689,
+      "flagged": 12
+    },
+    "Urdu": {
+      "n": 499,
+      "own_cosine_median": 0.8665,
+      "own_cosine_p5": 0.8281,
+      "mismatched_cosine_median": 0.7554,
+      "mismatched_cosine_p99": 0.8137,
+      "own_rank_1_share": 0.8697,
+      "own_rank_le_10_share": 0.998,
+      "flagged": 1
+    }
+  },
+  "headline_body_flagged_ids": [
+    "M0153",
+    "M0158",
+    "M0159",
+    "M0190",
+    "M0589",
+    "M0592",
+    "M0597",
+    "M0625",
+    "M0643",
+    "M0650",
+    "M0721",
+    "M0723",
+    "M0904"
+  ],
+  "event_date_candidate": {
+    "found": 47,
+    "of_included": 982,
+    "by_outlet": {
+      "Daily Express": 10,
+      "Dawn": 15,
+      "Jang": 8,
+      "The Express Tribune": 14
+    },
+    "lag_days_publication_minus_candidate": {
+      "0": 10,
+      "1": 7,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 3,
+      "6": 3,
+      "7": 3,
+      "8": 1,
+      "10": 2,
+      "11": 3,
+      "12": 2,
+      "13": 1,
+      "14": 1
     }
   }
 }
