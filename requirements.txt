@@ -19,6 +19,9 @@ sentence-transformers==6.3.0
 transformers==5.27.0
 huggingface-hub==2.6.0
 
+# annotation workbooks (Excel)
+openpyxl==3.1.5
+
 # EDA / notebooks
 matplotlib==3.11.0
 seaborn==0.13.2

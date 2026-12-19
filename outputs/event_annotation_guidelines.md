@@ -3,11 +3,11 @@
 For the two team members who verify events. Your labels decide which articles become **verified events**, the unit
 the whole framing comparison is built on. Nothing becomes an event without your agreement.
 
-**You need:** a spreadsheet program that keeps UTF-8 (Excel: *Data → From Text/CSV*, file origin *65001: Unicode (UTF-8)*;
-or LibreOffice / Google Sheets), and `data/cleaned/articles_clean_v2.csv` open in a second window to read articles
-(look up `article_id`; read `title` and `text_clean`, or open `url`).
-**When saving in Excel choose "CSV UTF-8 (Comma delimited)"**; plain "CSV" destroys the Urdu text (it becomes `???`).
-Do not change, add or delete rows, and do not rename columns.
+**You need:** Excel, LibreOffice Calc or Google Sheets, and **your own workbook**: `data/annotation/annotator_A.xlsx`
+or `data/annotation/annotator_B.xlsx`. Everything you need is inside it: the article leads, a "read full text" link to
+every article, and drop-down lists for the labels, so you cannot mistype one. Urdu displays correctly; no import settings
+are needed. Type only in the **yellow** columns. Do not add, delete, rename or move rows or columns; sorting and
+filtering are fine.
 
 **Time:** about 1 minute per row or pair once you are used to it. Priority-1 rows (300) + pairs (150) ≈ 7–8 hours each.
 
@@ -53,69 +53,77 @@ If after reading the article you still cannot decide → `uncertain_needs_review
 
 | File | What it is | Who fills it |
 |---|---|---|
-| `data/cleaned/event_pair_sample_blind.csv` | 150 English–Urdu article pairs. No proposal shown. | each annotator, own copy |
-| `data/cleaned/event_review_sheet.csv` | 515 rows: one per (proposed event, article). | each annotator, own copy |
-| `data/cleaned/proposed_event_merges.csv` | 11 suggested merges of proposals that look like one story split by language | the team together |
-| `data/cleaned/proposed_events.csv` | one row per proposed event (read only) | nobody |
+| `data/annotation/annotator_A.xlsx` | annotator A's workbook (sheets below) | annotator A, alone |
+| `data/annotation/annotator_B.xlsx` | the same workbook for annotator B | annotator B, alone |
+| `data/annotation/team_merges.xlsx` | 11 suggested merges of proposals that look like one story split by language | the team together, at the end |
+| `data/annotation/adjudication.xlsx` | created by the first agreement run: the rows A and B disagree on | the team together |
 | `outputs/event_balance_report.md` | which proposals can meet the balance rule (read only) | nobody |
 
-Review-sheet columns: `proposed_event_id`, `proposed_event_description` (representative headline | date range |
-key anchors), `article_id`, `outlet`, `language`, `title`, `publication_date`, `key_evidence` (shared names/numbers,
-similarity), `mean_cosine_to_event`, `proposed_status`, `review_priority`, `proposed_by` (= `auto_e5_anchors`: an
-automatic proposal from multilingual embeddings + shared names/numbers; **no LLM, no human**), and the columns you fill:
-**`human_status`**, **`annotator`**, **`notes`**.
+Sheets in each annotator workbook:
 
-`proposed_status` is the machine's guess: `confirmed_same_event` (strong evidence), `uncertain_needs_review`, or
-`different_events` (an article from the original keyword clusters that the machine did *not* put in any event; it is
-listed under the most similar proposal so you can still pull it in).
+| Sheet | Rows | What you do |
+|---|---|---|
+| `Instructions` | | read once |
+| `1_Pairs` | 150 English–Urdu article pairs; no machine proposal shown | choose `label`: `same_event` / `different_event` |
+| `2_Review` | 515 rows, one per (proposed event, article), grouped by event, highest similarity first | choose `human_status`; write `notes` |
+| `Articles` | full cleaned text of every article, one paragraph per row | read; reached via the "read full text" links |
+
+`2_Review` columns: `proposed_event_id`, `review_priority`, **`human_status`**, **`notes`** (yellow = you fill),
+`proposed_event_description` (representative headline | date range | key anchors), `article_id`, `outlet`, `language`,
+`publication_date`, `title`, `lead` (first paragraphs), `full_text` (link), `key_evidence` (shared names/numbers,
+similarity), `mean_cosine_to_event`, `proposed_by` (= `auto_e5_anchors`: an automatic proposal from multilingual
+embeddings + shared names/numbers; **no LLM, no human**), `annotator` (pre-filled A or B).
+
+The machine's own guess (`proposed_status`) is **not in your workbook**, so it cannot influence you; it stays in
+`data/cleaned/event_review_sheet.csv` for the analysis afterwards. Some rows are articles the machine did *not* put in
+any event; they are listed under the most similar proposal so you can still pull them in.
+
+The CSV files in `data/cleaned/` (`event_review_sheet.csv`, `event_pair_sample_blind.csv`, `proposed_event_merges.csv`)
+are the sources the workbooks were built from. Do not edit them.
 
 ## 4. Step by step
 
-**Step 1: copies (5 min).** Annotator A and annotator B each make their own copies; never edit the originals.
+**Step 0: get your workbook (5 min).** Pull the repository (or receive the file) and open your own workbook. Work
+**alone**: do not open the other workbook or discuss rows until both of you are finished.
 
-```
-event_pair_sample_blind.csv  ->  pairs_A.csv   and  pairs_B.csv
-event_review_sheet.csv       ->  review_A.csv  and  review_B.csv
-```
+**Step 1: label the pairs first (≈ 2.5 h).** Sheet `1_Pairs`. For every row read the English and Urdu leads (click
+"read full text" when the lead is not enough) and choose `label`: `same_event` or `different_event`. Do this
+**before** `2_Review`, because the review sheet groups articles by the machine's proposals and could influence you.
 
-**Step 2: label the pairs first, alone (≈ 2.5 h).** In your `pairs_X.csv`, for every row read both articles and set
-`label` to `same_event` or `different_event`; put your name in `annotator`. Do this **before** the review sheet, so
-the machine's proposals cannot influence you. Do not discuss pairs with the other annotator until both are finished.
+**Step 2: label the review sheet (≈ 5 h for priority 1).** Sheet `2_Review`, already sorted by priority, event and
+similarity.
+1. Label **all priority-1 rows** (300). Priority-2 rows (215) belong to proposals that cannot meet the balance rule
+   whatever you decide; label them if time allows.
+2. For each `proposed_event_id`, first read the top 2–3 rows to fix *which occurrence* the event is, and write it in one
+   line in `notes` of the first row (e.g. "Baloch Colony building collapse, Karachi, and its rescue / death toll").
+3. For every row choose `human_status`: `confirmed_same_event`, `uncertain_needs_review` or `different_events`.
 
-**Step 3: label the review sheet, alone (≈ 5 h for priority 1).**
-1. Hide the column `proposed_status` (right-click → Hide) so the guess does not anchor you.
-2. Sort by `review_priority`, then `proposed_event_id`. Label **all priority-1 rows** (300). Priority-2 rows (215)
-   belong to proposals that cannot meet the balance rule whatever you decide; label them if time allows.
-3. For each `proposed_event_id`, first read the 2–3 articles with the highest `mean_cosine_to_event` to fix in your
-   mind *which occurrence* the event is. Write it in one line in `notes` of the first row (e.g. "Baloch Colony
-   building collapse, Karachi, and its rescue / death toll").
-4. For every row set `human_status` to exactly one of `confirmed_same_event`, `uncertain_needs_review`,
-   `different_events`; put your name in `annotator`.
+**Step 3: save and hand in.** Save as `.xlsx` (Google Sheets: *File → Download → Microsoft Excel (.xlsx)*). Keep the
+file name. Send it to the person running the analysis; **do not push it to GitHub until both annotators are done**.
 
-**Step 4: compute agreement (5 min).** With both files filled:
+**Step 4: compute agreement (person running the analysis, 5 min).** Put both returned files in `data/annotation/`
+(replacing the blank ones) and run:
 
 ```bash
-python -m src.cleaning.compute_agreement --sheet-a review_A.csv --sheet-b review_B.csv \
-    --pairs-blind-1 pairs_A.csv --pairs-blind-2 pairs_B.csv
+python -m src.cleaning.compute_agreement --workbook-a data/annotation/annotator_A.xlsx --workbook-b data/annotation/annotator_B.xlsx
 ```
 
-This writes `outputs/agreement_report.md` (Cohen's kappa for the sheet and the pairs) and
-`data/cleaned/review_disagreements.csv`. Kappa ≥ 0.60 is usually read as substantial agreement. If it is lower, discuss
-where the definitions in §1 were read differently, write the clarification into §5 of this file, and re-check those rows.
+This writes `outputs/agreement_report.md` (Cohen's kappa for the review sheet and for the pairs),
+`data/cleaned/review_disagreements.csv`, and **`data/annotation/adjudication.xlsx`**, one row per disagreement with
+both answers side by side. Kappa ≥ 0.60 is usually read as substantial agreement. If it is lower, discuss where the
+definitions in §1 were read differently, write the clarification into §5 of this file, and re-check those rows.
 
-**Step 5: adjudicate together (≈ 1 h).** For each row in `review_disagreements.csv`, discuss and agree. Add a column
-`adjudicated_status` to **review_A.csv** and fill it only for those rows (same three values).
+**Step 5: adjudicate together (≈ 1 h).** Open `adjudication.xlsx`; for each row discuss and choose `adjudicated_status`
+(same three values). Leave no row empty.
 
-**Step 6: decide merges together (≈ 20 min).** Open `proposed_event_merges.csv`. Each row says that
-`proposed_event_id` may be the same story as `merge_into` (e.g. PE_044, three Urdu reports of the Karachi collapse,
-into PE_009, the English reports). Read both descriptions and a few articles; set `decision` to `merge` or
-`keep_separate`. Leave no row empty.
+**Step 6: decide merges together (≈ 20 min).** Open `team_merges.xlsx`. Each row says that `proposed_event_id` may be
+the same story as `merge_into` (e.g. PE_044, three Urdu reports of the Karachi collapse, into PE_009, the English
+reports). Read both descriptions and a few articles; choose `decision`: `merge` or `keep_separate`.
 
 **Step 7: final run.**
 
 ```bash
-python -m src.cleaning.compute_agreement --sheet-a review_A.csv --sheet-b review_B.csv \
-    --pairs-blind-1 pairs_A.csv --pairs-blind-2 pairs_B.csv --merges data/cleaned/proposed_event_merges.csv
+python -m src.cleaning.compute_agreement --workbook-a data/annotation/annotator_A.xlsx --workbook-b data/annotation/annotator_B.xlsx --adjudication data/annotation/adjudication.xlsx --merges data/annotation/team_merges.xlsx
 ```
 
 Result: `data/cleaned/verified_events.csv` (final IDs `EV_001`, …), and in `articles_clean_v2.csv` the confirmed
@@ -123,8 +131,11 @@ articles get `sampling_role = event_verified` and their `event_id`; proposed mem
 `background`. An event is verified only if its agreed `confirmed_same_event` members include **at least 2 English and
 2 Urdu** articles.
 
-Commit your filled files (`review_A.csv`, `review_B.csv`, `pairs_A.csv`, `pairs_B.csv`, the merges file) together
-with the outputs, so the result can be reproduced.
+Commit the four filled workbooks (`annotator_A.xlsx`, `annotator_B.xlsx`, `adjudication.xlsx`, `team_merges.xlsx`)
+together with the outputs, so the result can be reproduced.
+
+If the blank workbooks ever need rebuilding (only before anyone has labelled): `python -m src.cleaning.annotation_workbooks`.
+It never overwrites an existing workbook unless given `--force`.
 
 ## 5. Hard cases (add your team's decisions here)
 

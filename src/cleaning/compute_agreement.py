@@ -24,7 +24,14 @@ Final rule: an article belongs to a verified event when its final status
 confirmed_same_event. A proposed event is verified only if its confirmed members
 include >= BALANCE_MIN_ENGLISH English and >= BALANCE_MIN_URDU Urdu articles.
 
-Usage:
+Usage (Excel workbooks from annotation_workbooks.py: the usual route):
+  python -m src.cleaning.compute_agreement --workbook-a data/annotation/annotator_A.xlsx \
+      --workbook-b data/annotation/annotator_B.xlsx \
+      [--adjudication data/annotation/adjudication.xlsx] [--merges data/annotation/team_merges.xlsx]
+  The first run also writes data/annotation/adjudication.xlsx (the disagreements, to be resolved together);
+  it is never overwritten once it exists.
+
+Usage (CSV copies):
   python -m src.cleaning.compute_agreement --sheet-a A.csv --sheet-b B.csv \
       [--pairs-blind-1 pairs_A.csv --pairs-blind-2 pairs_B.csv]   # filled copies of event_pair_sample_blind.csv
       [--merges proposed_event_merges.csv]                         # with the team's merge decisions
@@ -37,6 +44,8 @@ import pandas as pd
 from sklearn.metrics import cohen_kappa_score
 
 from . import config as C
+from .annotation_workbooks import (ADJUDICATION_SHEET, ANNOTATION_DIR, MERGES_SHEET, PAIRS_SHEET, REVIEW_SHEET,
+                                   build_adjudication_workbook, read_table)
 from .utils import is_blank, load_csv, save_csv
 
 STATUSES = {"confirmed_same_event", "uncertain_needs_review", "different_events"}
@@ -60,7 +69,8 @@ def _validate(series, allowed, name):
 
 def sheet_agreement(a: pd.DataFrame, b: pd.DataFrame):
     key = ["proposed_event_id", "article_id"]
-    m = a.merge(b[key + ["human_status", "annotator"]], on=key, suffixes=("_a", "_b"))
+    extra = [c for c in ["notes"] if c in a.columns and c in b.columns]
+    m = a.merge(b[key + ["human_status", "annotator"] + extra], on=key, suffixes=("_a", "_b"))
     m = m[~m["human_status_a"].map(is_blank) & ~m["human_status_b"].map(is_blank)]
     _validate(m["human_status_a"], STATUSES, "sheet A human_status")
     _validate(m["human_status_b"], STATUSES, "sheet B human_status")
@@ -125,13 +135,14 @@ def final_status(m: pd.DataFrame, adjudicated: pd.Series | None):
 
 
 def main(sheet_a, sheet_b, pairs_path=None, clean_path=None, write=True, pairs_blind_1=None, pairs_blind_2=None,
-         merges_path=None):
-    a, b = load_csv(sheet_a), load_csv(sheet_b)
+         merges_path=None, adjudication_path=None):
+    a, b = read_table(sheet_a, REVIEW_SHEET), read_table(sheet_b, REVIEW_SHEET)
     report = {}
     report["review_sheet"], m = sheet_agreement(a, b)
     if pairs_blind_1 and pairs_blind_2:
         pairs_path = pairs_path or C.CLEAN_DIR / "event_pair_sample.csv"
-        p = merge_blind_labels(load_csv(pairs_path), load_csv(pairs_blind_1), load_csv(pairs_blind_2))
+        p = merge_blind_labels(load_csv(pairs_path), read_table(pairs_blind_1, PAIRS_SHEET),
+                               read_table(pairs_blind_2, PAIRS_SHEET))
         report["pair_sample"] = pair_agreement(p)
         if write:
             save_csv(p, C.CLEAN_DIR / "event_pair_sample_labelled.csv")
@@ -142,12 +153,19 @@ def main(sheet_a, sheet_b, pairs_path=None, clean_path=None, write=True, pairs_b
     if "adjudicated_status" in a.columns and a["adjudicated_status"].map(lambda s: not is_blank(s)).any():
         _validate(a["adjudicated_status"], STATUSES, "adjudicated_status")
         adjudicated = a.set_index(["proposed_event_id", "article_id"])["adjudicated_status"]
+    if adjudication_path:
+        adj = read_table(adjudication_path, ADJUDICATION_SHEET)
+        adj = adj[adj["adjudicated_status"].map(lambda s: not is_blank(s))]
+        _validate(adj["adjudicated_status"], STATUSES, "adjudication file adjudicated_status")
+        adj = adj.set_index(["proposed_event_id", "article_id"])["adjudicated_status"]
+        adjudicated = adj if adjudicated is None else adjudicated.where(~adjudicated.map(is_blank)).combine_first(adj)
+        report["adjudicated_rows"] = len(adj)
     m["final_status"] = final_status(m, adjudicated)
     disagree = m[m["final_status"].isna()]
     report["unresolved_disagreements"] = len(disagree)
 
     conf = m[m["final_status"] == "confirmed_same_event"].copy()
-    mm = merge_map(load_csv(merges_path) if merges_path else None)
+    mm = merge_map(read_table(merges_path, MERGES_SHEET) if merges_path else None)
     report["merges_applied"] = len(mm)
     conf["final_group"] = conf["proposed_event_id"].map(lambda x: mm.get(x, x))
     ev_rows, k = [], 0
@@ -170,6 +188,12 @@ def main(sheet_a, sheet_b, pairs_path=None, clean_path=None, write=True, pairs_b
 
     if write:
         save_csv(disagree, C.CLEAN_DIR / "review_disagreements.csv")
+        adj_xlsx = ANNOTATION_DIR / "adjudication.xlsx"
+        if len(disagree) and not adjudication_path and not adj_xlsx.exists():
+            build_adjudication_workbook(adj_xlsx, disagree, load_csv(clean_path or C.CLEAN_DIR / "articles_clean_v2.csv"))
+            print(f"wrote {adj_xlsx}: {len(disagree)} disagreements to resolve together")
+        elif len(disagree) and adj_xlsx.exists() and not adjudication_path:
+            print(f"kept {adj_xlsx} (exists; not overwritten). Pass it with --adjudication.")
         save_csv(ver, C.CLEAN_DIR / "verified_events.csv")
         clean_path = clean_path or C.CLEAN_DIR / "articles_clean_v2.csv"
         full = load_csv(clean_path)
@@ -192,11 +216,19 @@ def main(sheet_a, sheet_b, pairs_path=None, clean_path=None, write=True, pairs_b
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sheet-a", required=True)
-    ap.add_argument("--sheet-b", required=True)
+    ap.add_argument("--workbook-a", help="annotator A's filled annotator_A.xlsx (review + pairs)")
+    ap.add_argument("--workbook-b", help="annotator B's filled annotator_B.xlsx (review + pairs)")
+    ap.add_argument("--adjudication", help="adjudication.xlsx (or .csv) with adjudicated_status filled")
+    ap.add_argument("--sheet-a")
+    ap.add_argument("--sheet-b")
     ap.add_argument("--pairs", help="event_pair_sample.csv with annotator_1_label / annotator_2_label filled")
     ap.add_argument("--pairs-blind-1", help="annotator 1's filled copy of event_pair_sample_blind.csv")
     ap.add_argument("--pairs-blind-2", help="annotator 2's filled copy of event_pair_sample_blind.csv")
     ap.add_argument("--merges", help="proposed_event_merges.csv with the team's `decision` (merge | keep_separate)")
     a = ap.parse_args()
-    main(a.sheet_a, a.sheet_b, a.pairs, pairs_blind_1=a.pairs_blind_1, pairs_blind_2=a.pairs_blind_2, merges_path=a.merges)
+    sheet_a, sheet_b = a.sheet_a or a.workbook_a, a.sheet_b or a.workbook_b
+    if not (sheet_a and sheet_b):
+        ap.error("give --workbook-a and --workbook-b (or --sheet-a and --sheet-b)")
+    p1, p2 = a.pairs_blind_1 or a.workbook_a, a.pairs_blind_2 or a.workbook_b
+    main(sheet_a, sheet_b, a.pairs, pairs_blind_1=p1, pairs_blind_2=p2, merges_path=a.merges,
+         adjudication_path=a.adjudication)

@@ -33,7 +33,10 @@ data/
     proposed_event_merges.csv          11 suggested merges of language-split proposals (team decides)
     event_review_sheet.csv             515 rows (proposed event x article) for the team to label
     event_pair_sample.csv              150 English-Urdu pairs for Cohen's kappa (with stratum / proposal)
-    event_pair_sample_blind.csv        the same pairs without proposal or scores: annotators label this
+    event_pair_sample_blind.csv        the same pairs without proposal or scores (source of the workbooks)
+  annotation/                       Excel workbooks for the human review (annotators fill these)
+    annotator_A.xlsx, annotator_B.xlsx  pairs + review sheet + full article texts, drop-down labels
+    team_merges.xlsx                    the 11 merge suggestions, decided together
   interim/                          re-fetch results, duplicates (gitignored)
   raw_html/                         HTML cache of re-fetched pages (gitignored)
 src/
@@ -92,17 +95,19 @@ and logged). Outputs are deterministic (fixed seed 42, ties broken by name).
 | `refetch.py`, `dates.py` | Phase 1: re-fetch Jang (all), Express snippet suspects + validation sample, English spot checks; date recovery |
 | `boilerplate.py`, `normalize.py`, `language.py`, `dedup.py`, `taxonomy.py`, `entities.py`, `embed.py`, `schema.py`, `clean.py` | Phase 2: cleaning |
 | `event_review.py` | Phase 3: cluster diagnostics, proposed events, merge suggestions, review sheet, pair sample |
-| `compute_agreement.py` | after human review: Cohen's kappa, final `verified_events.csv` |
+| `annotation_workbooks.py` | builds the Excel workbooks in `data/annotation/` (never overwrites a filled one) |
+| `compute_agreement.py` | after human review: Cohen's kappa, adjudication workbook, final `verified_events.csv` |
 
 ## Human event review (next step)
 
-Follow `outputs/event_annotation_guidelines.md`. In short: two annotators label copies of
-`event_pair_sample_blind.csv` and `event_review_sheet.csv` independently, then
+Follow `outputs/event_annotation_guidelines.md`. In short: annotator A fills `data/annotation/annotator_A.xlsx` and
+annotator B fills `data/annotation/annotator_B.xlsx`, independently (Excel or Google Sheets; no code). Then
 
 ```bash
-python -m src.cleaning.compute_agreement --sheet-a review_A.csv --sheet-b review_B.csv \
-    --pairs-blind-1 pairs_A.csv --pairs-blind-2 pairs_B.csv [--merges data/cleaned/proposed_event_merges.csv]
+python -m src.cleaning.compute_agreement --workbook-a data/annotation/annotator_A.xlsx --workbook-b data/annotation/annotator_B.xlsx
 ```
 
-reports kappa and disagreements; after adjudication the same command writes `data/cleaned/verified_events.csv`
-(final IDs `EV_###`, only events with >= 2 English and >= 2 Urdu confirmed articles).
+reports kappa and writes `data/annotation/adjudication.xlsx` (the disagreements). After the team fills it and
+`team_merges.xlsx`, add `--adjudication data/annotation/adjudication.xlsx --merges data/annotation/team_merges.xlsx`;
+the command then writes `data/cleaned/verified_events.csv` (final IDs `EV_###`, only events with >= 2 English and
+>= 2 Urdu confirmed articles).

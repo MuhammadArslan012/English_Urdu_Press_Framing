@@ -460,7 +460,7 @@ pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 # model weights: embeddings/models/multilingual-e5-base/ (gitignored) or downloaded from the Hugging Face Hub
 python -m src.cleaning.run_all --offline --notebook   # cache only; drop --offline to fetch missing pages
-python -m pytest -q                                    # 63 tests
+python -m pytest -q                                    # 67 tests
 ```
 
 Key configuration (`src/cleaning/config.py`): window 2026-09-01 – 2026-11-30; RANDOM_SEED 42;
