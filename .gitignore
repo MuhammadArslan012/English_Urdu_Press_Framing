@@ -38,3 +38,6 @@ data/interim/
 .cache/
 *.npy
 embeddings/
+
+# Excel lock files (created while a workbook is open)
+~$*
