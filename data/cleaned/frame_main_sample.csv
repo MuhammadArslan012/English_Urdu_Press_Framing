@@ -1,0 +1,281 @@
+﻿article_id,outlet,language,domain_category,word_count,part,in_agreement_set,assigned_to
+M0121,Dawn,English,Politics & Government,472,event_proposal,False,A
+M0406,Daily Express,Urdu,Science & Technology,129,event_proposal,False,B
+M0975,Daily Express,Urdu,Sports,379,random,True,A+B
+M0273,Jang,Urdu,Politics & Government,228,random,False,B
+M0700,The Express Tribune,English,Sports,213,event_proposal,False,B
+M0020,Dawn,English,Defence & Security,302,event_proposal,True,A+B
+M0620,Dawn,English,Entertainment & Culture,827,event_proposal,True,A+B
+M0994,Daily Express,Urdu,Science & Technology,219,event_proposal,False,A
+M0611,Dawn,English,Diplomacy & Foreign Affairs,375,event_proposal,False,A
+M0701,The Express Tribune,English,Sports,380,event_proposal,True,A+B
+M0026,Dawn,English,Courts & Crime,482,random,True,A+B
+M0341,Jang,Urdu,Politics & Government,91,event_proposal,False,A
+M0175,The Express Tribune,English,Unassigned,173,random,True,A+B
+M0038,Dawn,English,Unassigned,536,random,False,B
+M0138,The Express Tribune,English,Entertainment & Culture,629,event_proposal,False,A
+M0664,The Express Tribune,English,Business & Economy,138,random,True,A+B
+M0237,The Express Tribune,English,Unassigned,825,event_proposal,True,A+B
+M0334,Jang,Urdu,Defence & Security,370,event_proposal,False,B
+M0479,Daily Express,Urdu,Science & Technology,291,event_proposal,True,A+B
+M0609,Dawn,English,Politics & Government,656,event_proposal,True,A+B
+M0993,Daily Express,Urdu,Science & Technology,297,random,False,A
+M0958,Daily Express,Urdu,Sports,276,random,False,A
+M0636,The Express Tribune,English,Politics & Government,391,random,True,A+B
+M0955,Daily Express,Urdu,Sports,133,random,False,A
+M0148,The Express Tribune,English,Defence & Security,517,event_proposal,True,A+B
+M0293,Jang,Urdu,Courts & Crime,422,event_proposal,True,A+B
+M0245,The Express Tribune,English,Unassigned,1026,event_proposal,False,B
+M0274,Jang,Urdu,Defence & Security,168,event_proposal,False,B
+M0213,The Express Tribune,English,Business & Economy,314,random,True,A+B
+M0358,Jang,Urdu,Business & Economy,225,random,True,A+B
+M0147,The Express Tribune,English,Defence & Security,470,event_proposal,True,A+B
+M0414,Daily Express,Urdu,Unassigned,919,event_proposal,True,A+B
+M0199,The Express Tribune,English,Business & Economy,366,event_proposal,False,B
+M0531,Dawn,English,Health & Education,534,random,True,A+B
+M0610,Dawn,English,Politics & Government,320,event_proposal,False,A
+M0108,Dawn,English,Diplomacy & Foreign Affairs,480,event_proposal,True,A+B
+M0083,Dawn,English,Defence & Security,373,event_proposal,False,B
+M0092,Dawn,English,Business & Economy,820,event_proposal,True,A+B
+M0504,Dawn,English,Sports,361,event_proposal,True,A+B
+M0810,Jang,Urdu,Unassigned,200,event_proposal,False,A
+M0307,Jang,Urdu,Environment & Disaster,99,event_proposal,False,A
+M0419,Daily Express,Urdu,Defence & Security,214,random,True,A+B
+M0034,Dawn,English,Unassigned,404,random,True,A+B
+M0487,Daily Express,Urdu,Politics & Government,252,event_proposal,False,B
+M0922,Daily Express,Urdu,Business & Economy,470,event_proposal,False,B
+M0300,Jang,Urdu,Unassigned,244,random,True,A+B
+M0784,Jang,Urdu,Politics & Government,321,event_proposal,True,A+B
+M0012,Dawn,English,Health & Education,307,event_proposal,False,B
+M0775,Jang,Urdu,Environment & Disaster,203,random,False,B
+M0269,Jang,Urdu,Politics & Government,299,event_proposal,False,A
+M0322,Jang,Urdu,Politics & Government,336,event_proposal,False,B
+M0169,The Express Tribune,English,Defence & Security,287,event_proposal,False,A
+M0094,Dawn,English,Defence & Security,1028,event_proposal,False,A
+M0372,Jang,Urdu,Politics & Government,226,event_proposal,False,B
+M0637,The Express Tribune,English,Science & Technology,495,event_proposal,False,B
+M0070,Dawn,English,Defence & Security,747,event_proposal,True,A+B
+M0325,Jang,Urdu,Sports,247,event_proposal,True,A+B
+M0586,Dawn,English,Sports,780,event_proposal,True,A+B
+M0847,Jang,Urdu,Unassigned,127,event_proposal,False,A
+M0009,Dawn,English,Politics & Government,1332,event_proposal,False,A
+M0496,Daily Express,Urdu,Business & Economy,188,event_proposal,True,A+B
+M0144,The Express Tribune,English,Unassigned,380,random,False,A
+M0905,Daily Express,Urdu,Courts & Crime,204,event_proposal,False,B
+M0799,Jang,Urdu,Health & Education,158,event_proposal,False,B
+M0046,Dawn,English,Business & Economy,487,event_proposal,False,A
+M0021,Dawn,English,Defence & Security,1651,event_proposal,True,A+B
+M0705,The Express Tribune,English,Sports,237,event_proposal,True,A+B
+M0128,The Express Tribune,English,Sports,607,event_proposal,True,A+B
+M0047,Dawn,English,Business & Economy,301,event_proposal,True,A+B
+M0688,The Express Tribune,English,Sports,438,random,True,A+B
+M0361,Jang,Urdu,Unassigned,217,random,False,A
+M0243,The Express Tribune,English,Courts & Crime,465,event_proposal,False,A
+M0960,Daily Express,Urdu,Sports,180,random,False,B
+M0503,Dawn,English,Defence & Security,770,event_proposal,True,A+B
+M0602,Dawn,English,Health & Education,451,event_proposal,True,A+B
+M0768,Jang,Urdu,Entertainment & Culture,260,random,True,A+B
+M0904,Daily Express,Urdu,Politics & Government,1538,event_proposal,True,A+B
+M0914,Daily Express,Urdu,Science & Technology,88,event_proposal,True,A+B
+M0058,Dawn,English,Business & Economy,829,event_proposal,True,A+B
+M0430,Daily Express,Urdu,Courts & Crime,438,event_proposal,True,A+B
+M0695,The Express Tribune,English,Sports,583,random,False,A
+M0318,Jang,Urdu,Unassigned,81,event_proposal,False,B
+M0948,Daily Express,Urdu,Sports,205,event_proposal,True,A+B
+M0381,Daily Express,Urdu,Unassigned,112,event_proposal,False,A
+M0804,Jang,Urdu,Entertainment & Culture,284,event_proposal,True,A+B
+M0167,The Express Tribune,English,Environment & Disaster,350,event_proposal,True,A+B
+M0409,Daily Express,Urdu,Defence & Security,235,event_proposal,True,A+B
+M0606,Dawn,English,Unassigned,665,random,False,A
+M0129,The Express Tribune,English,Defence & Security,309,event_proposal,False,B
+M0772,Jang,Urdu,Unassigned,303,event_proposal,False,B
+M0342,Jang,Urdu,Unassigned,422,event_proposal,True,A+B
+M0170,The Express Tribune,English,Politics & Government,496,event_proposal,False,B
+M0263,Jang,Urdu,Entertainment & Culture,343,random,True,A+B
+M0604,Dawn,English,Politics & Government,593,event_proposal,True,A+B
+M0823,Jang,Urdu,Politics & Government,1084,event_proposal,False,A
+M0112,Dawn,English,Politics & Government,559,event_proposal,False,B
+M0894,Daily Express,Urdu,Courts & Crime,109,random,True,A+B
+M0304,Jang,Urdu,Politics & Government,314,event_proposal,True,A+B
+M0901,Daily Express,Urdu,Health & Education,477,event_proposal,True,A+B
+M0501,Dawn,English,Politics & Government,715,event_proposal,False,B
+M0956,Daily Express,Urdu,Sports,218,random,False,B
+M0433,Daily Express,Urdu,Diplomacy & Foreign Affairs,215,event_proposal,True,A+B
+M0707,The Express Tribune,English,Sports,376,event_proposal,False,B
+M0425,Daily Express,Urdu,Courts & Crime,469,event_proposal,False,B
+M0825,Jang,Urdu,Environment & Disaster,136,event_proposal,True,A+B
+M0429,Daily Express,Urdu,Politics & Government,241,event_proposal,False,A
+M0779,Jang,Urdu,Science & Technology,146,event_proposal,False,B
+M0255,Jang,Urdu,Sports,157,event_proposal,False,A
+M0443,Daily Express,Urdu,Science & Technology,257,event_proposal,True,A+B
+M0005,Dawn,English,Science & Technology,283,event_proposal,True,A+B
+M0394,Daily Express,Urdu,Science & Technology,194,event_proposal,False,A
+M0275,Jang,Urdu,Unassigned,98,event_proposal,True,A+B
+M0442,Daily Express,Urdu,Entertainment & Culture,309,event_proposal,True,A+B
+M0653,The Express Tribune,English,Politics & Government,1076,event_proposal,True,A+B
+M0682,The Express Tribune,English,Sports,584,event_proposal,True,A+B
+M0369,Jang,Urdu,Sports,159,event_proposal,True,A+B
+M0795,Jang,Urdu,Defence & Security,165,event_proposal,True,A+B
+M0963,Daily Express,Urdu,Sports,256,random,True,A+B
+M0842,Jang,Urdu,Unassigned,78,event_proposal,True,A+B
+M0566,Dawn,English,Sports,611,random,True,A+B
+M0450,Daily Express,Urdu,Business & Economy,428,event_proposal,True,A+B
+M0272,Jang,Urdu,Science & Technology,440,event_proposal,False,A
+M0571,Dawn,English,Sports,360,random,False,A
+M0107,Dawn,English,Courts & Crime,330,event_proposal,False,B
+M0916,Daily Express,Urdu,Business & Economy,451,random,True,A+B
+M0123,Dawn,English,Politics & Government,359,random,True,A+B
+M0974,Daily Express,Urdu,Sports,517,random,True,A+B
+M0817,Jang,Urdu,Defence & Security,157,event_proposal,True,A+B
+M0552,Dawn,English,Health & Education,423,event_proposal,False,B
+M0724,The Express Tribune,English,Defence & Security,361,event_proposal,False,B
+M0849,Jang,Urdu,Politics & Government,301,event_proposal,False,B
+M0233,The Express Tribune,English,Diplomacy & Foreign Affairs,711,event_proposal,False,A
+M0783,Jang,Urdu,Science & Technology,180,event_proposal,True,A+B
+M0324,Jang,Urdu,Unassigned,115,event_proposal,False,A
+M0826,Jang,Urdu,Sports,287,event_proposal,False,B
+M0029,Dawn,English,Defence & Security,1012,event_proposal,False,A
+M0124,Dawn,English,Politics & Government,528,event_proposal,False,A
+M0102,Dawn,English,Science & Technology,976,event_proposal,True,A+B
+M0760,Jang,Urdu,Business & Economy,185,random,False,A
+M0763,Jang,Urdu,Entertainment & Culture,157,random,True,A+B
+M0154,The Express Tribune,English,Politics & Government,323,event_proposal,True,A+B
+M0357,Jang,Urdu,Politics & Government,376,event_proposal,True,A+B
+M0813,Jang,Urdu,Courts & Crime,205,event_proposal,True,A+B
+M0928,Daily Express,Urdu,Politics & Government,582,event_proposal,True,A+B
+M0136,The Express Tribune,English,Health & Education,439,event_proposal,True,A+B
+M0549,Dawn,English,Politics & Government,380,random,False,A
+M0851,Jang,Urdu,Politics & Government,215,event_proposal,True,A+B
+M0576,Dawn,English,Unassigned,305,event_proposal,True,A+B
+M0098,Dawn,English,Unassigned,436,event_proposal,True,A+B
+M0765,Jang,Urdu,Courts & Crime,101,random,False,A
+M0605,Dawn,English,Defence & Security,820,event_proposal,False,B
+M0370,Jang,Urdu,Business & Economy,126,random,False,A
+M0001,Dawn,English,Science & Technology,1355,event_proposal,True,A+B
+M0939,Daily Express,Urdu,Politics & Government,542,random,False,B
+M0380,Daily Express,Urdu,Unassigned,56,event_proposal,True,A+B
+M0242,The Express Tribune,English,Sports,424,random,True,A+B
+M0621,Dawn,English,Unassigned,837,random,False,B
+M0374,Jang,Urdu,Politics & Government,481,event_proposal,True,A+B
+M0127,The Express Tribune,English,Defence & Security,411,event_proposal,True,A+B
+M0204,The Express Tribune,English,Business & Economy,998,event_proposal,True,A+B
+M0672,The Express Tribune,English,Science & Technology,345,event_proposal,False,B
+M0947,Daily Express,Urdu,Sports,177,event_proposal,False,A
+M0017,Dawn,English,Courts & Crime,527,random,False,B
+M0995,Daily Express,Urdu,Science & Technology,143,event_proposal,False,B
+M0022,Dawn,English,Business & Economy,811,event_proposal,True,A+B
+M0919,Daily Express,Urdu,Business & Economy,127,random,True,A+B
+M0375,Jang,Urdu,Entertainment & Culture,224,random,False,A
+M0101,Dawn,English,Unassigned,551,event_proposal,True,A+B
+M0259,Jang,Urdu,Science & Technology,159,random,True,A+B
+M0007,Dawn,English,Courts & Crime,563,event_proposal,False,B
+M0491,Daily Express,Urdu,Sports,143,event_proposal,True,A+B
+M0119,Dawn,English,Politics & Government,350,event_proposal,False,B
+M0801,Jang,Urdu,Unassigned,226,event_proposal,True,A+B
+M0739,The Express Tribune,English,Science & Technology,457,event_proposal,False,A
+M0814,Jang,Urdu,Politics & Government,303,event_proposal,False,B
+M0694,The Express Tribune,English,Sports,515,random,True,A+B
+M0601,Dawn,English,Science & Technology,654,event_proposal,True,A+B
+M0226,The Express Tribune,English,Sports,328,event_proposal,False,A
+M0568,Dawn,English,Sports,192,event_proposal,False,A
+M0507,Dawn,English,Entertainment & Culture,327,event_proposal,True,A+B
+M0489,Daily Express,Urdu,Politics & Government,258,random,True,A+B
+M0712,The Express Tribune,English,Sports,262,random,True,A+B
+M0257,Jang,Urdu,Politics & Government,178,event_proposal,True,A+B
+M0980,Daily Express,Urdu,Sports,101,random,True,A+B
+M0232,The Express Tribune,English,Sports,291,event_proposal,True,A+B
+M0146,The Express Tribune,English,Unassigned,843,event_proposal,True,A+B
+M0239,The Express Tribune,English,Sports,162,random,False,B
+M0702,The Express Tribune,English,Sports,314,event_proposal,False,A
+M0132,The Express Tribune,English,Health & Education,184,event_proposal,False,B
+M0495,Daily Express,Urdu,Politics & Government,149,event_proposal,False,B
+M0109,Dawn,English,Politics & Government,434,random,False,B
+M0690,The Express Tribune,English,Sports,443,event_proposal,False,A
+M0090,Dawn,English,Unassigned,223,event_proposal,True,A+B
+M0669,The Express Tribune,English,Business & Economy,558,random,True,A+B
+M0687,The Express Tribune,English,Sports,328,random,True,A+B
+M0313,Jang,Urdu,Science & Technology,103,event_proposal,True,A+B
+M0131,The Express Tribune,English,Science & Technology,943,event_proposal,True,A+B
+M0991,Daily Express,Urdu,Science & Technology,241,event_proposal,True,A+B
+M0395,Daily Express,Urdu,Diplomacy & Foreign Affairs,163,random,False,A
+M0149,The Express Tribune,English,Environment & Disaster,1037,event_proposal,False,A
+M0351,Jang,Urdu,Unassigned,105,event_proposal,True,A+B
+M0564,Dawn,English,Sports,806,random,False,B
+M0465,Daily Express,Urdu,Business & Economy,637,random,False,B
+M0978,Daily Express,Urdu,Sports,175,event_proposal,True,A+B
+M0736,The Express Tribune,English,Science & Technology,259,event_proposal,False,B
+M0140,The Express Tribune,English,Defence & Security,431,event_proposal,False,B
+M0619,Dawn,English,Unassigned,427,event_proposal,True,A+B
+M0890,Daily Express,Urdu,Entertainment & Culture,151,event_proposal,False,B
+M0522,Dawn,English,Unassigned,375,random,True,A+B
+M0006,Dawn,English,Health & Education,223,event_proposal,True,A+B
+M0396,Daily Express,Urdu,Health & Education,142,event_proposal,True,A+B
+M0157,The Express Tribune,English,Defence & Security,177,event_proposal,False,A
+M0555,Dawn,English,Defence & Security,429,event_proposal,True,A+B
+M0002,Dawn,English,Politics & Government,750,event_proposal,True,A+B
+M0639,The Express Tribune,English,Unassigned,465,random,False,B
+M0385,Daily Express,Urdu,Science & Technology,166,event_proposal,True,A+B
+M0152,The Express Tribune,English,Politics & Government,481,event_proposal,True,A+B
+M0758,Jang,Urdu,Science & Technology,204,event_proposal,True,A+B
+M0310,Jang,Urdu,Science & Technology,65,event_proposal,False,B
+M0530,Dawn,English,Courts & Crime,113,random,True,A+B
+M0122,Dawn,English,Unassigned,400,event_proposal,False,A
+M0360,Jang,Urdu,Business & Economy,226,random,True,A+B
+M0013,Dawn,English,Politics & Government,791,event_proposal,True,A+B
+M0797,Jang,Urdu,Unassigned,135,event_proposal,True,A+B
+M0933,Daily Express,Urdu,Unassigned,233,event_proposal,False,A
+M0392,Daily Express,Urdu,Politics & Government,239,random,False,A
+M0413,Daily Express,Urdu,Diplomacy & Foreign Affairs,126,event_proposal,False,A
+M0337,Jang,Urdu,Defence & Security,404,event_proposal,True,A+B
+M0321,Jang,Urdu,Business & Economy,127,event_proposal,False,B
+M0528,Dawn,English,Politics & Government,320,event_proposal,True,A+B
+M0156,The Express Tribune,English,Defence & Security,839,event_proposal,False,B
+M0332,Jang,Urdu,Unassigned,66,event_proposal,True,A+B
+M0019,Dawn,English,Unassigned,315,event_proposal,False,B
+M0041,Dawn,English,Politics & Government,270,event_proposal,False,B
+M0197,The Express Tribune,English,Defence & Security,354,event_proposal,True,A+B
+M0327,Jang,Urdu,Diplomacy & Foreign Affairs,167,event_proposal,False,A
+M0551,Dawn,English,Politics & Government,283,event_proposal,False,A
+M0052,Dawn,English,Business & Economy,614,event_proposal,True,A+B
+M0780,Jang,Urdu,Unassigned,110,event_proposal,True,A+B
+M0267,Jang,Urdu,Health & Education,166,event_proposal,True,A+B
+M0966,Daily Express,Urdu,Sports,104,random,True,A+B
+M0561,Dawn,English,Sports,530,event_proposal,False,A
+M0794,Jang,Urdu,Unassigned,316,random,True,A+B
+M0634,The Express Tribune,English,Politics & Government,182,random,False,A
+M0316,Jang,Urdu,Politics & Government,68,random,True,A+B
+M0228,The Express Tribune,English,Courts & Crime,486,event_proposal,True,A+B
+M0344,Jang,Urdu,Unassigned,126,random,True,A+B
+M0158,The Express Tribune,English,Courts & Crime,423,event_proposal,True,A+B
+M0398,Daily Express,Urdu,Politics & Government,303,event_proposal,True,A+B
+M0153,The Express Tribune,English,Politics & Government,1041,event_proposal,False,A
+M0781,Jang,Urdu,Science & Technology,140,random,False,A
+M0802,Jang,Urdu,Defence & Security,126,event_proposal,False,B
+M0853,Jang,Urdu,Unassigned,129,random,False,B
+M0870,Jang,Urdu,Business & Economy,160,event_proposal,False,A
+M0045,Dawn,English,Business & Economy,426,event_proposal,False,A
+M0086,Dawn,English,Health & Education,316,random,True,A+B
+M0855,Jang,Urdu,Politics & Government,143,event_proposal,False,B
+M0791,Jang,Urdu,Science & Technology,344,event_proposal,False,B
+M0171,The Express Tribune,English,Politics & Government,81,event_proposal,True,A+B
+M0151,The Express Tribune,English,Politics & Government,312,event_proposal,True,A+B
+M0062,Dawn,English,Business & Economy,237,random,False,B
+M0492,Daily Express,Urdu,Unassigned,515,random,False,A
+M0081,Dawn,English,Entertainment & Culture,506,event_proposal,True,A+B
+M0733,The Express Tribune,English,Science & Technology,1323,event_proposal,True,A+B
+M0892,Daily Express,Urdu,Sports,363,event_proposal,True,A+B
+M0335,Jang,Urdu,Business & Economy,113,random,True,A+B
+M0668,The Express Tribune,English,Defence & Security,373,event_proposal,True,A+B
+M0537,Dawn,English,Politics & Government,656,event_proposal,False,A
+M0680,The Express Tribune,English,Health & Education,160,event_proposal,True,A+B
+M0376,Daily Express,Urdu,Entertainment & Culture,225,event_proposal,True,A+B
+M0326,Jang,Urdu,Defence & Security,331,event_proposal,False,A
+M0135,The Express Tribune,English,Sports,387,random,True,A+B
+M0488,Daily Express,Urdu,Diplomacy & Foreign Affairs,310,event_proposal,True,A+B
+M0790,Jang,Urdu,Environment & Disaster,273,random,True,A+B
+M0075,Dawn,English,Politics & Government,414,event_proposal,False,A
+M0856,Jang,Urdu,Courts & Crime,186,event_proposal,False,A
+M0266,Jang,Urdu,Science & Technology,118,event_proposal,False,B
+M0397,Daily Express,Urdu,Unassigned,188,event_proposal,True,A+B
+M0476,Daily Express,Urdu,Sports,221,random,False,A
+M0382,Daily Express,Urdu,Courts & Crime,291,event_proposal,False,B

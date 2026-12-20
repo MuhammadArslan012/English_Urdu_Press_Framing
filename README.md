@@ -38,6 +38,7 @@ data/
     annotator_A.xlsx, annotator_B.xlsx  pairs + review sheet + full article texts, drop-down labels
     team_merges.xlsx                    the 11 merge suggestions, decided together
     frames_pilot_A.xlsx, frames_pilot_B.xlsx  frame pilot: 30 articles, outlet hidden, drop-down frames
+    frames_main_A.xlsx, frames_main_B.xlsx    final frame sample: 280 articles (150 shared + 65 each), after the pilot
   interim/                          re-fetch results, duplicates (gitignored)
   raw_html/                         HTML cache of re-fetched pages (gitignored)
 src/
@@ -97,7 +98,7 @@ and logged). Outputs are deterministic (fixed seed 42, ties broken by name).
 | `boilerplate.py`, `normalize.py`, `language.py`, `dedup.py`, `taxonomy.py`, `entities.py`, `embed.py`, `schema.py`, `clean.py` | Phase 2: cleaning |
 | `event_review.py` | Phase 3: cluster diagnostics, proposed events, merge suggestions, review sheet, pair sample |
 | `annotation_workbooks.py` | builds the Excel workbooks in `data/annotation/` (never overwrites a filled one) |
-| `frame_workbooks.py` | frame workbooks (pilot now, main after event verification), frame kappa, adjudication, gold labels |
+| `frame_workbooks.py` | frame workbooks (pilot; main = 205 event-proposal + 75 random articles), frame kappa, adjudication, gold labels |
 | `compute_agreement.py` | after human review: Cohen's kappa, adjudication workbook, final `verified_events.csv` |
 
 ## Human event review (next step)

@@ -9,7 +9,7 @@ automatic (LLM-assisted) frame detection works (frame classification F1), and ho
 | Stage | Annotator A | Annotator B |
 |---|---|---|
 | Pilot (now, 30 articles) | `data/annotation/frames_pilot_A.xlsx` | `data/annotation/frames_pilot_B.xlsx` |
-| Main (after the events are verified) | `data/annotation/frames_main_A.xlsx` | `data/annotation/frames_main_B.xlsx` |
+| Main (only after the pilot is discussed, 215 articles each) | `data/annotation/frames_main_A.xlsx` | `data/annotation/frames_main_B.xlsx` |
 
 **Time:** about 3–4 minutes per article (read it, answer the test questions, choose the frame).
 
@@ -153,10 +153,19 @@ articles outside every proposed event, so they are never reused in the main samp
 - If many articles fit no frame well (for example many security-angle stories), the team may add **one** frame,
   with a definition and test questions in §2. The list is fixed after the pilot and not changed again.
 
-**Step 2: main labelling.** The articles of the verified events, built with
-`python -m src.cleaning.frame_workbooks build --sample main` once `data/cleaned/verified_events.csv` exists. Both
-annotators label the same articles (up to 150); if there are more, both label a shared random 150 for agreement
-(`in_agreement_set = yes`) and the rest is split between A and B.
+**Step 2: main labelling (start only after the pilot meeting).** 280 articles, 140 English and 140 Urdu (list:
+`data/cleaned/frame_main_sample.csv`):
+- **205 event articles:** every priority-1 article the machine linked to a proposed event. The verified events will
+  come from these, so the English vs Urdu framing comparison can use human labels. (The 4 articles used as examples
+  in this codebook are left out, because you have already seen suggested answers for them.)
+- **75 random articles** from the rest of the corpus, so that every frame has enough examples for a fair F1 score.
+
+Each workbook has **215 rows**: **150 shared** (`in_agreement_set = yes`, labelled by both of you, for kappa) and
+**65 of your own** (`no`, labelled only by you). Label all 215 the same way; the column only tells the analysis
+which rows to compare. About 12–13 hours each; spread it over two weeks.
+
+If the pilot meeting changes the frame list (an added frame), the main workbooks are rebuilt **before anyone starts**:
+`python -m src.cleaning.frame_workbooks build --sample main --force` (after updating `FRAMES` in the code).
 
 **Step 3: agreement and adjudication.** `python -m src.cleaning.frame_workbooks agree --sample main` computes
 kappa (aim: ≥ 0.60) and writes `frames_main_adjudication.xlsx`. Meet and choose `final_dominant_frame` (and

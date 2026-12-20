@@ -4,7 +4,7 @@ Frame annotation workbooks (one per annotator) and frame agreement.
 Codebook: outputs/frame_annotation_guidelines.md (Semetko & Valkenburg generic frames + none).
 
     python -m src.cleaning.frame_workbooks build --sample pilot     # now: 30 articles outside every proposed event
-    python -m src.cleaning.frame_workbooks build --sample main      # after verified_events.csv exists
+    python -m src.cleaning.frame_workbooks build --sample main      # the final sample (label after the pilot)
     python -m src.cleaning.frame_workbooks agree --sample pilot     # kappa + adjudication workbook
 
 Build writes data/annotation/frames_<sample>_A.xlsx and frames_<sample>_B.xlsx: sheets Instructions | Frames |
@@ -14,8 +14,13 @@ Never overwrites an existing workbook without --force.
 Pilot sample (seed 42): 15 English + 15 Urdu articles (Dawn 8, Tribune 7, Jang 7, Daily Express 8), in the date
 window, sampling_role = background, not in the event review sheet (so never part of a verified event), 60-700 words,
 spread over topics, excluding the articles used as examples in the guidelines.
-Main sample: every article of data/cleaned/verified_events.csv. Up to MAIN_SHARED articles both annotators label
-all; above that, a shared random MAIN_SHARED (for agreement) and the rest split between A and B.
+Main sample (MAIN_TARGET = 280, built before event verification so labelling can start right after the pilot):
+  * part "event_proposal": every priority-1 review-sheet article the machine linked to a proposed event
+    (proposed_status confirmed or uncertain); verified events can only come from proposals, and nearly all from these;
+  * part "random": a random top-up from the other in-window background articles (60-1000 words), filling each
+    language up to MAIN_TARGET/2 and spread evenly over its two outlets, so per-frame F1 has enough examples.
+  Pilot articles and the guideline examples are excluded. Both annotators label a shared random MAIN_SHARED
+  (stratified by language and part; for agreement) and the rest is split between A and B.
 
 Agree reads both filled workbooks, reports Cohen's kappa on dominant_frame (outputs/frame_<sample>_agreement.md /
 .json), and writes data/annotation/frames_<sample>_adjudication.xlsx for the disagreements (never overwritten).
@@ -43,6 +48,8 @@ GUIDELINE_EXAMPLES = {"M0650", "M0198", "M0003", "M0224", "M0645"}
 PILOT_QUOTA = {"Dawn": 8, "The Express Tribune": 7, "Jang": 7, "Daily Express": 8}
 PILOT_WORDS = (60, 700)
 MAIN_SHARED = 150
+MAIN_TARGET = 280
+RANDOM_WORDS = (60, 1000)
 FRAME_LEAD_CHARS = 900
 
 INSTRUCTIONS = [
@@ -86,13 +93,37 @@ def pilot_sample(clean: pd.DataFrame, review: pd.DataFrame, seed=C.RANDOM_SEED) 
     return out.drop(columns="_rank").reset_index(drop=True)
 
 
-def main_assignment(verified: pd.DataFrame, clean: pd.DataFrame, seed=C.RANDOM_SEED):
+def main_sample(clean: pd.DataFrame, review: pd.DataFrame, exclude: set, seed=C.RANDOM_SEED) -> pd.DataFrame:
+    p1 = review[(review["review_priority"] == "1") & (review["proposed_status"] != "different_events")]
+    ev = clean[clean["article_id"].isin(p1["article_id"]) & ~clean["article_id"].isin(exclude | GUIDELINE_EXAMPLES)]
+    ev = ev.assign(part="event_proposal")
+    wc = pd.to_numeric(clean["word_count"], errors="coerce")
+    pool = clean[(clean["sampling_role"] == "background") & (clean["in_window"] == "True")
+                 & ~clean["article_id"].isin(review["article_id"]) & ~clean["article_id"].isin(exclude | GUIDELINE_EXAMPLES)
+                 & wc.between(*RANDOM_WORDS)].sample(frac=1, random_state=seed)
+    picks = []
+    for lang, g in pool.groupby("language"):
+        need = max(0, MAIN_TARGET // 2 - int((ev["language"] == lang).sum()))
+        outlets = sorted(g["outlet"].unique())
+        g = g.assign(_k=g.groupby("outlet").cumcount()).sort_values(["_k", "outlet"], kind="stable")  # alternate outlets
+        if len(g) < need:
+            raise ValueError(f"main: only {len(g)} eligible {lang} articles for the top-up, need {need}")
+        picks.append(g.head(need).drop(columns="_k"))
+    out = pd.concat([ev] + [x.assign(part="random") for x in picks])
+    return out.sample(frac=1, random_state=seed).reset_index(drop=True)
+
+
+def main_assignment(arts: pd.DataFrame, seed=C.RANDOM_SEED):
     """article ids for A and for B. All shared if <= MAIN_SHARED, else shared sample + the rest split."""
-    ids = clean[clean["article_id"].isin(verified["article_id"])].sample(frac=1, random_state=seed)
+    ids = arts.sample(frac=1, random_state=seed)
     if len(ids) <= MAIN_SHARED:
         return list(ids["article_id"]), list(ids["article_id"]), set(ids["article_id"])
-    shared = (ids.groupby("language", group_keys=False)
+    strata = [c for c in ["language", "part"] if c in ids]
+    shared = (ids.groupby(strata, group_keys=False)
                  .apply(lambda g: g.head(round(MAIN_SHARED * len(g) / len(ids)))))
+    if len(shared) != MAIN_SHARED:   # rounding: fix up to exactly MAIN_SHARED
+        extra = ids[~ids["article_id"].isin(shared["article_id"])]
+        shared = pd.concat([shared, extra]).head(MAIN_SHARED) if len(shared) < MAIN_SHARED else shared.head(MAIN_SHARED)
     rest = ids[~ids["article_id"].isin(shared["article_id"])]
     a = list(shared["article_id"]) + list(rest["article_id"].iloc[0::2])
     b = list(shared["article_id"]) + list(rest["article_id"].iloc[1::2])
@@ -141,11 +172,15 @@ def build(sample="pilot", force=False, out_dir=None):
         save_csv(arts[["article_id", "outlet", "language", "domain_category", "word_count"]],
                  C.CLEAN_DIR / "frame_pilot_sample.csv")
     else:
-        vpath = C.CLEAN_DIR / "verified_events.csv"
-        if not vpath.exists():
-            raise SystemExit("main sample needs data/cleaned/verified_events.csv: finish the event review first")
-        a_ids, b_ids, shared = main_assignment(load_csv(vpath), clean)
-        idx = clean.set_index("article_id")
+        pilot = set(load_csv(C.CLEAN_DIR / "frame_pilot_sample.csv")["article_id"])
+        arts = main_sample(clean, load_csv(C.CLEAN_DIR / "event_review_sheet.csv"), pilot)
+        a_ids, b_ids, shared = main_assignment(arts)
+        arts["in_agreement_set"] = arts["article_id"].isin(shared)
+        arts["assigned_to"] = arts["article_id"].map(
+            lambda x: "A+B" if x in shared else ("A" if x in set(a_ids) else "B"))
+        save_csv(arts[["article_id", "outlet", "language", "domain_category", "word_count", "part",
+                       "in_agreement_set", "assigned_to"]], C.CLEAN_DIR / "frame_main_sample.csv")
+        idx = arts.set_index("article_id")
         sets = {"A": (idx.loc[a_ids].reset_index(), shared), "B": (idx.loc[b_ids].reset_index(), shared)}
     for who, (arts, shared) in sets.items():
         path = out / f"frames_{sample}_{who}.xlsx"

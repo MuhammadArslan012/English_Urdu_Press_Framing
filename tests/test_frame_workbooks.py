@@ -97,9 +97,22 @@ def test_bad_frame_label_rejected(tmp_path):
 
 def test_main_assignment_shares_agreement_set():
     clean = _clean(60)
-    verified = pd.DataFrame({"article_id": clean["article_id"]})
-    a, b, shared = FW.main_assignment(verified, clean)
+    a, b, shared = FW.main_assignment(clean)
     assert len(shared) == FW.MAIN_SHARED
     assert shared <= set(a) and shared <= set(b)
     assert not (set(a) - shared) & (set(b) - shared)                       # the rest is split, not duplicated
     assert len(set(a) | set(b)) == len(clean)
+
+
+def test_main_sample_parts_and_exclusions(monkeypatch):
+    monkeypatch.setattr(FW, "MAIN_TARGET", 40)
+    clean = _clean(30)
+    ids = list(clean["article_id"])
+    review = pd.DataFrame({"article_id": ids[3:13] + ids[63:66], "review_priority": ["1"] * 10 + ["2"] * 3,
+                           "proposed_status": ["confirmed_same_event"] * 8 + ["different_events"] * 2 + ["uncertain_needs_review"] * 3})
+    s = FW.main_sample(clean, review, exclude={ids[3]})
+    ev = s[s.part == "event_proposal"]
+    assert set(ev.article_id) == set(ids[4:11])                 # priority 1, not different_events, not excluded
+    assert not set(s.article_id) & ({ids[3], ids[11], ids[12]} | set(ids[63:66]))
+    assert s.language.value_counts().to_dict() == {"English": 20, "Urdu": 20}
+    assert s.article_id.is_unique
