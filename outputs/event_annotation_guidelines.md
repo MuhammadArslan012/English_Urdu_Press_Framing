@@ -139,6 +139,12 @@ It never overwrites an existing workbook unless given `--force`.
 
 ## 5. Hard cases (add your team's decisions here)
 
+- **Linked merge decisions (Step 6).** Some proposals appear in more than one row of `team_merges.xlsx`, and every
+  `merge` is applied transitively: PE_014 is suggested for merging into **both** PE_003 (Fazl's residence sealed) and
+  PE_004 (Bilawal and the referendum). Choosing `merge` in both rows joins PE_003, PE_004 and PE_014 into one event.
+  Read the linked rows (PE_003, PE_004, PE_014, PE_030, PE_032, PE_046) together and decide them as a set.
+  In that file the `_a` columns describe `merge_into` and the `_b` columns describe `proposed_event_id`.
+
 - **Running stories with several developments** (PE_003: Fazl's residence sealed on 28 Nov, reports of his son's
   arrest (denied by police), his move to hospital on 29–30 Nov, a petition in the Islamabad High Court on 30 Nov). Decide *as a team, before
   labelling*, whether the event is "the sealing of the residence" (then hospital and court items are

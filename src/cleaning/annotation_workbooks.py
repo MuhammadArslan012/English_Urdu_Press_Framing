@@ -111,8 +111,9 @@ def _write_rows(ws, df, columns, rtl_cols=(), urdu_row=None):
     ws.auto_filter.ref = ws.dimensions
 
 
-def _articles_sheet(wb, clean, ids):
-    """Full cleaned text, one paragraph per row. Returns article_id -> row of its title line."""
+def _articles_sheet(wb, clean, ids, hide_source=False):
+    """Full cleaned text, one paragraph per row. Returns article_id -> row of its title line.
+    hide_source: leave out outlet and URL (frame labelling is blind to the newspaper)."""
     ws = wb.create_sheet(ARTICLES_SHEET)
     _header(ws, ["article_id", "paragraph"], {"article_id": 12, "paragraph": 120})
     ws.freeze_panes = "A2"
@@ -120,7 +121,10 @@ def _articles_sheet(wb, clean, ids):
     sub = clean[clean["article_id"].isin(ids)].sort_values("article_id")
     for a in sub.itertuples():
         ur = a.language == "Urdu"
-        ws.append([a.article_id, _safe(f"{a.title}   [{a.outlet} | {a.publication_date or 'date unknown'} | {a.url}]")])
+        source = "" if hide_source else f"{a.outlet} | "
+        tail = f"   [{a.publication_date or 'date unknown'}]" if hide_source else \
+            f"   [{source}{a.publication_date or 'date unknown'} | {a.url}]"
+        ws.append([a.article_id, _safe(f"{a.title}{tail}")])
         r = ws.max_row
         row_of[a.article_id] = r
         for col in (1, 2):
