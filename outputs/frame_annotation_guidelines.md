@@ -1,4 +1,4 @@
-# Frame annotation guidelines (codebook, version 0.1: before pilot)
+# Frame annotation guidelines (codebook, version 1.0)
 
 For the two team members who label frames. Your labels are the **human gold standard**: they measure how well the
 automatic (LLM-assisted) frame detection works (frame classification F1), and how far two people agree
@@ -8,8 +8,7 @@ automatic (LLM-assisted) frame detection works (frame classification F1), and ho
 
 | Stage | Annotator A | Annotator B |
 |---|---|---|
-| Pilot (now, 30 articles) | `data/annotation/frames_pilot_A.xlsx` | `data/annotation/frames_pilot_B.xlsx` |
-| Main (only after the pilot is discussed, 215 articles each) | `data/annotation/frames_main_A.xlsx` | `data/annotation/frames_main_B.xlsx` |
+| Workbook (215 articles each) | `data/annotation/frames_main_A.xlsx` | `data/annotation/frames_main_B.xlsx` |
 
 **Time:** about 3–4 minutes per article (read it, answer the test questions, choose the frame).
 
@@ -114,7 +113,7 @@ The **newspaper's name and web address are hidden**, so that what you expect of 
 few articles name their own paper in the text, e.g. "told The Express Tribune"; ignore it.) You will still see
 whether an article is English or Urdu; judge both by the same rules.
 
-## 5. Hard cases (decisions so far; the pilot will add more)
+## 5. Hard cases (decisions so far; the checkpoint meeting will add more)
 
 - **Sports.** A routine match report or result ("Pakistan beat X by 5 wickets") is `none`, even though it has
   winners and losers. It is `conflict` only if the article stresses a dispute (a row with the board, an accusation of
@@ -140,34 +139,28 @@ whether an article is English or Urdu; judge both by the same rules.
 
 ## 7. Process
 
-**Step 1: pilot (30 articles, about 2 hours each).** Both annotators label the same 30 articles: 15 English
-(Dawn 8, Tribune 7) and 15 Urdu (Jang 7, Daily Express 8), spread over topics, chosen at random (seed 42) from
-articles outside every proposed event, so they are never reused in the main sample (list:
-`data/cleaned/frame_pilot_sample.csv`). Then:
-- compute agreement (person running the analysis):
-  `python -m src.cleaning.frame_workbooks agree --sample pilot`
-  → `outputs/frame_pilot_agreement.md` (kappa on `dominant_frame`, a table of which frames get confused) and
-  `data/annotation/frames_pilot_adjudication.xlsx` (the disagreements);
-- meet, go through every disagreement, and find out *why*: an unclear definition, or a missing hard case?
-- write each decision into §5, and update the version number at the top.
-- If many articles fit no frame well (for example many security-angle stories), the team may add **one** frame,
-  with a definition and test questions in §2. The list is fixed after the pilot and not changed again.
+The team decided to skip a separate pilot and label the final sample directly. The frame list in §2 is therefore
+**fixed**; the checkpoint below takes the pilot's place for catching misunderstandings early.
 
-**Step 2: main labelling (start only after the pilot meeting).** 280 articles, 140 English and 140 Urdu (list:
-`data/cleaned/frame_main_sample.csv`):
+**Step 1: label the final sample.** 280 articles, 140 English and 140 Urdu (list: `data/cleaned/frame_main_sample.csv`):
 - **205 event articles:** every priority-1 article the machine linked to a proposed event. The verified events will
   come from these, so the English vs Urdu framing comparison can use human labels. (The 4 articles used as examples
   in this codebook are left out, because you have already seen suggested answers for them.)
 - **75 random articles** from the rest of the corpus, so that every frame has enough examples for a fair F1 score.
 
-Each workbook has **215 rows**: **150 shared** (`in_agreement_set = yes`, labelled by both of you, for kappa) and
-**65 of your own** (`no`, labelled only by you). Label all 215 the same way; the column only tells the analysis
-which rows to compare. About 12–13 hours each; spread it over two weeks.
+Each workbook has **215 rows**. **Rows 1–150 are shared** (`in_agreement_set = yes`, the same articles in the same
+order in both workbooks, labelled by both of you, for kappa); **rows 151–215 are your own** (`no`, labelled only by
+you). Label all 215 the same way. Work **from row 1 downwards**. About 12–13 hours each; spread it over two weeks.
 
-If the pilot meeting changes the frame list (an added frame), the main workbooks are rebuilt **before anyone starts**:
-`python -m src.cleaning.frame_workbooks build --sample main --force` (after updating `FRAMES` in the code).
+**Step 2: checkpoint after rows 1–30 (30 minutes, together).** When both of you have labelled rows 1–30 (15 English,
+15 Urdu), stop and send your workbooks. The person running the analysis runs
+`python -m src.cleaning.frame_workbooks agree --sample main --checkpoint --workbook-a <A's file> --workbook-b <B's file>`
+→ `outputs/frame_main_checkpoint.md`: agreement so far and a table of which frames get confused. Meet, go through the
+disagreements and find out *why*: an unclear definition, or a missing hard case? Write each decision into §5. Then
+**re-check your own rows 1–30 against the new §5 decisions** (change a label only where a written decision says so,
+not to match the other person) and continue from row 31. The frame list itself is not changed.
 
-**Step 3: agreement and adjudication.** `python -m src.cleaning.frame_workbooks agree --sample main` computes
+**Step 3: agreement and adjudication (after all rows are done).** `python -m src.cleaning.frame_workbooks agree --sample main` computes
 kappa (aim: ≥ 0.60) and writes `frames_main_adjudication.xlsx`. Meet and choose `final_dominant_frame` (and
 optionally `final_secondary_frame`) for every row, then run
 `python -m src.cleaning.frame_workbooks agree --sample main --adjudication data/annotation/frames_main_adjudication.xlsx`

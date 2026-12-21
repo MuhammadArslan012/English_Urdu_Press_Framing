@@ -116,3 +116,20 @@ def test_main_sample_parts_and_exclusions(monkeypatch):
     assert not set(s.article_id) & ({ids[3], ids[11], ids[12]} | set(ids[63:66]))
     assert s.language.value_counts().to_dict() == {"English": 20, "Urdu": 20}
     assert s.article_id.is_unique
+
+
+def test_checkpoint_writes_no_adjudication(tmp_path, monkeypatch):
+    arts = _clean().head(4)
+    ids = list(arts["article_id"])
+    a, b = tmp_path / "A.xlsx", tmp_path / "B.xlsx"
+    for who, p in [("A", a), ("B", b)]:
+        FW.build_frame_workbook(p, who, "main", arts)
+    _label(a, {ids[0]: "conflict", ids[1]: "economic"})          # partly labelled
+    _label(b, {ids[0]: "none", ids[1]: "economic"})
+    monkeypatch.setattr(FW.C, "OUTPUTS_DIR", tmp_path / "out")
+    monkeypatch.setattr(FW, "ANNOTATION_DIR", tmp_path / "ann")
+    (tmp_path / "out").mkdir()
+    rep, gold = FW.agree("main", a, b, write=True, checkpoint=True)
+    assert rep["articles_labelled_by_both"] == 2 and rep["disagreements"] == 1 and gold is None
+    assert (tmp_path / "out" / "frame_main_checkpoint.md").exists()
+    assert not (tmp_path / "ann").exists()                        # no adjudication workbook created

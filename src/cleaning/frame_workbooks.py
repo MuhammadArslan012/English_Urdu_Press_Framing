@@ -3,9 +3,10 @@ Frame annotation workbooks (one per annotator) and frame agreement.
 
 Codebook: outputs/frame_annotation_guidelines.md (Semetko & Valkenburg generic frames + none).
 
-    python -m src.cleaning.frame_workbooks build --sample pilot     # now: 30 articles outside every proposed event
-    python -m src.cleaning.frame_workbooks build --sample main      # the final sample (label after the pilot)
-    python -m src.cleaning.frame_workbooks agree --sample pilot     # kappa + adjudication workbook
+    python -m src.cleaning.frame_workbooks build --sample main                  # the workbooks the team labels
+    python -m src.cleaning.frame_workbooks agree --sample main --checkpoint     # early check after rows 1-30
+    python -m src.cleaning.frame_workbooks agree --sample main                  # kappa + adjudication workbook
+    (--sample pilot still builds the 30-article pilot; the team skipped it and labels the main sample directly)
 
 Build writes data/annotation/frames_<sample>_A.xlsx and frames_<sample>_B.xlsx: sheets Instructions | Frames |
 Articles. The newspaper's name and URL are hidden (labelling is blind to the outlet); language is visible.
@@ -59,6 +60,11 @@ INSTRUCTIONS = [
      "Read it fully before you start; keep the Quick reference (section 8) next to you.", False),
     ("Work ALONE. No ChatGPT, Claude or other AI tool, and no machine translation: your labels are the yardstick "
      "the AI is measured against.", False),
+    ("", False),
+    ("ORDER: work from row 1 downwards. Rows 1-150 are the same articles, in the same order, for both annotators "
+     "(in_agreement_set = yes); the remaining rows are yours alone.", True),
+    ("CHECKPOINT: when you reach row 30, stop and send your workbook. The team meets once to compare rows 1-30 "
+     "(codebook section 7, step 2), then you continue from row 31.", True),
     ("", False),
     ("For every row in sheet Frames:", True),
     ("1. Read the title and lead; click 'read full text' and read the article (at least the first half).", False),
@@ -124,6 +130,7 @@ def main_assignment(arts: pd.DataFrame, seed=C.RANDOM_SEED):
     if len(shared) != MAIN_SHARED:   # rounding: fix up to exactly MAIN_SHARED
         extra = ids[~ids["article_id"].isin(shared["article_id"])]
         shared = pd.concat([shared, extra]).head(MAIN_SHARED) if len(shared) < MAIN_SHARED else shared.head(MAIN_SHARED)
+    shared = ids[ids["article_id"].isin(shared["article_id"])]   # random order, languages mixed (not grouped)
     rest = ids[~ids["article_id"].isin(shared["article_id"])]
     a = list(shared["article_id"]) + list(rest["article_id"].iloc[0::2])
     b = list(shared["article_id"]) + list(rest["article_id"].iloc[1::2])
@@ -172,8 +179,11 @@ def build(sample="pilot", force=False, out_dir=None):
         save_csv(arts[["article_id", "outlet", "language", "domain_category", "word_count"]],
                  C.CLEAN_DIR / "frame_pilot_sample.csv")
     else:
-        pilot = set(load_csv(C.CLEAN_DIR / "frame_pilot_sample.csv")["article_id"])
-        arts = main_sample(clean, load_csv(C.CLEAN_DIR / "event_review_sheet.csv"), pilot)
+        review = load_csv(C.CLEAN_DIR / "event_review_sheet.csv")
+        # the pilot was dropped (main labelling starts directly), but its articles were excluded when the main sample
+        # was drawn; pilot_sample is deterministic, so recomputing it keeps the main sample reproducible
+        pilot = set(pilot_sample(clean, review)["article_id"])
+        arts = main_sample(clean, review, pilot)
         a_ids, b_ids, shared = main_assignment(arts)
         arts["in_agreement_set"] = arts["article_id"].isin(shared)
         arts["assigned_to"] = arts["article_id"].map(
@@ -244,7 +254,9 @@ def build_frame_adjudication(path, dis: pd.DataFrame, clean: pd.DataFrame):
     wb.save(path)
 
 
-def agree(sample="pilot", workbook_a=None, workbook_b=None, adjudication=None, write=True):
+def agree(sample="pilot", workbook_a=None, workbook_b=None, adjudication=None, write=True, checkpoint=False):
+    """checkpoint=True: an early check on the rows both have labelled so far. Writes only
+    outputs/frame_<sample>_checkpoint.md/.json: no adjudication workbook, no gold labels."""
     wa = workbook_a or ANNOTATION_DIR / f"frames_{sample}_A.xlsx"
     wb_ = workbook_b or ANNOTATION_DIR / f"frames_{sample}_B.xlsx"
     a, b = read_table(wa, FRAMES_SHEET), read_table(wb_, FRAMES_SHEET)
@@ -269,7 +281,14 @@ def agree(sample="pilot", workbook_a=None, workbook_b=None, adjudication=None, w
         gold = g[["article_id", "language", "gold_dominant_frame", "gold_secondary_frame",
                   "dominant_frame_a", "dominant_frame_b"]]
 
-    if write:
+    if write and checkpoint:
+        name = f"frame_{sample}_checkpoint"
+        (C.OUTPUTS_DIR / f"{name}.json").write_text(json.dumps(report, indent=2, default=str), encoding="utf-8")
+        (C.OUTPUTS_DIR / f"{name}.md").write_text("\n".join(
+            [f"# Frame annotation checkpoint ({sample})", "", "Early agreement on the rows both annotators have labelled "
+             "so far. Generated by `src/cleaning/frame_workbooks.py agree --checkpoint`.", "", "```json",
+             json.dumps(report, indent=2, default=str), "```", ""]), encoding="utf-8")
+    elif write:
         out_json = C.OUTPUTS_DIR / f"frame_{sample}_agreement.json"
         out_json.write_text(json.dumps(report, indent=2, default=str), encoding="utf-8")
         (C.OUTPUTS_DIR / f"frame_{sample}_agreement.md").write_text("\n".join(
@@ -296,8 +315,10 @@ if __name__ == "__main__":
     ap.add_argument("--workbook-a")
     ap.add_argument("--workbook-b")
     ap.add_argument("--adjudication", help="agree: filled frames_<sample>_adjudication.xlsx")
+    ap.add_argument("--checkpoint", action="store_true",
+                    help="agree: early check on the rows labelled so far; writes only the checkpoint report")
     a = ap.parse_args()
     if a.command == "build":
         build(a.sample, force=a.force)
     else:
-        agree(a.sample, a.workbook_a, a.workbook_b, a.adjudication)
+        agree(a.sample, a.workbook_a, a.workbook_b, a.adjudication, checkpoint=a.checkpoint)
