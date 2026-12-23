@@ -1,3 +1,9 @@
+## overview
+**Interpretation.** The clean file keeps all 1,000 rows (982 included, 18 rejected duplicates flagged rather than deleted) and adds 31 engineered columns to the 15 original ones. The two languages are almost balanced (483 English, 499 Urdu), but English articles are about twice as long as Urdu ones (median 428 vs 185 words), a difference every later measure has to account for.
+
+## features
+**Interpretation.** Most engineered columns are filled for every article; the sparse ones are sparse by design. `event_date_candidate` (4.8%) is filled only where the lead states an explicit date, `possible_translation_of` (0.8%) only for the 4 flagged translation pairs, `proposed_event_id` (33.6%, i.e. 330 articles) only for members of a proposed event, and `duplicate_of` is empty for included articles because only the rejected copies carry it. The e5 embeddings (982 × 768) and the anchors are the features that make English–Urdu matching possible.
+
 ## summary
 **Interpretation.** Cleaning removed 18 of 1,000 rows, all duplicates and 17 of them Dawn web/print copies of the same story. The big change is Jang: mean length fell from 1,850.7 to 180.1 words because the stored text was mostly ticker contamination, and its body now comes from the re-fetched page. Jang's 150 missing and 100 unreliable dates were replaced by page dates; 2 remain missing.
 
@@ -32,7 +38,7 @@
 **Interpretation.** 14 of 18 duplicates are within one outlet; 4 are the same wire story run by two outlets and can be restored from the rejection log. Only 4 Tribune–Daily Express pairs are flagged as likely translations (cosine 0.885–0.937, same or next day, shared numbers), so same-group translation is rare in this sample.
 
 ## keywords
-**Interpretation.** Every outlet's most widespread words are general political vocabulary (government, minister; حکومت, وزیر). Jang shows more law-and-order and local terms (پولیس, کراچی), consistent with its larger Courts & Crime share; these are descriptions, not frames.
+**Interpretation.** Every outlet's most widespread words are general political vocabulary (government, minister; حکومت, وزیر). Jang's top 15 includes پولیس (police, in 14.9% of its articles), but Daily Express uses it just as widely (15.2%), so single-word lists do not separate the outlets; they describe content, not frames.
 
 ## funnel
 **Interpretation.** 334 pages were re-fetched (all 250 Jang plus 84 checks elsewhere); the re-fetched body replaced the stored one for 248 Jang articles, while the other outlets kept their stored text because it was confirmed complete. 18 rows were rejected, leaving 982.

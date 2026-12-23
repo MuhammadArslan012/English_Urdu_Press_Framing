@@ -86,8 +86,8 @@ Checked against the detailed task specification for the first 20% (Phases 0–6 
 
 | Requirement | Status | Evidence |
 |---|---|---|
-| Rename the initial notebook to `notebooks/01_eda_initial.ipynb` | ✅ | (+ teammates' `01b_eda_initial_fixed.ipynb`) |
-| All 12 required charts, PNG in `outputs/figures/` | ✅ | figures 01–12 |
+| Rename the initial notebook to `notebooks/01_eda_initial.ipynb` | ✅ → replaced | done, later removed by team decision together with `01b` and `02`; one EDA notebook remains: `notebooks/eda_cleaned_data.ipynb` (its before/after section covers the raw-data findings) |
+| All 12 required charts, PNG in `outputs/figures/` | ✅ | 18 figures (`01_missing_values` … `18_funnel`) |
 | 1–3 sentence interpretation per plot | 🟡 → ✅ | several were 4–6 sentences; **shortened** in this pass |
 | Executes top to bottom with nbconvert | ✅ | re-executed in this pass |
 

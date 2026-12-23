@@ -10,7 +10,7 @@ team's human event review; modelling has not started.**
 | Stage | Status |
 |---|---|
 | Collection (1,000 articles, 250 per outlet) | done (`src/data_collection/`, `scripts/batch_orchestrator.py`) |
-| Data cleaning, collection fixes, EDA | done: `outputs/data_cleaning_report.md`, `notebooks/02_eda_cleaned.ipynb` |
+| Data cleaning, collection fixes, EDA | done: `outputs/data_cleaning_report.md`, `notebooks/eda_cleaned_data.ipynb` |
 | Event verification | 80 proposals ready (15 already balanced); **human review pending**: `outputs/event_annotation_guidelines.md` |
 | Frame detection, quote attribution, fact comparison | not started |
 
@@ -46,11 +46,9 @@ src/
 scripts/
   batch_orchestrator.py             original batch collection
   refine_and_link_1000_events.py    original keyword event linker; WARNING: overwrites data/ if run
-  build_eda_notebook.py             generates notebooks/02_eda_cleaned.ipynb (+ eda_interpretations.md)
+  build_eda_notebook.py             generates notebooks/eda_cleaned_data.ipynb (+ eda_interpretations.md)
 notebooks/
-  01_eda_initial.ipynb              EDA of the raw collection
-  01b_eda_initial_fixed.ipynb       teammates' revised version of 01 (cleaner code, rewritten explanations)
-  02_eda_cleaned.ipynb              EDA of the cleaned corpus
+  eda_cleaned_data.ipynb            EDA of the cleaned corpus (overview, quality, features, EN vs UR, events, checks; 18 figures)
 outputs/
   data_cleaning_report.md           main report of this stage
   data_dictionary.md                every column of articles_clean_v2
@@ -82,7 +80,7 @@ the Hugging Face Hub on first use.
 ```bash
 python -m src.cleaning.run_all                       # audit -> re-fetch -> clean -> event review -> audit after
 python -m src.cleaning.run_all --offline             # same, cached HTML and local model only (no network)
-python -m src.cleaning.run_all --offline --notebook  # ... and rebuild + execute notebooks/02_eda_cleaned.ipynb
+python -m src.cleaning.run_all --offline --notebook  # ... and rebuild + execute notebooks/eda_cleaned_data.ipynb
 python -m pytest -q                                  # unit tests
 ```
 

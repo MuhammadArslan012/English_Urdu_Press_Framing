@@ -3,7 +3,7 @@ One entry point for the whole data-cleaning stage:
 
     python -m src.cleaning.run_all                       # uses cached HTML; fetches only what is missing
     python -m src.cleaning.run_all --offline             # never touches the network (cache + local model only)
-    python -m src.cleaning.run_all --offline --notebook  # ... and rebuild + execute notebooks/02_eda_cleaned.ipynb
+    python -m src.cleaning.run_all --offline --notebook  # ... and rebuild + execute notebooks/eda_cleaned_data.ipynb
 
 Steps: audit (before) -> refetch -> clean -> event_review -> audit (after) -> data dictionary [-> EDA notebook].
 Random seeds come from src/cleaning/config.py (RANDOM_SEED).
@@ -38,12 +38,12 @@ def main(offline=False, notebook=False):
         print("== Phase 4: EDA notebook")
         subprocess.run([sys.executable, str(C.ROOT / "scripts" / "build_eda_notebook.py")], check=True)
         subprocess.run([sys.executable, "-m", "jupyter", "nbconvert", "--to", "notebook", "--execute", "--inplace",
-                        str(C.ROOT / "notebooks" / "02_eda_cleaned.ipynb")], check=True)
+                        str(C.ROOT / "notebooks" / "eda_cleaned_data.ipynb")], check=True)
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true", help="no network: re-fetch from cache, model from local files")
-    ap.add_argument("--notebook", action="store_true", help="also rebuild and execute notebooks/02_eda_cleaned.ipynb")
+    ap.add_argument("--notebook", action="store_true", help="also rebuild and execute notebooks/eda_cleaned_data.ipynb")
     a = ap.parse_args()
     main(a.offline, a.notebook)

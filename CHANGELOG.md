@@ -2,6 +2,13 @@
 
 ## [Unreleased] data-cleaning phase (branch `data-cleaning-phase`)
 
+### Changed
+- EDA: the three notebooks (`01_eda_initial`, `01b_eda_initial_fixed`, `02_eda_cleaned`) are replaced by one notebook,
+  `notebooks/eda_cleaned_data.ipynb` (team decision), organised as a data-analysis report: key findings, dataset
+  overview, data quality, engineered features (new), univariate analysis, English vs Urdu, events, validation checks,
+  funnel, summary and implications. Same 18 charts, renumbered in reading order (`outputs/figures/01_missing_values.png`
+  … `18_funnel.png`). The keyword interpretation was corrected (Jang and Daily Express use "police" equally widely).
+
 ### Added
 - Frame annotation: `outputs/frame_annotation_guidelines.md` (codebook v0.1: Semetko & Valkenburg generic frames +
   `none`, test questions, real examples, hard cases, pilot → main process) and `src/cleaning/frame_workbooks.py`
