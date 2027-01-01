@@ -98,6 +98,11 @@ and logged). Outputs are deterministic (fixed seed 42, ties broken by name).
 | `frame_workbooks.py` | frame workbooks (205 event-proposal + 75 random articles), checkpoint and final frame kappa, adjudication, gold labels |
 | `compute_agreement.py` | after human review: Cohen's kappa, adjudication workbook, final `verified_events.csv` |
 
+## Remaining work
+
+- `IMPLEMENTATION_PLAN.md`: what is left, who does it, architecture diagram, schedule.
+- `MODULES_GUIDE.md`: how to build each module (event clustering, frame detection, quote attribution, facts).
+
 ## Human event review (next step)
 
 Follow `outputs/event_annotation_guidelines.md`. In short: annotator A fills `data/annotation/annotator_A.xlsx` and

@@ -3,6 +3,8 @@
 **Project:** English vs Urdu Press Framing (Group 10) · **Updated:** 1 Jan 2027 · **Team:** Muhammad Arslan, Abdulla-amjad, Ubaidullah-Salman
 
 This file lists every remaining part of the project, how each one is built, who does it, and what "done" means.
+The step-by-step build instructions for each module (inputs, outputs, code, prompts, metrics, tests) are in
+**`MODULES_GUIDE.md`**.
 It follows the course brief line by line. Read sections 1–3 first.
 
 ---

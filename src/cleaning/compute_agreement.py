@@ -188,6 +188,11 @@ def main(sheet_a, sheet_b, pairs_path=None, clean_path=None, write=True, pairs_b
 
     if write:
         save_csv(disagree, C.CLEAN_DIR / "review_disagreements.csv")
+        # every (proposed event, article) row with both statuses and the final one: the negative
+        # examples for evaluating event clustering (Module 1) come from final_status == different_events
+        keep = [c for c in ["proposed_event_id", "article_id", "language", "outlet", "publication_date",
+                            "human_status_a", "human_status_b", "final_status"] if c in m.columns]
+        save_csv(m[keep], C.CLEAN_DIR / "review_final_status.csv")
         adj_xlsx = ANNOTATION_DIR / "adjudication.xlsx"
         if len(disagree) and not adjudication_path and not adj_xlsx.exists():
             build_adjudication_workbook(adj_xlsx, disagree, load_csv(clean_path or C.CLEAN_DIR / "articles_clean_v2.csv"))
