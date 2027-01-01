@@ -141,10 +141,10 @@ Each module has a single entry point: `python -m src.<module>.run`.
 
 | Item | How |
 |---|---|
-| **One LLM wrapper** `src/common/llm_client.py` | one function `ask(prompt, schema) -> dict`, temperature 0, JSON output validated against a schema, retries, and a **disk cache** (`cache/llm/`, key = hash of model + prompt) so every call is paid for once and results are reproducible. Logs model name, prompt version and date |
+| **One LLM wrapper** `src/common/llm_client.py` | one function `ask(prompt, schema) -> dict` using the official `anthropic` Python SDK, **structured outputs** (`output_config.format` with a JSON schema) so every answer is valid JSON, and a **disk cache** (`cache/llm/`, key = hash of model + prompt) so every call is paid for once and the results are reproducible. Current Claude models accept no `temperature` setting, so reproducibility comes from the cache: the stored answers *are* the result. Logs model name, prompt version and date. The codebook part of the prompt is marked for prompt caching; bulk runs can use the Message Batches API (half price) |
 | **One split function** `src/common/splits.py` | `dev_test_split(df, strata, test_size=0.7, seed=42)`: every module uses it, so dev/test splits never change |
 | **Stats helpers** `src/common/stats.py` | bootstrap 95% confidence intervals for F1 (1,000 resamples), chi-square test with Cramér's V |
-| **Decision: which LLM** (needed before Modules 2–4) | Option A: Claude or GPT through an API (needs a key; expected cost a few US dollars for this data, since about 1,000 short articles × 3 tasks). Option B: a free open model with Urdu support (e.g. Aya or Qwen) on Google Colab's free GPU. Recommendation: A for quality and speed if a key is available; B otherwise |
+| **Decision: which LLM** (needed before Modules 2–4) | Recommended: **Claude Opus 5.6** (`claude-opus-5-6`) through the Anthropic API, one model for frames, quotes and facts, effort `low` (raise to `medium` only if it scores better on the dev split). Estimated cost for about 1,000 requests: roughly US$10–20, less with prompt caching and the Batch API. Fallback if no API access: a free open model with Urdu support (e.g. Aya or Qwen) on Google Colab's free GPU, with weaker Urdu quality to be stated in the report |
 | **Human labels are made by people** | AI never chooses a human label. AI output is always stored and named as AI output |
 | **Dev/test discipline** | prompts and thresholds are tuned on the **dev** split only; the **test** split is scored once, at the end |
 | **Tests** | every scoring function has a unit test with a hand-computed example; `python -m pytest -q` before every push |
@@ -267,7 +267,9 @@ Answer as JSON: {"dominant_frame": one of [conflict, human_interest, economic, r
                  "secondary_frame": one of the five frames or null, "reason": "<one sentence>"}
 ```
 
-Temperature 0; invalid JSON or labels are retried once, then stored as `invalid` (counted as wrong in scoring).
+The JSON shape is enforced with structured outputs; a response that still fails validation is retried once, then
+stored as `invalid` (counted as wrong in scoring). Every response is cached, so the reported scores can be reproduced
+exactly.
 
 ### 6.4 Baselines
 
